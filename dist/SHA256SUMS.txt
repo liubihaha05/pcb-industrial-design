@@ -1,2 +1,2 @@
-7a232f79c601fac876dcb84875e68509c1e5cecc1ee67cd06946dc2d17ba0d80  pcb-industrial-design-1.4.0.zip
-7a232f79c601fac876dcb84875e68509c1e5cecc1ee67cd06946dc2d17ba0d80  pcb-industrial-design-1.4.0.skill
+43b625296a1af9253d25a0c475da27a7f812a9fa2a0d694fce22cca35be7a555  pcb-industrial-design-1.4.0.zip
+43b625296a1af9253d25a0c475da27a7f812a9fa2a0d694fce22cca35be7a555  pcb-industrial-design-1.4.0.skill
