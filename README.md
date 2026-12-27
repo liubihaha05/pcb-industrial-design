@@ -1,1 +1,283 @@
-IyBwY2ItaW5kdXN0cmlhbC1kZXNpZ24gwrcgUENCIOW3peS4mue6p+iuvuiuoSAvIOivhOWuoeaKgOiDveWMhQ0KDQo+ICoq5Y+C6LWb5L2c5ZOBKiogYCPlmInnq4vliJtFREEgQUnnlJ/mgIHng63ouqvotZtgIO+9nCBBSSBBZ2VudCDotZvpgZPvvIhBZ2VudCBTa2lsbO+8iQ0KPiDpqozmlLbvvJpb55uu5qCH6aqM5pS26KGoIEFDQ0VQVEFOQ0UubWRdKC4vQUNDRVBUQU5DRS5tZCkg772cIFvmqKHlnovpqozor4HorrDlvZUgVkFMSURBVElPTi5tZF0oLi9WQUxJREFUSU9OLm1kKSDvvZwgW+ecn+WunuahiOS+i++8mjU1NSDlkbzlkLjnga/mnb/vvIhUeXBlLUMgKyBUUDQwNTYgKyBUTEM1NTXvvIldKC4vZXhhbXBsZXMvNTU1LWJyZWF0aC1sZWQvUkVBRE1FLm1kKQ0KDQojIHBjYi1pbmR1c3RyaWFsLWRlc2lnbiDCtyBQQ0Ig5bel5Lia57qn6K6+6K6hIC8g6K+E5a6h5oqA6IO95YyFDQoNCj4g5oqK44CM5biD5bGAIOKGkiDluIPnur8g4oaSIERGTSDihpIg6K+E5a6hIOKGkiDph4/kuqfnu4jmo4DjgI3nmoTlm7rlrprmtYHnqIvjgIHnoazpmIjlgLzjgIHohJrmnKzmoLjpqozkuI7mjInkurrpmpTnprvnmoTkuKrkurrkuaDmg6/orrDlv4bvvIwNCj4g5bCB6KOF5oiQ5LiA5Liq5Y+v56e75qSN55qEIEFnZW50IFNraWxs77ya6YCC55So5LqOIFdvcmtCdWRkeSAvIFRSQUUgLyBEZWVwU2VlayBIYXJuZXNzIOetieaUr+aMgSBgU0tJTEwubWRgIOeahOWuouaIt+err+OAgg0KDQotICoq5p2l5rqQKirvvJo0IOWxgiBSVjExMjZCSiDmoLjlv4Pmnb/lupXmnb/vvIg5NMOXNjMgbW3vvIwxMTAg5Zmo5Lu2IC8gODMg572R57ucIC8gNTc5IOeEiuebmCAvIDExNjQg5q616LWw57q/IC8gMzU4IOi/h+WtlO+8iQ0KICB2MjDihpJ2NDAg5LqM5Y2B5L2Z6L2u4oCc5biD5bGAIOKGkiDluIPnur8g4oaSIOWPr+WItumAoOaApyDihpIg6YeP5Lqn57uI5qOA4oCd5a6e5oiY44CCDQotICoq5qC35L6L5a6e5rWLKirvvJpEUkMgMCAvIFVOUk9VVEVEIDAgLyDkuJ3ljbDiiKnpmLvnhIrlvIDnqpcgMCDnsIcgLyDpmLvnhIrkuI7pkqLnvZHlvIDlrZQgMTAwJSDlr7nlupTnhIrnm5jvvIg1NzkvNTc544CBNDQ3LzQ0N++8ieOAgg0KLSAqKuW9k+WJjeeJiOacrCoq77yaYHYxLjQuMGDvvIjniYjmnKzorrDlvZXop4EgW2BDSEFOR0VMT0cubWRgXShDSEFOR0VMT0cubWQp77yJ44CCDQotICoq6K645Y+v6K+BKirvvJpBcGFjaGUtMi4w77yI6KeBIFtgTElDRU5TRWBdKExJQ0VOU0Up44CBW2BOT1RJQ0UubWRgXShOT1RJQ0UubWQp77yJ44CCDQotICoq5L2/55So5YmN5b+F6K+7KirvvJpbYERJU0NMQUlNRVIubWRgXShESVNDTEFJTUVSLm1kKSDigJTigJQg5pys5oqA6IO95piv6L6F5Yqp5bel5YW377yM5LiN5p6E5oiQ5bel56iL562+5qC444CCDQoNCi0tLQ0KDQojIyDmnKzmrKHniYjmnKzmm7TmlrDvvIh2MS40LjAgwrcgMjAyNi0xMi0yN++8iQ0KDQo+IOmAkOeJiOacrOWujOaVtOiusOW9leingSBbYENIQU5HRUxPRy5tZGBdKENIQU5HRUxPRy5tZCnjgILmnKzoioLpm4bkuK3liJflh7oqKuacrOeJiOaWsOWinioq5LiOKirmnKzmnLrlrp7mtYvpqozor4Hnu5PmnpwqKuOAgg0KDQojIyMg5paw5aKe5YaF5a65DQoNCnwgIyB8IOabtOaWsCB8IOWFt+S9k+aWh+S7tiAvIOeUqOmAlCB8DQp8LS0tfC0tLXwtLS18DQp8IDEgfCAqKkFsdGl1bSBEZXNpZ25lciAvIENhZGVuY2UgQWxsZWdybyAvIEtpQ2FkIOmAgumFjSoqIHwgYHNjcmlwdHMvcGNiX2ltcG9ydC5weWDvvJpJUEMtMjU4Me+8iEFEIOW4uOingSBgLmN2Z2DvvIkvIENTViAvIEpTT04g4oaSIOe7n+S4gOW/q+eFp++8iG1pbO+8ie+8jOWWgue7mSBgcGNiX2F1ZGl0LnB5YCDkuI4gYHBjYl9zaWduYWxfY2hlY2sucHlg77ybYHJlZmVyZW5jZXMvMTEtYWQtY2FkZW5jZS1hZGFwdGF0aW9uLm1kYO+8muWvvOWHuuiPnOWNleOAgUNTViDliJflkI3jgIHljZXkvY3moLjlr7nvvIjpmLIgMzkuMzfDlyDmjaLnrpfplJnvvInjgIHog73lipvovrnnlYwgfA0KfCAyIHwgKirkv6Hlj7fnur/nqLPlrprmgKflh6DkvZXpooTnrZsqKiB8IGBzY3JpcHRzL3BjYl9zaWduYWxfY2hlY2sucHlg77yaM1cg6ZW/6Led56a75bm26KGM5Liy5omw44CB5ZCM572R5ZCM5bGC57q/5a6956qB5Y+YL+mYu+aKl+S4jei/nue7reOAgeW3ruWIhuWvueWuveW6puS4jiBza2V344CB6auY6YCf5o2i5bGC5a2UIDEgbW0g5YaFIEdORCDlm57mtYHlrZTvvJvnvLrlubPpnaIv5Y+g5bGCL+adv+ahhui+k+WHuiBgbm90X2FwcGxpY2FibGVg77ybYHJlZmVyZW5jZXMvMTItc2ktZGV0ZWN0aW9uLm1kYCDnu5nlh7rkvp3mja4gfA0KfCAzIHwgKirpmLvmipflhazlvI/lpJrmqKHlnovkuqTlj4nmoLjlr7kqKiB8IGBwY2JfY2FsYy5weWAg5paw5aKeIGBjb21wYXJlYO+8iEhKIDE5ODAgLyBXaGVlbGVyLVdhZGVsbCAvIEhhbW1lcnN0YWQg5Y+M5YiG5pSvIC8gSVBDLTIxNDFBICsg5Lik56eN5beu5YiG6ICm5ZCI6aG577yM6ZmE6YCC55So6IyD5Zu05LiO6Imy5pWj5o+Q6YaS77yJ5LiOIGBzdHJpcGxpbmVg77yI5a+556ew5bim54q257q/77yJ77yb5penIGB6ZGlmZmAg6L6T5Ye65L+d5oyB5YW85a65IHwNCnwgNCB8ICoq5L6d5o2u5LiO6Ieq5rWL5ZCM5q2l5omp5YWFKiogfCBgcmVmZXJlbmNlcy8wOC1zdGFuZGFyZHMtYmlibGlvZ3JhcGh5Lm1kYCDCpzkg5aKe6KGlIDEwIOadoeiuuuaWhy/moIflh4Yv5byA5rqQ6aG555uu5L6d5o2u77ybYHNjcmlwdHMvc2VsZnRlc3Rfc2lnbmFsLnB5YO+8iDMwIOmhueiHqua1i++8ie+8m0NJIC8gUmVsZWFzZSDlt6XkvZzmtYHnurPlhaXmlrDoh6rmtYsgfA0KDQojIyMg6aqM6K+B57uT5p6c77yI5pys5py6IFdpbmRvd3PvvIxQeXRob24gM++8jDIwMjYtMTItMjcg5a6e5rWL77yJDQoNCnwg5qOA5p+l6aG5IHwg5ZG95LukIHwg57uT5p6cIHwNCnwtLS18LS0tfC0tLXwNCnwg5Y+R5biD6Zeo56aBIHwgYHB5dGhvbiBzY3JpcHRzL3JlcG9fY2hlY2sucHlgIHwgKioyNiDpobnpgJrov4cqKu+8iFNLSUxMLm1kIDI1MSDooYzjgIExMiDnr4cgcmVmZXJlbmNlc+OAgTEyIOS4qiBzY3JpcHRz44CB5peg5q275byV55SoL+makOengeaui+eVme+8iSB8DQp8IOe9keWFs+WuouaIt+err+iHqua1iyB8IGBweXRob24gc2NyaXB0cy9zZWxmdGVzdF9nYXRld2F5LnB5YCB8ICoqNDAgcGFzc2VkLCAwIGZhaWxlZCoqIHwNCnwg6K6w5b+G57O757uf6Ieq5rWLIHwgYHB5dGhvbiBzY3JpcHRzL3NlbGZ0ZXN0X21lbW9yeS5weWAgfCAqKjM3IHBhc3NlZCwgMCBmYWlsZWQqKiB8DQp8IOWvvOWFpSAvIOS/oeWPtyAvIOmYu+aKl+iHqua1iyB8IGBweXRob24gc2NyaXB0cy9zZWxmdGVzdF9zaWduYWwucHlgIHwgKiozMCBwYXNzZWQsIDAgZmFpbGVkKirvvIjkuLTml7bnm67lvZXvvIzopobnm5YgSVBDLTI1ODEvQ1NWL0pTT04g5a+85YWl44CB5L+h5Y+36aKE562b5LiO5YWs5byP5Lqk5Y+J5qC45a+577yJIHwNCnwg5ZCI5oiQ5p2/5oCn6IO9IHwgMTE2NCDmrrXotbDnur8gLyAzNTgg6L+H5a2U5ZCI5oiQ5b+r54WnIHwg5L+h5Y+36aKE562b57qmIDAuNiBzIOWujOaIkCB8DQp8IOaJk+WMhSB8IGBweXRob24gc2NyaXB0cy9wYWNrYWdlLnB5YCB8IOeUn+aIkCBgZGlzdC9wY2ItaW5kdXN0cmlhbC1kZXNpZ24tMS40LjAuemlwYOOAgWAuc2tpbGxg44CBYFNIQTI1NlNVTVMudHh0YO+8iOagoemqjOWAvOingSBgU0hBMjU2U1VNUy50eHRg77yJIHwNCg0KIyMjIOacrOeJiOacqumqjOivgSAvIOi+ueeVjA0KDQotICoq55yf5py6IEFsdGl1bSBEZXNpZ25lciAvIENhZGVuY2Ug5a+85Ye65LiO5ZiJ56uL5Yib5Zyo57q/6Zet546v77yIcHJvYmUg4oaSIGN5Y2xlIOKGkiBkcmMg4oaSIGdlcmJlcu+8ieWwmuacquWunua1iyoq77yb6aaW5qyh5L2/55So6aG75oyJIGAxMWAgwqc0IOaguOWvueWNleS9jeS4juWbvuWFg+aVsOmHj++8jOi/nuaOpeadv+WOguWQjuWFiCBgcHJvYmVgIOaguOWvueWtl+auteWQjeOAgg0KLSBBRCAvIENhZGVuY2Ug5Y+q5YGaKirlrqHorqHkuI7moLjpqowqKu+8jOS4jeaPkOS+m+ebtOaOpeaUueadv+aOpeWPo++8m+WunuaXtuaUueadv+S7jeS7hemZkOWYieeri+WImyBFREEgUHJvIOe9keWFs+OAgg0KLSBgcGNiX3NpZ25hbF9jaGVjay5weWAg5piv5Yeg5L2V5ZCv5Y+R5byP6aKE562b77yM5LiN5pu/5LujIDJELzNEIOWcuuaxguino+OAgVREUiDkuI4gRU1DIOiupOivge+8m0dpdEh1YiBBY3Rpb25zIOS4ieW5s+WPsOefqemYtemcgOmmluasoSBwdXNoIOWQjuWIsCBBY3Rpb25zIOmhtemdouehruiupOOAgg0KDQotLS0NCg0KIyMgMS4g5a6D6IO95YGa5LuA5LmIDQoNCnwg6IO95YqbIHwg6K+05piOIHwNCnwtLS18LS0tfA0KfCDluIPlsYDpgLvovpEgfCA5IOexu+WIhuWMuuOAgemUmueCueazlSA4IOatpeOAgTIwKyDnoazliKTmja7jgIFIUFdMIOivhOWIhuOAgeS4neWNsOinhOWImeOAgeaooeWdl+aRhuazleaooeadv++8iGByZWZlcmVuY2VzLzAxYO+8iSB8DQp8IOW4g+e6v+mAu+i+kSB8IOWPoOWxguS4ieWumuOAgee6v+WuveWIhue6p+ihqOOAgTEwIOatpeW4g+e6v+mhuuW6j+OAgeW3ruWIhi/pmLvmipflrp7nrpfjgIHnlLXmupAv5ZywL+mTuumTnC/ov4flrZTop4TojIPvvIhgcmVmZXJlbmNlcy8wMmDvvIkgfA0KfCDnvLrpmbfor4TlrqEgfCA2IOatpeivhOWuoeOAgURSQyDmn6XkuI3lh7rnmoQgMTUg57G757y66Zm344CBMTIg6aG56Zeo56aB44CBMjUg5p2h5Yik5o2u44CBUDAvUDEvUDIg5LiOIDEwMCDliIbor4TliIbljaHvvIhgcmVmZXJlbmNlcy8wM2DvvIkgfA0KfCBERk0gLyBHZXJiZXIgfCDkuqTku5jnianmuIXljZXjgIFgZ2VyYmVyX2NoZWNrLnB5YCDni6znq4vlh6DkvZXmoLjpqozjgIHpmLvnhIov5Lid5Y2wL+mSoue9kS/pkrvlrZQv5ou854mI6KeE5YiZ77yIYHJlZmVyZW5jZXMvMDRg77yJIHwNCnwgRURBIOiHquWKqOWMliB8IOWYieeri+WImyBFREEgUHJvIGBSdW4gQVBJIEdhdGV3YXlgIOWuouaIt+err+S4jiA4IOatpeaUueadv+mXreeOr++8iGByZWZlcmVuY2VzLzA1YO+8iSB8DQp8IEFEIC8gQ2FkZW5jZSAvIEtpQ2FkIOmAgumFjSB8IElQQy0yNTgx77yIQUQg5bi46KeBIGAuY3ZnYO+8ieaIliBDU1Yg57uPIGBwY2JfaW1wb3J0LnB5YCDovaznu5/kuIDlv6vnhafvvIzlpI3nlKjlrqHorqHkuI4gR2VyYmVyIOaguOmqjO+8iGByZWZlcmVuY2VzLzExYO+8iSB8DQp8IOS/oeWPt+e6v+eos+WumuaAp+S4jumYu+aKl+aguOWvuSB8IDNXIOS4suaJsOOAgee6v+WuveeqgeWPmOOAgeW3ruWIhiBza2V344CB5Zue5rWB5a2U5Yeg5L2V6aKE562b77ybSEoxOTgwIC8gV2hlZWxlciAvIElQQy0yMTQxIC8g5bim54q257q/5aSa5qih5Z6L5Lqk5Y+J5qC45a+577yIYHJlZmVyZW5jZXMvMTJgICsgYHBjYl9zaWduYWxfY2hlY2sucHlg77yJIHwNCnwg5oql5ZGK5qih5p2/IHwg6K+E5a6hIC8g5L+u5pS5IC8g6YeP5Lqn57uI5qOAIC8g5LiA6aG15byP5Zue5aSN5qih5p2/77yIYHJlZmVyZW5jZXMvMDZg77yJIHwNCnwg6YCa55So5YyW6L6555WMIHwgMi80LzYvOCDlsYLmqKHmnb/jgIHpk5zljprmjaLnrpfjgIHpq5jljovlronop4TovrnnlYzjgIHmjaLmnb/lv4Xph43nrpcgOCDpobnvvIhgcmVmZXJlbmNlcy8wN2DjgIFgMDlg77yJIHwNCnwg5L6d5o2u5YiG57qnIHwg5q+P5p2h6ZiI5YC85qCH5rOoIEEg5qCH5YeGIC8gQiDmnb/ljoIgLyBDIOW6lOeUqOeslOiusCAvIEQg57uP6aqM5YC877yM5bm25YiX5Ye65bey6L+H5pe26KeE5YiZ77yIYHJlZmVyZW5jZXMvMDhg77yJIHwNCnwg54us56uL5bel5L2c5rOVIHwg5Y+g5bGC5Yaz562W5qCR44CB55S15rqQ5qCR5LiO54Ot5Zue6Lev44CB5beu5YiG57uG5YiZ44CB6ZO66ZOc57yd5ZCI44CB5Lid5Y2w5Yay56qB5raI6Kej44CB55O26aKI5LiT5qOA44CB6buE6YeR5qC35pys5rOV77yIYHJlZmVyZW5jZXMvMDlg77yJIHwNCnwg5Liq5Lq65Lmg5oOv6K6w5b+GIHwg5oyJIGBwcm9maWxlYCDpmpTnprvorrDlvZXlj43lpI3lvLrosIPnmoTnpoHlv4wv56Gs6KaB5rGCL+WBj+Wlve+8jOi2iueUqOi2iumhuuaJi++8iGByZWZlcmVuY2VzLzEwYCArIGBwY2JfbWVtb3J5LnB5YO+8iSB8DQp8IOWPr+aJp+ihjOiEmuacrCB8IOi9vea1gS/pmLvmipcv6ZKi572R6K6h566X44CBR2VyYmVyIOWHoOS9leaguOmqjOOAgee9keWFs+WuouaIt+err+OAgeWunuaXtuaMh+agh+WIhuaekOOAgeiusOW/huezu+e7n+OAgeiHqua1i+S4juWPkeW4g+mXqOemgSB8DQoNCuS4jeaYr+S4gOmUruiHquWKqOW4g+e6v+WZqO+8muW4g+WxgC/luIPnur/mmK/jgIzop4TliJkgKyDphY3mlrkgKyDov63ku6PlpI3pqozjgI3vvIzohJrmnKzotJ/otKPorqHnrpfjgIHor7vlhpnjgIHmoLjpqozkuI7pl6jnpoHjgIINCg0KLS0tDQoNCiMjIDIuIOWMheWGhee7k+aehA0KDQpgYGANCnBjYi1pbmR1c3RyaWFsLWRlc2lnbi8gICAgICAgICAgICAgICAgICMg5LuT5bqT5qC577yIemlwIOagueebruW9leebtOaOpeaYryBTS0lMTC5tZO+8iQ0K4pSc4pSA4pSAIFNLSUxMLm1kICAgICAgICAgICAgICAgICAgICAgICAgICAgIyDlhaXlj6PvvJpmcm9udG1hdHRlciArIOi3r+eUsSArIOW3peeoi+mTgeW+iyArIOaguOW/g+mAu+i+kSArIOmYiOWAvOmAn+afpSArIEVEQSDmjqXlhaUNCuKUnOKUgOKUgCBSRUFETUUubWQgICAgICAgICAgICAgICAgICAgICAgICAgICMg5pys6K+05piODQrilJzilIDilIAgTElDRU5TRSAgICAgICAgICAgICAgICAgICAgICAgICAgICAjIEFwYWNoZSBMaWNlbnNlIDIuMCDlhajmlocNCuKUnOKUgOKUgCBOT1RJQ0UubWQgICAgICAgICAgICAgICAgICAgICAgICAgICMg6Ie06LCi44CB56ys5LiJ5pa55ZCN56ew5LiO5qCH5YeG5byV55So6K+05piODQrilJzilIDilIAgRElTQ0xBSU1FUi5tZCAgICAgICAgICAgICAgICAgICAgICAjIOWFjei0o+WjsOaYjuS4jui0o+S7u+mZkOWItg0K4pSc4pSA4pSAIENIQU5HRUxPRy5tZCAgICAgICAgICAgICAgICAgICAgICAgIyDniYjmnKzorrDlvZXvvIhLZWVwIGEgQ2hhbmdlbG9n77yJDQrilJzilIDilIAgQ09OVFJJQlVUSU5HLm1kICAgICAgICAgICAgICAgICAgICAjIOi0oeeMruaMh+WNl+S4juS+neaNruimgeaxgg0K4pSc4pSA4pSAIFNFQ1VSSVRZLm1kICAgICAgICAgICAgICAgICAgICAgICAgIyDmvI/mtJ7miqXlkYrkuI7mnKzlnLDkvb/nlKjlronlhagNCuKUnOKUgOKUgCByZXF1aXJlbWVudHMudHh0ICAgICAgICAgICAgICAgICAgICMg5LuFIGdlcmJlcl9jaGVjay5weSDpnIDopoEgUGlsbG93DQrilJzilIDilIAgLmdpdGlnbm9yZSAgICAgICAgICAgICAgICAgICAgICAgICAjIOaOkumZpOiusOW/huaWh+S7tuOAgUVEQSDlt6XnqIvjgIFHZXJiZXLjgIHnvJPlrZjkuI7kuqfniakNCuKUnOKUgOKUgCByZWZlcmVuY2VzLyAgICAgICAgICAgICAgICAgICAgICAgICMgMTIg56+H5oyJ6ZyA5Yqg6L2977yI5q+P56+HID4xMDAg6KGM5Z2H5ZCr55uu5b2V77yJDQrilIIgICDilJzilIDilIAgMDEtcGxhY2VtZW50Lm1kICAgICAgICAgICAgICAgICMg5pGG5pS+77ya5YiG5Yy644CB6ZSa54K55rOV44CB56Gs5Yik5o2u44CBSFBXTOOAgeS4neWNsOOAgeaooeWdl+aooeadvw0K4pSCICAg4pSc4pSA4pSAIDAyLXJvdXRpbmcubWQgICAgICAgICAgICAgICAgICAjIOi/nue6v++8muWPoOWxguOAgee6v+WuveWIhue6p+OAgeW4g+e6v+mhuuW6j+OAgeW3ruWIhi/pmLvmipfjgIHnlLXmupAv5ZywL+i/h+WtlA0K4pSCICAg4pSc4pSA4pSAIDAzLXJldmlldy1jaGVja2xpc3QubWQgICAgICAgICAjIOivhOWuoe+8mjYg5q2l44CBMTUg57G76ZqQ6JeP57y66Zm344CBMTIg6Zeo56aB44CBMjUg5Yik5o2u44CB6K+E5YiGDQrilIIgICDilJzilIDilIAgMDQtZGZtLWdlcmJlci5tZCAgICAgICAgICAgICAgICMgREZN77ya5Lqk5LuY5riF5Y2V44CBR2VyYmVyIOWIpOivu+OAgemYu+eEii/kuJ3ljbAv6ZKi572RL+mSu+WtlC/mi7zniYgNCuKUgiAgIOKUnOKUgOKUgCAwNS1lZGEtYXV0b21hdGlvbi5tZCAgICAgICAgICAgIyDoh6rliqjljJbvvJo4IOatpemXreeOr+OAgee8k+WtmOaooeWei+OAgeWdkOagh+aNoueul+OAgTcg5Liq5pS55p2/6YWN5pa544CB6Lip5Z2RDQrilIIgICDilJzilIDilIAgMDYtcmVwb3J0LXRlbXBsYXRlcy5tZCAgICAgICAgICMg5oql5ZGK5qih5p2/5LiO5YaZ5L2c57qq5b6LDQrilIIgICDilJzilIDilIAgMDctZ2VuZXJhbGl0eS5tZCAgICAgICAgICAgICAgICMg6YCa55So5YyW77ya6IO95Yqb5ZyI44CB5byA5belIDEwIOmXruOAgTIvNC82Lzgg5bGC44CB6auY5Y6L6L6555WM44CB5o2i5p2/6YeN566XDQrilIIgICDilJzilIDilIAgMDgtc3RhbmRhcmRzLWJpYmxpb2dyYXBoeS5tZCAgICMg5qCH5YeG5LiO5paH54yu5L6d5o2u77yaQS9CL0MvRCDliIbnuqfjgIHlh7rlpITmuIXljZXjgIHpmIjlgLzmuq/mupDjgIHov4fml7bop4TliJkNCuKUgiAgIOKUnOKUgOKUgCAwOS1taWQtbGV2ZWwtYXV0b25vbXkubWQgICAgICAgIyDkuK3nuqfni6znq4vlt6XkvZzms5XvvJrlj6DlsYLlhrPnrZbjgIHnlLXmupDmoJHjgIHlt67liIbjgIHpk7rpk5zjgIHlhrLnqoHmtojop6PjgIHmjojmnYPliIbnuqcNCuKUgiAgIOKUnOKUgOKUgCAxMC1tZW1vcnktcHJvdG9jb2wubWQgICAgICAgICAgIyDorrDlv4bljY/orq7vvJrlrZjlgqjmqKHlnovjgIFwcm9maWxlIOmalOemu+OAgeWRveS7pOOAgeS8mOWFiOe6p+OAgei/geenu+OAgeaXoOW3peWFt+WFnOW6lQ0K4pSCICAg4pSc4pSA4pSAIDExLWFkLWNhZGVuY2UtYWRhcHRhdGlvbi5tZCAgICAjIEFEIC8gQ2FkZW5jZSAvIEtpQ2Fk77yaSVBDLTI1ODEvQ1NWIOWvvOWFpeOAgeWNleS9jeaguOWvueOAgeiDveWKm+i+ueeVjA0K4pSCICAg4pSU4pSA4pSAIDEyLXNpLWRldGVjdGlvbi5tZCAgICAgICAgICAgICAjIOmYu+aKl+WFrOW8j+S4juS/oeWPt+e6v+eos+WumuaAp+ajgOa1i+S+neaNruOAgeW8gOa6kOW3peWFt+WvueeFpw0K4pSc4pSA4pSAIHNjcmlwdHMvICAgICAgICAgICAgICAgICAgICAgICAgICAgIyAxMiDkuKrlj6/miafooYzohJrmnKzvvIjpmaQgZ2VyYmVyX2NoZWNrLnB5IOWklue6r+agh+WHhuW6k++8iQ0K4pSCICAg4pSc4pSA4pSAIHBjYl9jYWxjLnB5ICAgICAgICAgICAgICAgICAgICAjIOi9vea1ge+8iElQQy0yMjIxIOS/neWuiOWIneWAvO+8jOeOsOihjCBJUEMtMjE1MiDpnIDlpI3moLjvvInjgIHlvq7luKYv5bim54q257q/L+W3ruWIhumYu+aKl+OAgemSoue9kemdouenr+avlA0K4pSCICAg4pSc4pSA4pSAIGdlcmJlcl9jaGVjay5weSAgICAgICAgICAgICAgICAjIEdlcmJlciDni6znq4vlh6DkvZXmoLjpqozvvIjpnIAgUGlsbG9377yJ77ya5Lid5Y2w4oip5byA56qX44CB5byA56qXL+mSoue9keWMuemFjeOAgemSu+WtlOe7n+iuoQ0K4pSCICAg4pSc4pSA4pSAIGxjX2dhdGV3YXkucHkgICAgICAgICAgICAgICAgICAjIOWYieeri+WImyBFREEgUHJvIOe9keWFs+WuouaIt+err++8mnN0YXR1cy9wcm9iZS9zbmFwc2hvdC9kcmMvY3ljbGUvZ2VyYmVyL2pzDQrilIIgICDilJzilIDilIAgcGNiX2F1ZGl0LnB5ICAgICAgICAgICAgICAgICAgICMg5a6e5pe25oyH5qCH77ya57q/5a6955u05pa55Zu+44CB55O26aKI5q6144CB6L+H5a2U57uf5LiA546HL0dORCDljaDmr5TjgIHnm5jkuK3lrZTlgJnpgIkNCuKUgiAgIOKUnOKUgOKUgCBwY2JfaW1wb3J0LnB5ICAgICAgICAgICAgICAgICAgIyBJUEMtMjU4MSAvIENTViAvIEpTT04g4oaSIOe7n+S4gOW/q+eFp++8iEFE44CBQ2FkZW5jZeOAgUtpQ2FkIOmAgumFje+8iQ0K4pSCICAg4pSc4pSA4pSAIHBjYl9zaWduYWxfY2hlY2sucHkgICAgICAgICAgICAjIOS/oeWPt+e6v+eos+WumuaAp+WHoOS9lemihOetm++8mjNXIOS4suaJsOOAgee6v+WuveeqgeWPmOOAgeW3ruWIhiBza2V344CB5Zue5rWB5a2UDQrilIIgICDilJzilIDilIAgcGNiX21lbW9yeS5weSAgICAgICAgICAgICAgICAgICMg5Liq5Lq65Lmg5oOv6K6w5b+G77yI57qv5qCH5YeG5bqT77yJ77yM5oyJIHByb2ZpbGUg6ZqU56a7DQrilIIgICDilJzilIDilIAgc2VsZnRlc3RfZ2F0ZXdheS5weSAgICAgICAgICAgICMg572R5YWz5a6i5oi356uv6Ieq5rWL77yI5YGH572R5YWzIDQwIOmhue+8jOS4jemcgCBFREHvvIkNCuKUgiAgIOKUnOKUgOKUgCBzZWxmdGVzdF9tZW1vcnkucHkgICAgICAgICAgICAgIyDorrDlv4bns7vnu5/oh6rmtYvvvIjkuLTml7bnm67lvZUgMzcg6aG577yJDQrilIIgICDilJzilIDilIAgc2VsZnRlc3Rfc2lnbmFsLnB5ICAgICAgICAgICAgICMg5a+85YWlIC8g5L+h5Y+36aKE562bIC8g6Zi75oqX5YWs5byP6Ieq5rWL77yI5Li05pe255uu5b2VIDMwIOmhue+8iQ0K4pSCICAg4pSc4pSA4pSAIHJlcG9fY2hlY2sucHkgICAgICAgICAgICAgICAgICAjIOWPkeW4g+mXqOemge+8mmZyb250bWF0dGVy44CB6KGM5pWw44CB5q275byV55So44CB6ZqQ56eB5LiO5Lqn54mp5q6L55WZDQrilIIgICDilJTilIDilIAgcGFja2FnZS5weSAgICAgICAgICAgICAgICAgICAgICMg5Y+v5aSN546w5omT5YyF77yaZGlzdC8qLnppcOOAgSouc2tpbGzjgIFTSEEyNTZTVU1TLnR4dA0K4pSU4pSA4pSAIC5naXRodWIvICAgICAgICAgICAgICAgICAgICAgICAgICAgIyBHaXRIdWIg5Y2P5L2c6YWN572u77yI5LiN6L+b5YWl5oqA6IO9IHppcO+8iQ0KICAgIOKUnOKUgOKUgCB3b3JrZmxvd3MvY2kueW1sICAgICAgICAgICAgICAgIyBXaW5kb3dzIC8gTGludXggLyBtYWNPUyDDlyBQeXRob24gMy4xMCAvIDMuMTIg55+p6Zi1DQogICAg4pSc4pSA4pSAIHdvcmtmbG93cy9yZWxlYXNlLnltbCAgICAgICAgICAjIOaOqOmAgSB2KiB0YWcg5pe25qCh6aqM44CB5omT5YyF5bm25Yib5bu6IEdpdEh1YiBSZWxlYXNlDQogICAg4pSc4pSA4pSAIElTU1VFX1RFTVBMQVRFL2J1Z19yZXBvcnQueW1sDQogICAg4pSc4pSA4pSAIElTU1VFX1RFTVBMQVRFL2ZlYXR1cmVfcmVxdWVzdC55bWwNCiAgICDilJTilIDilIAgUFVMTF9SRVFVRVNUX1RFTVBMQVRFLm1kDQpgYGANCg0K5oqA6IO95YyF5YWxIDM0IOS4quaWh+S7tu+8m+WKoOS4iiBgLmdpdGh1Yi9gIDUg5Liq5LuT5bqT5Y2P5L2c5paH5Lu25YWxIDM5IOS4quOAgg0KDQotLS0NCg0KIyMgMy4g5a6J6KOFDQoNCiMjIyBUUkFF77yIV29yayAvIElERSAvIENMSe+8iQ0KDQotICoq5YWo5bGAKirvvJrmioogYHBjYi1pbmR1c3RyaWFsLWRlc2lnbi9gIOaVtOS4quWkjeWItuWIsA0KICAtIFdpbmRvd3PvvJpgJVVTRVJQUk9GSUxFJVwudHJhZS1jblxza2lsbHNccGNiLWluZHVzdHJpYWwtZGVzaWduXGDvvIhUUkFFIENO77yJ5oiWIGAlVVNFUlBST0ZJTEUlXC50cmFlXHNraWxsc1xg77yIVFJBRSDlm73pmYXniYggLyBDTEnvvIkNCiAgLSBtYWNPUyAvIExpbnV477yaYH4vLnRyYWUtY24vc2tpbGxzL2Ag5oiWIGB+Ly50cmFlL3NraWxscy9gDQotICoq6aG555uu57qnKirvvJpgPOmhueebrj4vLnRyYWUvc2tpbGxzL3BjYi1pbmR1c3RyaWFsLWRlc2lnbi9gIOaIliBgPOmhueebrj4vLmFnZW50cy9za2lsbHMvcGNiLWluZHVzdHJpYWwtZGVzaWduL2ANCi0gKirkuIrkvKAqKu+8muWcqCBUUkFFIOS4reS4iuS8oCBSZWxlYXNlIOeahCBgcGNiLWluZHVzdHJpYWwtZGVzaWduLTzniYjmnKw+LnppcGDvvIjmiJYgYC5za2lsbGDvvInjgIINCi0gKirop6blj5EqKu+8muiHquWKqOWMuemFjeaPj+i/sO+8jOaIlui+k+WFpSBgL3BjYi1pbmR1c3RyaWFsLWRlc2lnbiDluK7miJHor4TlrqHov5nlnZfmnb/lrZBg44CCDQoNCiMjIyBXb3JrQnVkZHkNCg0K5aSN5Yi25YiwIGB+Ly53b3JrYnVkZHkvc2tpbGxzL3BjYi1pbmR1c3RyaWFsLWRlc2lnbi9g77yIV2luZG93c++8mmAlVVNFUlBST0ZJTEUlXC53b3JrYnVkZHlcc2tpbGxzXGDvvInvvIzmlrDkvJror53oh6rliqjlj5HnjrDjgIINCg0KIyMjIERlZXBTZWVrDQoNCi0gKipEZWVwU2VlayBIYXJuZXNz77yIZHNoIOahjOmdoueJiCAvIENMSe+8jOWOn+eUn+aUr+aMgSBTa2lsbHPvvIkqKu+8mg0KICAtIFdpbmRvd3PvvJpgJVVTRVJQUk9GSUxFJVwuZHNoXHNraWxsc1xwY2ItaW5kdXN0cmlhbC1kZXNpZ25cYA0KICAtIG1hY09TIC8gTGludXjvvJpgfi8uZHNoL3NraWxscy9wY2ItaW5kdXN0cmlhbC1kZXNpZ24vYA0KICAtIOmhueebrue6p++8mmA86aG555uuPi8uZHNoL3NraWxscy9gIOaIliBgPOmhueebrj4vLmFnZW50cy9za2lsbHMvYA0KICAtIOaWsOS8muivnei+k+WFpSBgL3BjYi1pbmR1c3RyaWFsLWRlc2lnbiAuLi5g77yM5oiW55Sx5qih5Z6L5oyJIGBkZXNjcmlwdGlvbmAg6Ieq5Yqo5Yqg6L2944CCDQotICoqVFJBRSDkuK3pgInnlKggRGVlcFNlZWsg5qih5Z6LKirvvJpTa2lsbHMg5bGe5LqO5a6i5oi356uv6IO95Yqb77yM5oyJIFRSQUUg5LiA6IqC5a6J6KOF5Y2z5Y+v77yM5o2i5qih5Z6L5LiN5b2x5ZON44CCDQotICoqRGVlcFNlZWsg572R6aG154mIIC8gQXBwIC8g57qvIEFQSe+8iOaXoOaKgOiDveezu+e7n+OAgeaXoOacrOWcsOiEmuacrO+8iSoq77yaDQogIC0g5LiK5Lyg5oiW57KY6LS0IGBTS0lMTC5tZGAg5LiOIGByZWZlcmVuY2VzL2Ag5YaF5a6577yb6ISa5pys5LiN6IO95omn6KGM77yM5Y+v5oyJ5omL5YaM5YWs5byP5omL566X77ybDQogIC0g6K6w5b+G5YWc5bqV77ya5omL5bel57KY6LS0IGBweXRob24gc2NyaXB0cy9wY2JfbWVtb3J5LnB5IHNob3dgIOeahOi+k+WHuuS9nOS4uue6puadn++8iOaXoOacrOWcsOiEmuacrOaXtuS4jeS8muiHquWKqOivu+WGme+8jOingSBgMTAtbWVtb3J5LXByb3RvY29sLm1kYCDCpzEx77yJ44CCDQoNCiMjIyDpqozor4Hlronoo4UNCg0K5paw5Lya6K+d5Lit6Zeu44CM5oyJIHBjYi1pbmR1c3RyaWFsLWRlc2lnbiDmo4Dmn6Xov5nlnZfmnb/lrZDjgI3vvIzmiJbmmL7lvI/osIPnlKggYC9wY2ItaW5kdXN0cmlhbC1kZXNpZ25g77ybDQrkuZ/lj6/lnKjmnIkgUHl0aG9uIOeahOe7iOerr+i/kOihjCBgcHl0aG9uIHNjcmlwdHMvcmVwb19jaGVjay5weWAg56Gu6K6k5YyF5a6M5pW044CCDQoNCj4gKirnm67lvZXlkI3opoHmsYIqKu+8muaJi+WKqOWkjeWItuaXtuebruagh+aWh+S7tuWkueW/hemhu+WPqyBgcGNiLWluZHVzdHJpYWwtZGVzaWduYO+8iOS4jiBgU0tJTEwubWRgIOeahCBgbmFtZWAg5LiA6Ie077yMDQo+IOS5n+aYryBBZ2VudCBTa2lsbHMg6KeE6IyD77yJ77yb6Kej5Y6LIHppcCDml7bor7fop6Pljovlh7rlkIzlkI3mlofku7blpLnvvIzkuI3opoHnm7TmjqXmlaPmlL7liLAgYHNraWxscy9gIOagueebruW9leOAgg0KPiDpgJrov4flrqLmiLfnq6/kuIrkvKAgemlwIC8gYC5za2lsbGAg5pe255Sx5a6i5oi356uv6JC955uY77yM5LiN5Y+X5q2k6ZmQ44CCDQoNCi0tLQ0KDQojIyA0LiDkvp3otZbkuI4gRURBIOaOpeWFpQ0KDQotIGBwY2JfY2FsYy5weWAgLyBgbGNfZ2F0ZXdheS5weWAgLyBgcGNiX2F1ZGl0LnB5YCAvIGBwY2JfaW1wb3J0LnB5YCAvIGBwY2Jfc2lnbmFsX2NoZWNrLnB5YCAvIGBwY2JfbWVtb3J5LnB5YCAvIGBzZWxmdGVzdF8qLnB5YCAvIGByZXBvX2NoZWNrLnB5YCAvIGBwYWNrYWdlLnB5YO+8mg0KICAqKlB5dGhvbiAzLjgr77yM57qv5qCH5YeG5bqTKirjgIINCi0gYGdlcmJlcl9jaGVjay5weWDvvJpQeXRob24gMy44KyDkuI4gUGlsbG9377yIYHBpcCBpbnN0YWxsIHBpbGxvd2DvvInjgIINCi0gKirlmInnq4vliJsgRURBIOWunuaXtuaOpeWFpe+8iOWPr+mAie+8iSoq77yaDQogIDEuIOaJk+W8gOW3peeoiyBQQ0Ig6aG177ybDQogIDIuIOmhtumDqOiPnOWNlSAqKmBSdW4gQVBJIEdhdGV3YXlgIOKGkiBg5byA5ZCv5qGl5o6lLi4uYCoq77yI6L+Z5piv5ZiJ56uL5Yib6KaB5rGC55So5oi35omL5Yqo5a6M5oiQ55qE5LiA5qyh5o6I5p2D77yM6ISa5pys5peg5rOV5Lmf5LiN5bqU57uV6L+H77yJ77ybDQogIDMuIGBweXRob24gc2NyaXB0cy9sY19nYXRld2F5LnB5IHN0YXR1c2Ag5pi+56S6IGBnYXRld2F5IE9OTElORWAg5ZCO77yM5YaN6L+Q6KGMIGBwcm9iZWDjgIFgc25hcHNob3Rg44CBYHBjYl9hdWRpdC5weWDjgIFgZHJjYO+8mw0KICA0LiDmoaXmjqXmnKrlvIDml7bohJrmnKzlj6rovpPlh7ogYGdhdGV3YXkgT0ZGTElORWAgKyDmj5DnpLrlubbku6XpgIDlh7rnoIEgMSDnu5PmnZ/vvIjml6AgdHJhY2ViYWNr77yM5LiN5pS55bel56iL77yJ77ybYGRyY2Ag5p+l6K+i5aSx6LSl5pi+56S6IGBEUkMgVE9UQUwgLTFgIC8gYFVOUk9VVEVEIC0xYCDkuJTpgIDlh7rnoIEgMeOAgg0KLSBHZXJiZXIg6ZyA5Li6IFJTLTI3NFjvvIhFYXN5RURBIFBybyAvIEtpQ2FkIC8gQWx0aXVtIC8gQWxsZWdybyDlr7zlh7rlnYflj6/vvInvvIzmjInmianlsZXlkI3lkb3lkI0NCiAg77yIYC5HVEwvLkdCTC8uRzEvLkcyLy5HVFMvLkdCUy8uR1RQLy5HVE8vLkdCTy8uR0tPLy5EUkxg77yJ44CCDQotICoqQWx0aXVtIERlc2lnbmVyIC8gQ2FkZW5jZSBBbGxlZ3JvIC8gS2lDYWTvvIjlrqHorqHkuI7moLjpqozvvIzkuI3nm7TmjqXmlLnlt6XnqIvvvIkqKu+8mg0KICAxLiDku44gRURBIOWvvOWHuiBJUEMtMjU4Me+8iEFE77yaYEZpbGUgPiBGYWJyaWNhdGlvbiBPdXRwdXRzID4gSVBDLTI1ODFg77yM5bi46KeBIGAuY3ZnYO+8ieaIliA0IOexuyBDU1bvvJsNCiAgMi4gYHB5dGhvbiBzY3JpcHRzL3BjYl9pbXBvcnQucHkgLS1mcm9tIGlwYzI1ODEgPGJvYXJkLmN2Zz4gLW8gc25hcC5qc29uIC0tdW5pdCBtbWDvvJsNCiAgMy4gYHB5dGhvbiBzY3JpcHRzL3BjYl9hdWRpdC5weSBzbmFwLmpzb25gICsgYHB5dGhvbiBzY3JpcHRzL3BjYl9zaWduYWxfY2hlY2sucHkgc25hcC5qc29uYCArIGBnZXJiZXJfY2hlY2sucHkgPGdlcmJlcuebruW9lT5g77ybDQogIDQuIOmmluasoeS9v+eUqOW/hemhu+aguOWvueWNleS9jeS4juWbvuWFg+aVsOmHj++8iOingSBgcmVmZXJlbmNlcy8xMS1hZC1jYWRlbmNlLWFkYXB0YXRpb24ubWRgIMKnNO+8ie+8jOe8uuaVsOaNrueahOWIpOaNrui+k+WHuiBgbm90X2FwcGxpY2FibGVg44CCDQoNCj4gKirlrp7mtYvnirbmgIEqKu+8muemu+e6v+iEmuacrOOAgeWBh+e9keWFs+iHqua1i+OAgUlQQy0yNTgxL0NTVi9KU09OIOWvvOWFpeS4juS/oeWPt+mihOetm+iHqua1i+W3suWcqCBXaW5kb3dzIOWunua1i++8mw0KPiAqKuecn+acuuWYieeri+WIm+WcqOe6v+mXreeOr++8iHByb2JlIOKGkiBjeWNsZSDihpIgZHJjIOKGkiBnZXJiZXLvvInkuI4gQUQvQ2FkZW5jZSDnnJ/mnLrlr7zlh7rlsJrmnKrnlLHkvZzogIXlnKjlhazlvIDnjq/looPlrp7mtYsqKu+8jA0KPiDpppbmrKHov57mjqXlkI7or7flhYggYHByb2JlYCAvIOWNleS9jeaguOWvueOAguWFtuS7luW5s+WPsOeUsSBDSSDov5DooYzoh6rmtYvvvIzkvYbmnKrlgZrnnJ/mnLogRURBIOmqjOivgeOAgg0KDQotLS0NCg0KIyMgNS4g5b+r6YCf6Ieq5qOADQoNCmBgYGJhc2gNCnB5dGhvbiAtbSBwaXAgaW5zdGFsbCBwaWxsb3cNCg0KcHl0aG9uIHNjcmlwdHMvcmVwb19jaGVjay5weQ0KIyAgIOKGkiBSRVBPIENIRUNLIE9LOiAuLi4g6aG55qOA5p+l6YCa6L+HDQoNCnB5dGhvbiBzY3JpcHRzL3NlbGZ0ZXN0X2dhdGV3YXkucHkNCiMgICDihpIgUkVTVUxUOiA0MCBwYXNzZWQsIDAgZmFpbGVk77yI5YGH572R5YWz77yM5Y2P6K6uL+mJtOadgy9EUkMvY3ljbGUvc25hcHNob3QvZ2VyYmVyL+emu+e6v+mAgOWHuueggS/ovpPlhaXmoKHpqozvvIkNCg0KcHl0aG9uIHNjcmlwdHMvc2VsZnRlc3RfbWVtb3J5LnB5DQojICAg4oaSIFJFU1VMVDogMzcgcGFzc2VkLCAwIGZhaWxlZO+8iOS4tOaXtuebruW9le+8muWOu+mHjeWQiOW5ti/pmpTnprsv5b2S5qGjL+WvvOWFpeWvvOWHui/kuIrpmZDkv53miqQv5Y+C5pWw5qCh6aqM77yJDQoNCnB5dGhvbiBzY3JpcHRzL3NlbGZ0ZXN0X3NpZ25hbC5weQ0KIyAgIOKGkiBSRVNVTFQ6IDMwIHBhc3NlZCwgMCBmYWlsZWTvvIjkuLTml7bnm67lvZXvvJpJUEMtMjU4MS9DU1YvSlNPTiDlr7zlhaXjgIHkv6Hlj7fpooTnrZvjgIHpmLvmipflhazlvI/kuqTlj4nmoLjlr7nvvIkNCg0KcHl0aG9uIHNjcmlwdHMvcGNiX2NhbGMucHkgemRpZmYgMTAgOS43IDguMjgzIDQuNA0KIyAgIOKGkiBaZGlmZiDiiYggMTI3LjkgzqnvvIhaMD02NC4377yJDQoNCnB5dGhvbiBzY3JpcHRzL3BjYl9jYWxjLnB5IGNvbXBhcmUgMTAgOC4yODMgNC40IC0tdCAxLjM3OCAtLXMgOS43DQojICAg4oaSIEhKMTk4MCAvIFdoZWVsZXIgLyBIYW1tZXJzdGFkIOWPjOWIhuaUryAvIElQQy0yMTQxQSDlm5vnp43mqKHlnovkuqTlj4nmoLjlr7kNCg0KcHl0aG9uIHNjcmlwdHMvZ2VyYmVyX2NoZWNrLnB5IDxnZXJiZXLnm67lvZU+IC0tc2NhbGUgNTAgLS1qc29uIGNoZWNrLmpzb24NCiMgICDihpIg5Lid5Y2w4oip6Zi754SK5byA56qXKOmhtuWxgik6IDAg57CHIC8gMCBweCAvIDAuMDAwMCBtbcKyDQojICAgICDpobblsYLpk5wgdnMg6Zi754SKOiDpk5xmbGFzaCA5MzcgLyDlr7nmlrlmbGFzaCA1NzkgLyDljLnphY0gNTc5IC8gLi4uIC8g5LuF6ZOcZmxhc2ggMzU4DQoNCnB5dGhvbiBzY3JpcHRzL3BhY2thZ2UucHkNCiMgICDihpIg55Sf5oiQIGRpc3QvcGNiLWluZHVzdHJpYWwtZGVzaWduLTzniYjmnKw+LnppcOOAgS5za2lsbOOAgVNIQTI1NlNVTVMudHh0DQpgYGANCg0KLS0tDQoNCiMjIDYuIOS4quS6uuS5oOaDr+iusOW/hg0KDQotICoq5YGa5LuA5LmIKirvvJrorrDlvZXkvb/nlKjogIXlj43lpI3lvLrosIMv57qg5q2j55qEIFBDQiDkuaDmg6/vvIzkuIvmrKHkvJror53lvIDlt6Xoh6rliqjor7vlm57vvIhgcGNiX21lbW9yeS5weSBzaG93YO+8ieOAgg0KLSAqKuWcqOWTqioq77ya5Liq5Lq655S75YOPIGB+Ly5wY2ItaW5kdXN0cmlhbC1kZXNpZ24vbWVtb3J5L3Byb2ZpbGVzLzznlKjmiLflkI0+L2DvvIhgaGFiaXRzLmpzb25gICsgYFBST0ZJTEUubWRg77yJ77ybDQogIOmhueebruS6i+WuniBgPOmhueebrj4vLnBjYi1tZW1vcnkvcHJvamVjdC5qc29uYO+8m+ivhOWuoeaXpeW/lyBgPOmhueebrj4vLnBjYi1tZW1vcnkvcmV2aWV3LWxvZy5tZGDjgIINCiAgKirnu53kuI3lhpnov5vmioDog73nm67lvZUqKu+8jOWNh+e6py/opobnm5blronoo4XkuI3kvJrkuKLku7vkvZXkurrnmoTnlLvlg4/jgIINCi0gKirmgI7kuYjnlKgqKu+8mg0KDQogIGBgYGJhc2gNCiAgcHl0aG9uIHNjcmlwdHMvcGNiX21lbW9yeS5weSBzaG93ICAgICAgICAgICAgICAgICAjIOW8gOW3peW/heivu++8iOKJpDYwIOadoeeyvueugOa4heWNle+8iQ0KICBweXRob24gc2NyaXB0cy9wY2JfbWVtb3J5LnB5IHJlbWVtYmVyIC0tY2F0ZWdvcnkgc2FmZXR5IC0tbGV2ZWwgbmV2ZXIgXA0KICAgICAgLS1ydWxlICLljp/nkIblm77nu53kuI3kv67mlLkiIC0tZXZpZGVuY2UgIueUqOaIt+WOn+ivneaIluaXpeacnyINCiAgcHl0aG9uIHNjcmlwdHMvcGNiX21lbW9yeS5weSBwcm9qZWN0IHNldCBib2FyZD1ERU1PLWJvYXJkIGxheWVycz00DQogIHB5dGhvbiBzY3JpcHRzL3BjYl9tZW1vcnkucHkgbG9nIC0tZW50cnkgInY0MCBEUkM9MCBVTlJPVVRFRD0wIOS4neWNsOKIqeW8gOeqlyAwIOewhyINCiAgcHl0aG9uIHNjcmlwdHMvcGNiX21lbW9yeS5weSBleHBvcnQgLS1vdXQgaGFiaXRzLmpzb24gICAgIyDmjaLmnLov5YiG5LqrDQogIGBgYA0KDQotICoq5LyY5YWI57qnKirvvJrlronlhajop4TliJkgLyBEUkMg6Zeo56aBIO+8niDkuKrkurogYG5ldmVyYCDvvJ4gYG11c3RgIO+8niBgc2hvdWxkYCDvvJ4g5oqA6IO96buY6K6k57uP6aqM5YC877yIRCDnuqfvvInvvJsNCiAg5Lmg5oOv5Y+q6IO95pS257Sn44CB5LiN6IO95pS+5p2+5a6J5YWo5bqV57q/77yM5Yay56qB5b+F6aG75YGc5LiL6K+05piO44CCDQotICoq6ZqU56a7KirvvJrkuI3lkIzns7vnu5/otKblj7cgPSDkuI3lkIwgcHJvZmlsZe+8iOS5n+WPryBgLS1wcm9maWxlIGFsaWNlYCAvIGBQQ0JfUFJPRklMRT1hbGljZWAg5YiH5o2i77yJ77ybDQogIOiusOW/huagueebruW9leWPr+eUqCBgLS1ob21lIDxkaXI+YCDmiJYgYFBDQl9NRU1PUllfSE9NRWAg5oyH5a6a44CCDQotICoq57u05oqkKirvvJrlkIznsbvop4TliJnoh6rliqjlkIjlubborqHmlbDvvJtgZm9yZ2V0YCDlj6rmoIcgYGFyY2hpdmVkYO+8iOS4jeehrOWIoO+8ie+8m+a0u+i3g+S4iumZkCA4MCDmnaHvvJtgZG9jdG9yYCDkvZPmo4DjgIINCi0gKiroh6rliqjlhpnlhaXkvp3otZbmqKHlnovmiafooYzljY/orq4qKu+8jOiEmuacrOaXoOazleW8uuWItuaooeWei+WcqOavj+i9rue7k+adn+aXtuiwg+eUqCBgcmVtZW1iZXJg77yb572R6aG154mIL+e6ryBBUEkg5peg5pys5Zyw6ISa5pys77yM5Y+q6IO95Lq65bel5YWc5bqV44CCDQoNCi0tLQ0KDQojIyA3LiDlj5HluIPkuI7niYjmnKwNCg0KLSAqKueJiOacrOWPtyoq77yaU2VtVmVy77yM5YaZ5ZyoIGBTS0lMTC5tZGAgZnJvbnRtYXR0ZXIg55qEIGBtZXRhZGF0YS52ZXJzaW9uYCDkuI4gYENIQU5HRUxPRy5tZGDjgIINCi0gKirmnKzlnLDmiZPljIUqKu+8mmBweXRob24gc2NyaXB0cy9wYWNrYWdlLnB5YCDihpIgYGRpc3QvcGNiLWluZHVzdHJpYWwtZGVzaWduLTzniYjmnKw+LnppcGDjgIFgLnNraWxsYOOAgWBTSEEyNTZTVU1TLnR4dGANCiAg77yI5omT5YyF5YmN6Ieq5Yqo6LeRIGByZXBvX2NoZWNrLnB5YO+8m+aXtumXtOaIs+S9v+eUqCBgU09VUkNFX0RBVEVfRVBPQ0hg77yM6buY6K6kIDIwMjYtMDEtMDHvvIzovpPlh7rlj6/lpI3njrDvvInjgIINCi0gKipDSSoq77yaYC5naXRodWIvd29ya2Zsb3dzL2NpLnltbGAg5ZyoIHB1c2ggLyBQUiDml7bot5ENCiAgYHJlcG9fY2hlY2tgICsgYHNlbGZ0ZXN0X2dhdGV3YXlgICsgYHNlbGZ0ZXN0X21lbW9yeWAgKyBgc2VsZnRlc3Rfc2lnbmFsYCArIOaJk+WMheWGkueDn++8jOefqemYteS4uiBVYnVudHUgLyBXaW5kb3dzIC8gbWFjT1Mgw5cgUHl0aG9uIDMuOCAvIDMuMTLjgIINCi0gKipHaXRIdWIgUmVsZWFzZSoq77ya5o6o6YCBIGB2WC5ZLlpgIOagh+etvuinpuWPkSBgcmVsZWFzZS55bWxg77yM5qCh6aqM5ZCO5oqKIHppcOOAgWAuc2tpbGxg44CBYFNIQTI1NlNVTVMudHh0YCDpmYTliLAgUmVsZWFzZeOAgg0KICDkuIrkvKDliY3or7flkIzmraXmm7TmlrAgYENIQU5HRUxPRy5tZGAg5LiO54mI5pys5Y+344CCDQotICoq5LuT5bqT5ZCNKirvvJrlu7rorq7lsLHlj6sgYHBjYi1pbmR1c3RyaWFsLWRlc2lnbmDjgIJgcmVwb19jaGVjay5weWAg5qCh6aqMIGZyb250bWF0dGVyIGBuYW1lYCDkuI7ku5PlupPnm67lvZXlkI3kuIDoh7TvvJsNCiAg6Iul5LuT5bqT5b+F6aG755So5YW25LuW5ZCN5a2X77yM6K+35ZyoIGBjaS55bWxgIC8gYHJlbGVhc2UueW1sYCDph4zlhYjmlL7liLAgYHBjYi1pbmR1c3RyaWFsLWRlc2lnbi9gIOWtkOebruW9leWGjei/kOihjOajgOafpeOAgg0KLSAqKkNJIOWunua1i+eKtuaAgSoq77ya5bel5L2c5rWB5paH5Lu25bey5oyJIEdpdEh1YiBBY3Rpb25zIOivreazlemFjee9ru+8jOacrOWcsOetieS7t+WRveS7pO+8iOS4ieW5s+WPsOefqemYteS5i+Wklu+8ieW3suWFqOmDqOi3kemAmu+8mw0KICDpppbmrKEgcHVzaCDlkI7or7fliLAgQWN0aW9ucyDpobXpnaLnoa7orqTkuInkuKrns7vnu58gw5cg5Lik5LiqIFB5dGhvbiDniYjmnKznmoTlrp7pmYXnu5PmnpzjgIINCg0KLS0tDQoNCiMjIDguIOS+neaNruS4juS9v+eUqOi+ueeVjA0KDQotIOavj+adoemYiOWAvOaMiSBBL0IvQy9EIOWIhue6p+W5tueZu+iusOWHuuWkhO+8mmByZWZlcmVuY2VzLzA4LXN0YW5kYXJkcy1iaWJsaW9ncmFwaHkubWRg44CCDQotIOaWh+S4reKAnOacrOadv+aVsOWtl+KAne+8iDU3OS80NDcvMzU444CBMTI3LjkgzqnjgIExMCBtaWwg562J77yJ5piv5L2c6ICF6aG555uu55qE5a6e5rWL5qC35L6L77yMKirmjaLmnb/lv4Xpobvph43nrpcqKu+8jOS4jeiDveW9k+WIpOWumuagh+WHhuOAgg0KLSDkuI3mmK/kuIDplK7oh6rliqjluIPnur/lmajvvJtgbGNfZ2F0ZXdheS5weWAg6Jm95Y+v5pS55p2/77yM5L2G5q+P5LiA5q2l6KaBIGRyeS1ydW4gLyDor7vlm54gLyDph43lvIAgLyBEUkMgLyBHZXJiZXIg5aSN6aqM44CCDQotIOmrmOWOi+OAgeWuieinhOOAgeWwhOmikeOAgeaflOaAp+OAgemTneWfuuOAgeWkp+eUtea1geadv+ivt+aMiSBgMDctZ2VuZXJhbGl0eS5tZGAg5pS56YCg5bm26K+35LiT5Lia5bel56iL5biI5aSN5qC477ybDQogIOm7mOiupOS4jeimhuebluWuieinhOiupOivgeOAgVNJL1BJIOWcuuaxguino+S4jueDreS7v+ecn+OAgg0KLSDovb3mtYHkuI7pmLvmipflhazlvI/kuLrlt6XnqIvov5HkvLzvvIhISiAxOTgwIC8gV2hlZWxlciAvIElQQy0yMTQxIC8gQ29obiDlkITmnInpgILnlKjojIPlm7TvvInvvIzmnIDnu4jku6Xmnb/ljoLmjInlrp7pmYXlsYLljovkuI4gVERSIOa1i+ivleadoeWkjeaguOS4uuWHhu+8m+aKpeWRiumhu+WmguWunuazqOaYjuaJgOmAieaooeWei+OAgeS+neaNruS4juacqumqjOivgemhueOAgg0KLSBgcGNiX3NpZ25hbF9jaGVjay5weWAg5piv5Yeg5L2V5ZCv5Y+R5byP6aKE562b77yIM1cg5Liy5omw44CB57q/5a6956qB5Y+Y44CB5beu5YiGIHNrZXfjgIHlm57mtYHlrZTvvInvvIwqKuS4jeaYryoqIDJELzNEIOWcuuaxguino+OAgVREUiDmiJYgRU1DIOiupOivge+8m+e8uuW5s+mdoi/lj6DlsYIv5p2/5qGG5pWw5o2u6L6T5Ye6IGBub3RfYXBwbGljYWJsZWDjgIINCg0KLS0tDQoNCiMjIDkuIOiuuOWPr+ivgeOAgeiHtOiwouS4juWNj+S9nA0KDQotICoq6K645Y+v6K+BKirvvJpBcGFjaGUgTGljZW5zZSAyLjDvvIzop4EgW2BMSUNFTlNFYF0oTElDRU5TRSnjgIINCi0gKiroh7TosKLkuI7nrKzkuInmlrnlkI3np7AqKu+8muingSBbYE5PVElDRS5tZGBdKE5PVElDRS5tZCnvvIjorrDlv4bljY/orq7lj4LogIPkuoYgT3BlbkNsYXfjgIFmb2NrdXMvc2tpbGwtbWVtb3J5LWJhbmvjgIENCiAgc29tZXN0YXkwNy9jbGF1ZGUtbWVtb3J5LXNraWxs44CBbGlycmVuc2kvbWVtb3J5LWJhbmsg562J5YWs5byA6aG555uu55qE6K6+6K6h5oCd6Lev77yM5pyq5aSN5Yi25Luj56CB77yJ44CCDQotICoq6LSh54yuKirvvJrop4EgW2BDT05UUklCVVRJTkcubWRgXShDT05UUklCVVRJTkcubWQp77yb5o+Q5Lqk5YmN6K+36LeR5pys6aG156ysIDUg6IqC55qE5YWo6YOo5qOA5p+l44CCDQotICoq5a6J5YWoKirvvJrop4EgW2BTRUNVUklUWS5tZGBdKFNFQ1VSSVRZLm1kKe+8m+a8j+a0nuivt+i1sOengeWvhua4oOmBk++8jOWLv+WcqOWFrOW8gCBJc3N1ZSDotLQgdG9rZW4gLyDlt6XnqIsgLyDkuKrkurrkv6Hmga/jgIINCi0gKirlhY3otKPlo7DmmI4qKu+8muingSBbYERJU0NMQUlNRVIubWRgXShESVNDTEFJTUVSLm1kKeOAguS9v+eUqOacrOaKgOiDveWMheWNs+ihqOekuuefpeaCie+8muS4jeaehOaIkOW3peeoi+etvuaguO+8jA0KICDkuI3lr7nmipXmnb/nu5PmnpzjgIHoia/njofmiJbllYbkuJrmjZ/lpLHmib/mi4XotKPku7vjgIINCg==
+# pcb-industrial-design · PCB 工业级设计 / 评审技能包
+
+> **参赛作品** `#嘉立创EDA AI生态热身赛` ｜ AI Agent 赛道（Agent Skill）
+> 验收：[目标验收表 ACCEPTANCE.md](./ACCEPTANCE.md) ｜ [模型验证记录 VALIDATION.md](./VALIDATION.md) ｜ [真实案例：555 呼吸灯板（Type-C + TP4056 + TLC555）](./examples/555-breath-led/README.md)
+
+# pcb-industrial-design · PCB 工业级设计 / 评审技能包
+
+> 把「布局 → 布线 → DFM → 评审 → 量产终检」的固定流程、硬阈值、脚本核验与按人隔离的个人习惯记忆，
+> 封装成一个可移植的 Agent Skill：适用于 WorkBuddy / TRAE / DeepSeek Harness 等支持 `SKILL.md` 的客户端。
+
+- **来源**：4 层 RV1126BJ 核心板底板（94×63 mm，110 器件 / 83 网络 / 579 焊盘 / 1164 段走线 / 358 过孔）
+  v20→v40 二十余轮“布局 → 布线 → 可制造性 → 量产终检”实战。
+- **样例实测**：DRC 0 / UNROUTED 0 / 丝印∩阻焊开窗 0 簇 / 阻焊与钢网开孔 100% 对应焊盘（579/579、447/447）。
+- **当前版本**：`v1.4.0`（版本记录见 [`CHANGELOG.md`](CHANGELOG.md)）。
+- **许可证**：Apache-2.0（见 [`LICENSE`](LICENSE)、[`NOTICE.md`](NOTICE.md)）。
+- **使用前必读**：[`DISCLAIMER.md`](DISCLAIMER.md) —— 本技能是辅助工具，不构成工程签核。
+
+---
+
+## 本次版本更新（v1.4.0 · 2026-12-27）
+
+> 逐版本完整记录见 [`CHANGELOG.md`](CHANGELOG.md)。本节集中列出**本版新增**与**本机实测验证结果**。
+
+### 新增内容
+
+| # | 更新 | 具体文件 / 用途 |
+|---|---|---|
+| 1 | **Altium Designer / Cadence Allegro / KiCad 适配** | `scripts/pcb_import.py`：IPC-2581（AD 常见 `.cvg`）/ CSV / JSON → 统一快照（mil），喂给 `pcb_audit.py` 与 `pcb_signal_check.py`；`references/11-ad-cadence-adaptation.md`：导出菜单、CSV 列名、单位核对（防 39.37× 换算错）、能力边界 |
+| 2 | **信号线稳定性几何预筛** | `scripts/pcb_signal_check.py`：3W 长距离并行串扰、同网同层线宽突变/阻抗不连续、差分对宽度与 skew、高速换层孔 1 mm 内 GND 回流孔；缺平面/叠层/板框输出 `not_applicable`；`references/12-si-detection.md` 给出依据 |
+| 3 | **阻抗公式多模型交叉核对** | `pcb_calc.py` 新增 `compare`（HJ 1980 / Wheeler-Wadell / Hammerstad 双分支 / IPC-2141A + 两种差分耦合项，附适用范围与色散提醒）与 `stripline`（对称带状线）；旧 `zdiff` 输出保持兼容 |
+| 4 | **依据与自测同步扩充** | `references/08-standards-bibliography.md` §9 增补 10 条论文/标准/开源项目依据；`scripts/selftest_signal.py`（30 项自测）；CI / Release 工作流纳入新自测 |
+
+### 验证结果（本机 Windows，Python 3，2026-12-27 实测）
+
+| 检查项 | 命令 | 结果 |
+|---|---|---|
+| 发布门禁 | `python scripts/repo_check.py` | **26 项通过**（SKILL.md 251 行、12 篇 references、12 个 scripts、无死引用/隐私残留） |
+| 网关客户端自测 | `python scripts/selftest_gateway.py` | **40 passed, 0 failed** |
+| 记忆系统自测 | `python scripts/selftest_memory.py` | **37 passed, 0 failed** |
+| 导入 / 信号 / 阻抗自测 | `python scripts/selftest_signal.py` | **30 passed, 0 failed**（临时目录，覆盖 IPC-2581/CSV/JSON 导入、信号预筛与公式交叉核对） |
+| 合成板性能 | 1164 段走线 / 358 过孔合成快照 | 信号预筛约 0.6 s 完成 |
+| 打包 | `python scripts/package.py` | 生成 `dist/pcb-industrial-design-1.4.0.zip`、`.skill`、`SHA256SUMS.txt`（校验值见 `SHA256SUMS.txt`） |
+
+### 本版未验证 / 边界
+
+- **真机 Altium Designer / Cadence 导出与嘉立创在线闭环（probe → cycle → drc → gerber）尚未实测**；首次使用须按 `11` §4 核对单位与图元数量，连接板厂后先 `probe` 核对字段名。
+- AD / Cadence 只做**审计与核验**，不提供直接改板接口；实时改板仍仅限嘉立创 EDA Pro 网关。
+- `pcb_signal_check.py` 是几何启发式预筛，不替代 2D/3D 场求解、TDR 与 EMC 认证；GitHub Actions 三平台矩阵需首次 push 后到 Actions 页面确认。
+
+---
+
+## 1. 它能做什么
+
+| 能力 | 说明 |
+|---|---|
+| 布局逻辑 | 9 类分区、锚点法 8 步、20+ 硬判据、HPWL 评分、丝印规则、模块摆法模板（`references/01`） |
+| 布线逻辑 | 叠层三定、线宽分级表、10 步布线顺序、差分/阻抗实算、电源/地/铺铜/过孔规范（`references/02`） |
+| 缺陷评审 | 6 步评审、DRC 查不出的 15 类缺陷、12 项门禁、25 条判据、P0/P1/P2 与 100 分评分卡（`references/03`） |
+| DFM / Gerber | 交付物清单、`gerber_check.py` 独立几何核验、阻焊/丝印/钢网/钻孔/拼版规则（`references/04`） |
+| EDA 自动化 | 嘉立创 EDA Pro `Run API Gateway` 客户端与 8 步改板闭环（`references/05`） |
+| AD / Cadence / KiCad 适配 | IPC-2581（AD 常见 `.cvg`）或 CSV 经 `pcb_import.py` 转统一快照，复用审计与 Gerber 核验（`references/11`） |
+| 信号线稳定性与阻抗核对 | 3W 串扰、线宽突变、差分 skew、回流孔几何预筛；HJ1980 / Wheeler / IPC-2141 / 带状线多模型交叉核对（`references/12` + `pcb_signal_check.py`） |
+| 报告模板 | 评审 / 修改 / 量产终检 / 一页式回复模板（`references/06`） |
+| 通用化边界 | 2/4/6/8 层模板、铜厚换算、高压安规边界、换板必重算 8 项（`references/07`、`09`） |
+| 依据分级 | 每条阈值标注 A 标准 / B 板厂 / C 应用笔记 / D 经验值，并列出已过时规则（`references/08`） |
+| 独立工作法 | 叠层决策树、电源树与热回路、差分细则、铺铜缝合、丝印冲突消解、瓶颈专检、黄金样本法（`references/09`） |
+| 个人习惯记忆 | 按 `profile` 隔离记录反复强调的禁忌/硬要求/偏好，越用越顺手（`references/10` + `pcb_memory.py`） |
+| 可执行脚本 | 载流/阻抗/钢网计算、Gerber 几何核验、网关客户端、实时指标分析、记忆系统、自测与发布门禁 |
+
+不是一键自动布线器：布局/布线是「规则 + 配方 + 迭代复验」，脚本负责计算、读写、核验与门禁。
+
+---
+
+## 2. 包内结构
+
+```
+pcb-industrial-design/                 # 仓库根（zip 根目录直接是 SKILL.md）
+├── SKILL.md                           # 入口：frontmatter + 路由 + 工程铁律 + 核心逻辑 + 阈值速查 + EDA 接入
+├── README.md                          # 本说明
+├── LICENSE                            # Apache License 2.0 全文
+├── NOTICE.md                          # 致谢、第三方名称与标准引用说明
+├── DISCLAIMER.md                      # 免责声明与责任限制
+├── CHANGELOG.md                       # 版本记录（Keep a Changelog）
+├── CONTRIBUTING.md                    # 贡献指南与依据要求
+├── SECURITY.md                        # 漏洞报告与本地使用安全
+├── requirements.txt                   # 仅 gerber_check.py 需要 Pillow
+├── .gitignore                         # 排除记忆文件、EDA 工程、Gerber、缓存与产物
+├── references/                        # 12 篇按需加载（每篇 >100 行均含目录）
+│   ├── 01-placement.md                # 摆放：分区、锚点法、硬判据、HPWL、丝印、模块模板
+│   ├── 02-routing.md                  # 连线：叠层、线宽分级、布线顺序、差分/阻抗、电源/地/过孔
+│   ├── 03-review-checklist.md         # 评审：6 步、15 类隐藏缺陷、12 门禁、25 判据、评分
+│   ├── 04-dfm-gerber.md               # DFM：交付清单、Gerber 判读、阻焊/丝印/钢网/钻孔/拼版
+│   ├── 05-eda-automation.md           # 自动化：8 步闭环、缓存模型、坐标换算、7 个改板配方、踩坑
+│   ├── 06-report-templates.md         # 报告模板与写作纪律
+│   ├── 07-generality.md               # 通用化：能力圈、开工 10 问、2/4/6/8 层、高压边界、换板重算
+│   ├── 08-standards-bibliography.md   # 标准与文献依据：A/B/C/D 分级、出处清单、阈值溯源、过时规则
+│   ├── 09-mid-level-autonomy.md       # 中级独立工作法：叠层决策、电源树、差分、铺铜、冲突消解、授权分级
+│   ├── 10-memory-protocol.md          # 记忆协议：存储模型、profile 隔离、命令、优先级、迁移、无工具兜底
+│   ├── 11-ad-cadence-adaptation.md    # AD / Cadence / KiCad：IPC-2581/CSV 导入、单位核对、能力边界
+│   └── 12-si-detection.md             # 阻抗公式与信号线稳定性检测依据、开源工具对照
+├── scripts/                           # 12 个可执行脚本（除 gerber_check.py 外纯标准库）
+│   ├── pcb_calc.py                    # 载流（IPC-2221 保守初值，现行 IPC-2152 需复核）、微带/带状线/差分阻抗、钢网面积比
+│   ├── gerber_check.py                # Gerber 独立几何核验（需 Pillow）：丝印∩开窗、开窗/钢网匹配、钻孔统计
+│   ├── lc_gateway.py                  # 嘉立创 EDA Pro 网关客户端：status/probe/snapshot/drc/cycle/gerber/js
+│   ├── pcb_audit.py                   # 实时指标：线宽直方图、瓶颈段、过孔统一率/GND 占比、盘中孔候选
+│   ├── pcb_import.py                  # IPC-2581 / CSV / JSON → 统一快照（AD、Cadence、KiCad 适配）
+│   ├── pcb_signal_check.py            # 信号线稳定性几何预筛：3W 串扰、线宽突变、差分 skew、回流孔
+│   ├── pcb_memory.py                  # 个人习惯记忆（纯标准库），按 profile 隔离
+│   ├── selftest_gateway.py            # 网关客户端自测（假网关 40 项，不需 EDA）
+│   ├── selftest_memory.py             # 记忆系统自测（临时目录 37 项）
+│   ├── selftest_signal.py             # 导入 / 信号预筛 / 阻抗公式自测（临时目录 30 项）
+│   ├── repo_check.py                  # 发布门禁：frontmatter、行数、死引用、隐私与产物残留
+│   └── package.py                     # 可复现打包：dist/*.zip、*.skill、SHA256SUMS.txt
+└── .github/                           # GitHub 协作配置（不进入技能 zip）
+    ├── workflows/ci.yml               # Windows / Linux / macOS × Python 3.10 / 3.12 矩阵
+    ├── workflows/release.yml          # 推送 v* tag 时校验、打包并创建 GitHub Release
+    ├── ISSUE_TEMPLATE/bug_report.yml
+    ├── ISSUE_TEMPLATE/feature_request.yml
+    └── PULL_REQUEST_TEMPLATE.md
+```
+
+技能包共 34 个文件；加上 `.github/` 5 个仓库协作文件共 39 个。
+
+---
+
+## 3. 安装
+
+### TRAE（Work / IDE / CLI）
+
+- **全局**：把 `pcb-industrial-design/` 整个复制到
+  - Windows：`%USERPROFILE%\.trae-cn\skills\pcb-industrial-design\`（TRAE CN）或 `%USERPROFILE%\.trae\skills\`（TRAE 国际版 / CLI）
+  - macOS / Linux：`~/.trae-cn/skills/` 或 `~/.trae/skills/`
+- **项目级**：`<项目>/.trae/skills/pcb-industrial-design/` 或 `<项目>/.agents/skills/pcb-industrial-design/`
+- **上传**：在 TRAE 中上传 Release 的 `pcb-industrial-design-<版本>.zip`（或 `.skill`）。
+- **触发**：自动匹配描述，或输入 `/pcb-industrial-design 帮我评审这块板子`。
+
+### WorkBuddy
+
+复制到 `~/.workbuddy/skills/pcb-industrial-design/`（Windows：`%USERPROFILE%\.workbuddy\skills\`），新会话自动发现。
+
+### DeepSeek
+
+- **DeepSeek Harness（dsh 桌面版 / CLI，原生支持 Skills）**：
+  - Windows：`%USERPROFILE%\.dsh\skills\pcb-industrial-design\`
+  - macOS / Linux：`~/.dsh/skills/pcb-industrial-design/`
+  - 项目级：`<项目>/.dsh/skills/` 或 `<项目>/.agents/skills/`
+  - 新会话输入 `/pcb-industrial-design ...`，或由模型按 `description` 自动加载。
+- **TRAE 中选用 DeepSeek 模型**：Skills 属于客户端能力，按 TRAE 一节安装即可，换模型不影响。
+- **DeepSeek 网页版 / App / 纯 API（无技能系统、无本地脚本）**：
+  - 上传或粘贴 `SKILL.md` 与 `references/` 内容；脚本不能执行，可按手册公式手算；
+  - 记忆兜底：手工粘贴 `python scripts/pcb_memory.py show` 的输出作为约束（无本地脚本时不会自动读写，见 `10-memory-protocol.md` §11）。
+
+### 验证安装
+
+新会话中问「按 pcb-industrial-design 检查这块板子」，或显式调用 `/pcb-industrial-design`；
+也可在有 Python 的终端运行 `python scripts/repo_check.py` 确认包完整。
+
+> **目录名要求**：手动复制时目标文件夹必须叫 `pcb-industrial-design`（与 `SKILL.md` 的 `name` 一致，
+> 也是 Agent Skills 规范）；解压 zip 时请解压出同名文件夹，不要直接散放到 `skills/` 根目录。
+> 通过客户端上传 zip / `.skill` 时由客户端落盘，不受此限。
+
+---
+
+## 4. 依赖与 EDA 接入
+
+- `pcb_calc.py` / `lc_gateway.py` / `pcb_audit.py` / `pcb_import.py` / `pcb_signal_check.py` / `pcb_memory.py` / `selftest_*.py` / `repo_check.py` / `package.py`：
+  **Python 3.8+，纯标准库**。
+- `gerber_check.py`：Python 3.8+ 与 Pillow（`pip install pillow`）。
+- **嘉立创 EDA 实时接入（可选）**：
+  1. 打开工程 PCB 页；
+  2. 顶部菜单 **`Run API Gateway` → `开启桥接...`**（这是嘉立创要求用户手动完成的一次授权，脚本无法也不应绕过）；
+  3. `python scripts/lc_gateway.py status` 显示 `gateway ONLINE` 后，再运行 `probe`、`snapshot`、`pcb_audit.py`、`drc`；
+  4. 桥接未开时脚本只输出 `gateway OFFLINE` + 提示并以退出码 1 结束（无 traceback，不改工程）；`drc` 查询失败显示 `DRC TOTAL -1` / `UNROUTED -1` 且退出码 1。
+- Gerber 需为 RS-274X（EasyEDA Pro / KiCad / Altium / Allegro 导出均可），按扩展名命名
+  （`.GTL/.GBL/.G1/.G2/.GTS/.GBS/.GTP/.GTO/.GBO/.GKO/.DRL`）。
+- **Altium Designer / Cadence Allegro / KiCad（审计与核验，不直接改工程）**：
+  1. 从 EDA 导出 IPC-2581（AD：`File > Fabrication Outputs > IPC-2581`，常见 `.cvg`）或 4 类 CSV；
+  2. `python scripts/pcb_import.py --from ipc2581 <board.cvg> -o snap.json --unit mm`；
+  3. `python scripts/pcb_audit.py snap.json` + `python scripts/pcb_signal_check.py snap.json` + `gerber_check.py <gerber目录>`；
+  4. 首次使用必须核对单位与图元数量（见 `references/11-ad-cadence-adaptation.md` §4），缺数据的判据输出 `not_applicable`。
+
+> **实测状态**：离线脚本、假网关自测、IPC-2581/CSV/JSON 导入与信号预筛自测已在 Windows 实测；
+> **真机嘉立创在线闭环（probe → cycle → drc → gerber）与 AD/Cadence 真机导出尚未由作者在公开环境实测**，
+> 首次连接后请先 `probe` / 单位核对。其他平台由 CI 运行自测，但未做真机 EDA 验证。
+
+---
+
+## 5. 快速自检
+
+```bash
+python -m pip install pillow
+
+python scripts/repo_check.py
+#   → REPO CHECK OK: ... 项检查通过
+
+python scripts/selftest_gateway.py
+#   → RESULT: 40 passed, 0 failed（假网关，协议/鉴权/DRC/cycle/snapshot/gerber/离线退出码/输入校验）
+
+python scripts/selftest_memory.py
+#   → RESULT: 37 passed, 0 failed（临时目录：去重合并/隔离/归档/导入导出/上限保护/参数校验）
+
+python scripts/selftest_signal.py
+#   → RESULT: 30 passed, 0 failed（临时目录：IPC-2581/CSV/JSON 导入、信号预筛、阻抗公式交叉核对）
+
+python scripts/pcb_calc.py zdiff 10 9.7 8.283 4.4
+#   → Zdiff ≈ 127.9 Ω（Z0=64.7）
+
+python scripts/pcb_calc.py compare 10 8.283 4.4 --t 1.378 --s 9.7
+#   → HJ1980 / Wheeler / Hammerstad 双分支 / IPC-2141A 四种模型交叉核对
+
+python scripts/gerber_check.py <gerber目录> --scale 50 --json check.json
+#   → 丝印∩阻焊开窗(顶层): 0 簇 / 0 px / 0.0000 mm²
+#     顶层铜 vs 阻焊: 铜flash 937 / 对方flash 579 / 匹配 579 / ... / 仅铜flash 358
+
+python scripts/package.py
+#   → 生成 dist/pcb-industrial-design-<版本>.zip、.skill、SHA256SUMS.txt
+```
+
+---
+
+## 6. 个人习惯记忆
+
+- **做什么**：记录使用者反复强调/纠正的 PCB 习惯，下次会话开工自动读回（`pcb_memory.py show`）。
+- **在哪**：个人画像 `~/.pcb-industrial-design/memory/profiles/<用户名>/`（`habits.json` + `PROFILE.md`）；
+  项目事实 `<项目>/.pcb-memory/project.json`；评审日志 `<项目>/.pcb-memory/review-log.md`。
+  **绝不写进技能目录**，升级/覆盖安装不会丢任何人的画像。
+- **怎么用**：
+
+  ```bash
+  python scripts/pcb_memory.py show                 # 开工必读（≤60 条精简清单）
+  python scripts/pcb_memory.py remember --category safety --level never \
+      --rule "原理图绝不修改" --evidence "用户原话或日期"
+  python scripts/pcb_memory.py project set board=DEMO-board layers=4
+  python scripts/pcb_memory.py log --entry "v40 DRC=0 UNROUTED=0 丝印∩开窗 0 簇"
+  python scripts/pcb_memory.py export --out habits.json    # 换机/分享
+  ```
+
+- **优先级**：安全规则 / DRC 门禁 ＞ 个人 `never` ＞ `must` ＞ `should` ＞ 技能默认经验值（D 级）；
+  习惯只能收紧、不能放松安全底线，冲突必须停下说明。
+- **隔离**：不同系统账号 = 不同 profile（也可 `--profile alice` / `PCB_PROFILE=alice` 切换）；
+  记忆根目录可用 `--home <dir>` 或 `PCB_MEMORY_HOME` 指定。
+- **维护**：同类规则自动合并计数；`forget` 只标 `archived`（不硬删）；活跃上限 80 条；`doctor` 体检。
+- **自动写入依赖模型执行协议**，脚本无法强制模型在每轮结束时调用 `remember`；网页版/纯 API 无本地脚本，只能人工兜底。
+
+---
+
+## 7. 发布与版本
+
+- **版本号**：SemVer，写在 `SKILL.md` frontmatter 的 `metadata.version` 与 `CHANGELOG.md`。
+- **本地打包**：`python scripts/package.py` → `dist/pcb-industrial-design-<版本>.zip`、`.skill`、`SHA256SUMS.txt`
+  （打包前自动跑 `repo_check.py`；时间戳使用 `SOURCE_DATE_EPOCH`，默认 2026-01-01，输出可复现）。
+- **CI**：`.github/workflows/ci.yml` 在 push / PR 时跑
+  `repo_check` + `selftest_gateway` + `selftest_memory` + `selftest_signal` + 打包冒烟，矩阵为 Ubuntu / Windows / macOS × Python 3.8 / 3.12。
+- **GitHub Release**：推送 `vX.Y.Z` 标签触发 `release.yml`，校验后把 zip、`.skill`、`SHA256SUMS.txt` 附到 Release。
+  上传前请同步更新 `CHANGELOG.md` 与版本号。
+- **仓库名**：建议就叫 `pcb-industrial-design`。`repo_check.py` 校验 frontmatter `name` 与仓库目录名一致；
+  若仓库必须用其他名字，请在 `ci.yml` / `release.yml` 里先放到 `pcb-industrial-design/` 子目录再运行检查。
+- **CI 实测状态**：工作流文件已按 GitHub Actions 语法配置，本地等价命令（三平台矩阵之外）已全部跑通；
+  首次 push 后请到 Actions 页面确认三个系统 × 两个 Python 版本的实际结果。
+
+---
+
+## 8. 依据与使用边界
+
+- 每条阈值按 A/B/C/D 分级并登记出处：`references/08-standards-bibliography.md`。
+- 文中“本板数字”（579/447/358、127.9 Ω、10 mil 等）是作者项目的实测样例，**换板必须重算**，不能当判定标准。
+- 不是一键自动布线器；`lc_gateway.py` 虽可改板，但每一步要 dry-run / 读回 / 重开 / DRC / Gerber 复验。
+- 高压、安规、射频、柔性、铝基、大电流板请按 `07-generality.md` 改造并请专业工程师复核；
+  默认不覆盖安规认证、SI/PI 场求解与热仿真。
+- 载流与阻抗公式为工程近似（HJ 1980 / Wheeler / IPC-2141 / Cohn 各有适用范围），最终以板厂按实际层压与 TDR 测试条复核为准；报告须如实注明所选模型、依据与未验证项。
+- `pcb_signal_check.py` 是几何启发式预筛（3W 串扰、线宽突变、差分 skew、回流孔），**不是** 2D/3D 场求解、TDR 或 EMC 认证；缺平面/叠层/板框数据输出 `not_applicable`。
+
+---
+
+## 9. 许可证、致谢与协作
+
+- **许可证**：Apache License 2.0，见 [`LICENSE`](LICENSE)。
+- **致谢与第三方名称**：见 [`NOTICE.md`](NOTICE.md)（记忆协议参考了 OpenClaw、fockus/skill-memory-bank、
+  somestay07/claude-memory-skill、lirrensi/memory-bank 等公开项目的设计思路，未复制代码）。
+- **贡献**：见 [`CONTRIBUTING.md`](CONTRIBUTING.md)；提交前请跑本页第 5 节的全部检查。
+- **安全**：见 [`SECURITY.md`](SECURITY.md)；漏洞请走私密渠道，勿在公开 Issue 贴 token / 工程 / 个人信息。
+- **免责声明**：见 [`DISCLAIMER.md`](DISCLAIMER.md)。使用本技能包即表示知悉：不构成工程签核，
+  不对投板结果、良率或商业损失承担责任。

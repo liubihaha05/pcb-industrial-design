@@ -1,1 +1,408 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiJwY2JfaW1wb3J0LnB5IOKAlCDmiorpnZ7lmInnq4vliJsgRURBIOeahOadv+e6p+aVsOaNrui9rOaIkOe7n+S4gOW/q+eFp++8iOe6r+agh+WHhuW6k++8iQoK57uf5LiA5b+r54Wn5qC85byP5LiOIGxjX2dhdGV3YXkucHkgc25hcHNob3QoKSDkuIDoh7TvvIzlj6/nm7TmjqXlloLnu5kgcGNiX2F1ZGl0LnB5IOS4jgpwY2Jfc2lnbmFsX2NoZWNrLnB577yaCiAgeyJsaW5lcyI6W3sieDEiLCJ5MSIsIngyIiwieTIiLCJ3IiwibmV0IiwibGF5ZXIifV0sICAgIyDljZXkvY0gbWlsCiAgICJ2aWFzIjogW3sieCIsInkiLCJkIiwiaCIsIm5ldCIsImxheWVyIn1dLAogICAicGFkcyI6IFt7IngiLCJ5IiwidyIsImgiLCJob2xlIiwibmV0IiwibGF5ZXIifV0sCiAgICJjb21wcyI6W3siaWQiLCJkZXMiLCJsYXllciJ9XX0KCui+k+WFpe+8iOS4iemAieS4gO+8ie+8mgogIGlwYzI1ODEgIEFsdGl1bSBEZXNpZ25lcjogRmlsZSA+IEZhYnJpY2F0aW9uIE91dHB1dHMgPiBJUEMtMjU4Me+8iOW4uOingSAuY3Zn77yJCiAgICAgICAgICAgQ2FkZW5jZSBBbGxlZ3JvIC8gT3JDQUTjgIFLaUNhZCA4K+OAgVp1a2VuIOeahCBJUEMtMjU4MSBYTUwKICBjc3YgICAgICDku7vmhI8gRURBIOWvvOWHuueahCA0IOS4qiBDU1bvvJpsaW5lcy90cmFja3PjgIF2aWFz44CBcGFkc+OAgWNvbXBzCiAganNvbiAgICAg5bey5pyJIEpTT07vvIjlrZfmrrXliKvlkI3oh6rliqjlvZLkuIDvvIzlj6/mjIkgLS11bml0IOaNoueul++8iQoK55So5rOV77yaCiAgcHl0aG9uIHNjcmlwdHMvcGNiX2ltcG9ydC5weSAtLWZyb20gaXBjMjU4MSBib2FyZC5jdmcgLW8gc25hcC5qc29uIFstLXVuaXQgbW18bWlsfGluY2hdCiAgcHl0aG9uIHNjcmlwdHMvcGNiX2ltcG9ydC5weSAtLWZyb20gY3N2IC4vY3N2X2RpciAtbyBzbmFwLmpzb24gWy0tdW5pdCBtbV0KICBweXRob24gc2NyaXB0cy9wY2JfaW1wb3J0LnB5IC0tZnJvbSBjc3YgLS1saW5lcyBhLmNzdiAtLXZpYXMgYi5jc3YgLW8gc25hcC5qc29uCiAgcHl0aG9uIHNjcmlwdHMvcGNiX2ltcG9ydC5weSAtLWZyb20ganNvbiByYXcuanNvbiAtbyBzbmFwLmpzb24gWy0tdW5pdCBtbV0KCuivtOaYju+8mgogIMK3IOi+k+WHuuWdkOagh+S4juWwuuWvuOe7n+S4gOS4uiBtaWzvvIhwY2JfYXVkaXQucHkgLyBwY2Jfc2lnbmFsX2NoZWNrLnB5IOeahOe6puWumu+8ieOAggogIMK3IENTViDliJflkI3lpKflsI/lhpnkuI3mlY/mhJ/vvIzmlK/mjIHluLjop4HliKvlkI3vvJvkuI3otrPlrZfmrrXnlZnnqbrvvIznu53kuI3oh4bpgKDmlbDlgLzjgIIKICDCtyBJUEMtMjU4MSDnmoTlvKflvaLmjInotbfnu4jngrnlvKbov5HkvLzlubblnKggc3RkZXJyIOaPkOekuu+8m+e8uuWNleS9jeWjsOaYjuaXtuaMiSAtLXVuaXTvvIjpu5jorqQgbW3vvInjgIIKICDCtyDlr7zlhaXnu5PmnpzkuLrnqbrvvIg0IOexu+WbvuWFg+WFqCAw77yJ5pe26L+U5ZueIDHvvIzkuI3pnZnpu5jovpPlh7rnqbrlv6vnhafjgIIKIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgY3N2CmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgcmUKaW1wb3J0IHN5cwppbXBvcnQgeG1sLmV0cmVlLkVsZW1lbnRUcmVlIGFzIEVUCgpUT19NSUwgPSB7Im1tIjogMzkuMzcwMDc4NzQsICJtaWwiOiAxLjAsICJpbmNoIjogMTAwMC4wLCAiaW4iOiAxMDAwLjAsICJjbSI6IDM5My43MDA3ODc0fQoKX1hZID0geyJ4IjogKCJ4IiwgInBvc3giLCAicG9zX3giLCAiY2VudGVyeCIsICJjZW50ZXJfeCIpLAogICAgICAgInkiOiAoInkiLCAicG9zeSIsICJwb3NfeSIsICJjZW50ZXJ5IiwgImNlbnRlcl95Iil9Cl9ORVRfTEFZRVIgPSB7Im5ldCI6ICgibmV0IiwgIm5ldF9uYW1lIiwgIm5ldG5hbWUiLCAibmV0cmVmIiksCiAgICAgICAgICAgICAgImxheWVyIjogKCJsYXllciIsICJsYXllcl9yZWYiLCAibGF5ZXJyZWYiLCAic2lkZSIpfQpfSE9MRSA9ICgiaG9sZSIsICJob2xlX3NpemUiLCAiZHJpbGwiLCAiZHJpbGxfc2l6ZSIsICJob2xlX2RpYW1ldGVyIikKQUxJQVNFUyA9IHsKICAgICJsaW5lcyI6IGRpY3QoX1hZLCAqKl9ORVRfTEFZRVIsICoqewogICAgICAgICJ4MSI6ICgieDEiLCAic3RhcnR4IiwgInN0YXJ0X3giLCAic3giKSwgInkxIjogKCJ5MSIsICJzdGFydHkiLCAic3RhcnRfeSIsICJzeSIpLAogICAgICAgICJ4MiI6ICgieDIiLCAiZW5keCIsICJlbmRfeCIsICJleCIpLCAieTIiOiAoInkyIiwgImVuZHkiLCAiZW5kX3kiLCAiZXkiKSwKICAgICAgICAidyI6ICgidyIsICJ3aWR0aCIsICJsaW5lX3dpZHRoIiwgInRyYWNlX3dpZHRoIiwgInRyYWNrX3dpZHRoIiwgInJvdXRfd2lkdGgiKX0pLAogICAgInZpYXMiOiBkaWN0KF9YWSwgKipfTkVUX0xBWUVSLCAqKnsKICAgICAgICAiZCI6ICgiZCIsICJvdXRlciIsICJkaWFtZXRlciIsICJzaXplIiwgInBhZF9zaXplIiksICJob2xlIjogX0hPTEV9KSwKICAgICJwYWRzIjogZGljdChfWFksICoqX05FVF9MQVlFUiwgKip7CiAgICAgICAgInciOiAoInciLCAid2lkdGgiLCAic2l6ZV94IiwgInBhZF93aWR0aCIpLAogICAgICAgICJoIjogKCJoIiwgImhlaWdodCIsICJzaXplX3kiLCAicGFkX2hlaWdodCIpLCAiaG9sZSI6IF9IT0xFfSksCiAgICAiY29tcHMiOiBkaWN0KF9ORVRfTEFZRVIsICoqewogICAgICAgICJpZCI6ICgiaWQiLCAicmVmZGVzIiwgInJlZl9kZXMiLCAicmVmZXJlbmNlIiwgInVpZCIpLAogICAgICAgICJkZXMiOiAoImRlcyIsICJkZXNpZ25hdG9yIiwgInJlZmRlcyIsICJyZWZfZGVzIiwgInJlZmVyZW5jZSIsICJuYW1lIil9KSwKfQoKCmRlZiBfdXRmOCgpOgogICAgZm9yIHMgaW4gKHN5cy5zdGRvdXQsIHN5cy5zdGRlcnIpOgogICAgICAgIHRyeToKICAgICAgICAgICAgcy5yZWNvbmZpZ3VyZShlbmNvZGluZz0idXRmLTgiKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHBhc3MKCgpkZWYgX251bSh2LCBkZWZhdWx0PU5vbmUpOgogICAgaWYgdiBpcyBOb25lIG9yIHYgPT0gIiI6CiAgICAgICAgcmV0dXJuIGRlZmF1bHQKICAgIHRyeToKICAgICAgICBmID0gZmxvYXQodikKICAgICAgICByZXR1cm4gZiBpZiBmID09IGYgYW5kIGFicyhmKSAhPSBmbG9hdCgiaW5mIikgZWxzZSBkZWZhdWx0CiAgICBleGNlcHQgKFR5cGVFcnJvciwgVmFsdWVFcnJvcik6CiAgICAgICAgcmV0dXJuIGRlZmF1bHQKCgpkZWYgX2NvbnYodiwgayk6CiAgICByZXR1cm4gTm9uZSBpZiB2IGlzIE5vbmUgZWxzZSByb3VuZCh2ICogaywgNCkKCgpkZWYgX2xvY2FsKHRhZyk6CiAgICByZXR1cm4gdGFnLnJzcGxpdCgifSIsIDEpWy0xXSBpZiAifSIgaW4gdGFnIGVsc2UgdGFnCgoKZGVmIF9hdHRycyhlbCk6CiAgICByZXR1cm4ge19sb2NhbChrKS5sb3dlcigpOiB2IGZvciBrLCB2IGluIGVsLmF0dHJpYi5pdGVtcygpfQoKCmRlZiBfY2hpbGQoZWwsIG5hbWUpOgogICAgZm9yIGMgaW4gZWw6CiAgICAgICAgaWYgX2xvY2FsKGMudGFnKS5sb3dlcigpID09IG5hbWUubG93ZXIoKToKICAgICAgICAgICAgcmV0dXJuIGMKICAgIHJldHVybiBOb25lCgoKZGVmIF9yZWZfaWQoZWwsIG5hbWUpOgogICAgIiIi5byV55SoIElE77ya5YW85a65IDxMaW5lIHggbGluZURlc2NSZWY9IkxEMSIvPiDkuI4gPExpbmU+PExpbmVEZXNjUmVmIGlkPSJMRDEiLz48L0xpbmU+44CCIiIiCiAgICB2ID0gX2F0dHJzKGVsKS5nZXQobmFtZS5sb3dlcigpKQogICAgaWYgdjoKICAgICAgICByZXR1cm4gdgogICAgcmVmID0gX2NoaWxkKGVsLCBuYW1lKQogICAgcmV0dXJuIF9maXJzdF9hdHRyKHJlZiwgImlkIiwgInJlZiIpIGlmIHJlZiBpcyBub3QgTm9uZSBlbHNlIE5vbmUKCgpkZWYgX2ZpcnN0X2F0dHIoZWwsICprZXlzLCBkZWZhdWx0PU5vbmUpOgogICAgYSA9IF9hdHRycyhlbCkKICAgIGZvciBrIGluIGtleXM6CiAgICAgICAgZm9yIGFrLCBhdiBpbiBhLml0ZW1zKCk6CiAgICAgICAgICAgIGlmIGFrLmxvd2VyKCkgPT0gay5sb3dlcigpIGFuZCBhdiBub3QgaW4gKE5vbmUsICIiKToKICAgICAgICAgICAgICAgIHJldHVybiBhdgogICAgcmV0dXJuIGRlZmF1bHQKCgpkZWYgX3Jvd19nZXQocm93LCBrZXksIHRhYmxlPSJsaW5lcyIpOgogICAgIiIi5oyJ6KGo5LiT5bGe5Yir5ZCN6KGo5Y+WIENTViAvIEpTT04g6KGM5Lit55qE5YC844CCIiIiCiAgICBrZXlzID0gQUxJQVNFUy5nZXQodGFibGUsIHt9KS5nZXQoa2V5LCAoa2V5LCkpCiAgICBsb3cgPSB7c3RyKGspLmxvd2VyKCkuc3RyaXAoKS5yZXBsYWNlKCIgIiwgIl8iKTogdiBmb3IgaywgdiBpbiByb3cuaXRlbXMoKX0KICAgIGZvciBrIGluIGtleXM6CiAgICAgICAgaWYgayBpbiBsb3cgYW5kIGxvd1trXSBub3QgaW4gKE5vbmUsICIiKToKICAgICAgICAgICAgcmV0dXJuIGxvd1trXQogICAgcmV0dXJuIE5vbmUKCgpkZWYgX25vcm1fcm93KHJvdywgZmllbGRzLCBrLCB0YWJsZSk6CiAgICBvdXQgPSB7fQogICAgZm9yIGYgaW4gZmllbGRzOgogICAgICAgIHJhdyA9IF9yb3dfZ2V0KHJvdywgZiwgdGFibGUpCiAgICAgICAgaWYgZiBpbiAoIngxIiwgInkxIiwgIngyIiwgInkyIiwgIngiLCAieSIsICJ3IiwgImgiLCAiZCIsICJob2xlIik6CiAgICAgICAgICAgIHYgPSBfbnVtKHJhdykKICAgICAgICAgICAgb3V0W2ZdID0gX2NvbnYodiwgaykgaWYgdiBpcyBub3QgTm9uZSBlbHNlIE5vbmUKICAgICAgICBlbHNlOgogICAgICAgICAgICBvdXRbZl0gPSBzdHIocmF3KS5zdHJpcCgpIGlmIHJhdyBub3QgaW4gKE5vbmUsICIiKSBlbHNlIE5vbmUKICAgIHJldHVybiBvdXQKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gSVBDLTI1ODEKZGVmIF9wYXJzZV9pcGMyNTgxKHBhdGgsIHVuaXQ9Im1tIik6CiAgICAiIiLlrr3lrrnop6PmnpAgSVBDLTI1ODEgQS9CL0PvvIhBbHRpdW0gLmN2ZyAvIEFsbGVncm8gLyBLaUNhZCDnrYnvvInjgIIiIiIKICAgIGlmIHVuaXQubG93ZXIoKSBub3QgaW4gVE9fTUlMOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIuacquefpeWNleS9jTogJXMiICUgdW5pdCkKICAgIGsgPSBUT19NSUxbdW5pdC5sb3dlcigpXQogICAgdHJlZSA9IEVULnBhcnNlKHBhdGgpCiAgICByb290ID0gdHJlZS5nZXRyb290KCkKICAgIGRlY2xhcmVkID0gX2ZpcnN0X2F0dHIocm9vdCwgInVuaXRzIiwgInVuaXQiKQogICAgaWYgZGVjbGFyZWQ6CiAgICAgICAgZHUgPSBkZWNsYXJlZC5sb3dlcigpCiAgICAgICAgaWYgZHUgaW4gVE9fTUlMOgogICAgICAgICAgICBrID0gVE9fTUlMW2R1XQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHByaW50KCJbd2Fybl0g5peg5rOV6K+G5YirIFhNTCDlo7DmmI7ljZXkvY0gJXLvvIzmsr/nlKggLS11bml0PSVzIiAlIChkZWNsYXJlZCwgdW5pdCksIGZpbGU9c3lzLnN0ZGVycikKCiAgICAjIOi9u+mHj+Wtl+WFuO+8mkxpbmVEZXNjKGxpbmVXaWR0aCkg5LiOIFN0YW5kYXJkUHJpbWl0aXZlKFJlY3QvQ2lyY2xlKSDlsLrlr7gKICAgIGxpbmVfZGVzYywgcHJpbSA9IHt9LCB7fQogICAgZm9yIGVsIGluIHJvb3QuaXRlcigpOgogICAgICAgIHRhZyA9IF9sb2NhbChlbC50YWcpLmxvd2VyKCkKICAgICAgICBhID0gX2F0dHJzKGVsKQogICAgICAgIGlmIHRhZyA9PSAibGluZWRlc2MiIGFuZCBhLmdldCgiaWQiKToKICAgICAgICAgICAgdyA9IF9udW0oYS5nZXQoImxpbmV3aWR0aCIpIG9yIGEuZ2V0KCJ3aWR0aCIpKQogICAgICAgICAgICBpZiB3IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgbGluZV9kZXNjW2FbImlkIl1dID0gdyAgIyDljp/lp4vljZXkvY3vvIzlkI7nu63nu5/kuIDkuZggawogICAgICAgIGVsaWYgdGFnID09ICJzdGFuZGFyZHByaW1pdGl2ZSIgYW5kIGEuZ2V0KCJpZCIpOgogICAgICAgICAgICBmb3IgYyBpbiBlbDoKICAgICAgICAgICAgICAgIGN0ID0gX2xvY2FsKGMudGFnKS5sb3dlcigpCiAgICAgICAgICAgICAgICBjYSA9IF9hdHRycyhjKQogICAgICAgICAgICAgICAgaWYgY3QgPT0gInJlY3QiOgogICAgICAgICAgICAgICAgICAgIHByaW1bYVsiaWQiXV0gPSAoX251bShjYS5nZXQoIngiKSksIF9udW0oY2EuZ2V0KCJ5IikpKQogICAgICAgICAgICAgICAgZWxpZiBjdCA9PSAiY2lyY2xlIjoKICAgICAgICAgICAgICAgICAgICBkID0gX251bShjYS5nZXQoImRpYW1ldGVyIikpCiAgICAgICAgICAgICAgICAgICAgcHJpbVthWyJpZCJdXSA9IChkLCBkKQogICAgICAgICAgICAgICAgZWxpZiBjdCA9PSAib3ZhbCI6CiAgICAgICAgICAgICAgICAgICAgcHJpbVthWyJpZCJdXSA9IChfbnVtKGNhLmdldCgid2lkdGgiKSksIF9udW0oY2EuZ2V0KCJoZWlnaHQiKSkpCgogICAgIyBMb2dpY2FsTmV0OiAoY29tcG9uZW50UmVmLCBwaW4pIC0+IG5ldAogICAgcGluX25ldCA9IHt9CiAgICBmb3IgZWwgaW4gcm9vdC5pdGVyKCk6CiAgICAgICAgaWYgX2xvY2FsKGVsLnRhZykubG93ZXIoKSA9PSAibG9naWNhbG5ldCI6CiAgICAgICAgICAgIG5ldCA9IF9maXJzdF9hdHRyKGVsLCAibmFtZSIsICJuZXRuYW1lIikKICAgICAgICAgICAgZm9yIGMgaW4gZWwuaXRlcigpOgogICAgICAgICAgICAgICAgaWYgX2xvY2FsKGMudGFnKS5sb3dlcigpID09ICJwaW5yZWYiOgogICAgICAgICAgICAgICAgICAgIGNyID0gX2ZpcnN0X2F0dHIoYywgImNvbXBvbmVudHJlZiIsICJjb21wb25lbnQiKQogICAgICAgICAgICAgICAgICAgIHBuID0gX2ZpcnN0X2F0dHIoYywgInBpbiIpCiAgICAgICAgICAgICAgICAgICAgaWYgY3IgYW5kIHBuIGFuZCBuZXQ6CiAgICAgICAgICAgICAgICAgICAgICAgIHBpbl9uZXRbKGNyLCBwbildID0gbmV0CgogICAgbGluZXMsIHZpYXMsIHBhZHMsIGNvbXBzID0gW10sIFtdLCBbXSwgW10KICAgIGFyY19uID0gMAogICAgIyDmt7HluqbkvJjlhYjkvKDpgJIgbGF5ZXJSZWYgLyBuZXQg5LiK5LiL5paHCiAgICBkZWYgd2FsayhlbCwgY3R4KToKICAgICAgICB0YWcgPSBfbG9jYWwoZWwudGFnKS5sb3dlcigpCiAgICAgICAgYSA9IF9hdHRycyhlbCkKICAgICAgICBjID0gZGljdChjdHgpCiAgICAgICAgZm9yIGtleSwgYWx0cyBpbiAoKCJsYXllciIsICgibGF5ZXJyZWYiLCAibGF5ZXIiLCAic2lkZSIpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAoIm5ldCIsICgibmV0IiwgIm5ldHJlZiIsICJuZXRuYW1lIikpKToKICAgICAgICAgICAgZm9yIGFsdCBpbiBhbHRzOgogICAgICAgICAgICAgICAgaWYgYS5nZXQoYWx0KToKICAgICAgICAgICAgICAgICAgICBjW2tleV0gPSBhW2FsdF0KICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgIGlmIHRhZyA9PSAiY29tcG9uZW50IjoKICAgICAgICAgICAgcmVmID0gX2ZpcnN0X2F0dHIoZWwsICJyZWZkZXMiLCAiZGVzaWduYXRvciIsICJuYW1lIiwgImlkIikKICAgICAgICAgICAgbG9jID0gX2NoaWxkKGVsLCAiTG9jYXRpb24iKQogICAgICAgICAgICBjb21wcy5hcHBlbmQoewogICAgICAgICAgICAgICAgImlkIjogcmVmLAogICAgICAgICAgICAgICAgImRlcyI6IHJlZiwKICAgICAgICAgICAgICAgICJsYXllciI6IGMuZ2V0KCJsYXllciIpIG9yIGEuZ2V0KCJsYXllcnJlZiIpIG9yIF9maXJzdF9hdHRyKGVsLCAic2lkZSIpLAogICAgICAgICAgICAgICAgIngiOiBfY29udihfbnVtKF9maXJzdF9hdHRyKGxvYywgIngiKSksIGspIGlmIGxvYyBpcyBub3QgTm9uZSBlbHNlIE5vbmUsCiAgICAgICAgICAgICAgICAieSI6IF9jb252KF9udW0oX2ZpcnN0X2F0dHIobG9jLCAieSIpKSwgaykgaWYgbG9jIGlzIG5vdCBOb25lIGVsc2UgTm9uZSwKICAgICAgICAgICAgfSkKICAgICAgICBlbGlmIHRhZyBpbiAoImxpbmUiLCAic2VnbWVudCIsICJwb2x5c3RlcHNlZ21lbnQiKToKICAgICAgICAgICAgeDEgPSBfbnVtKF9maXJzdF9hdHRyKGVsLCAic3RhcnR4IiwgIngxIikpCiAgICAgICAgICAgIHkxID0gX251bShfZmlyc3RfYXR0cihlbCwgInN0YXJ0eSIsICJ5MSIpKQogICAgICAgICAgICB4MiA9IF9udW0oX2ZpcnN0X2F0dHIoZWwsICJlbmR4IiwgIngyIikpCiAgICAgICAgICAgIHkyID0gX251bShfZmlyc3RfYXR0cihlbCwgImVuZHkiLCAieTIiKSkKICAgICAgICAgICAgc3QsIGVuID0gX2NoaWxkKGVsLCAiU3RhcnQiKSwgX2NoaWxkKGVsLCAiRW5kIikKICAgICAgICAgICAgaWYgc3QgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICB4MSA9IF9udW0oX2ZpcnN0X2F0dHIoc3QsICJ4IikpIGlmIHgxIGlzIE5vbmUgZWxzZSB4MQogICAgICAgICAgICAgICAgeTEgPSBfbnVtKF9maXJzdF9hdHRyKHN0LCAieSIpKSBpZiB5MSBpcyBOb25lIGVsc2UgeTEKICAgICAgICAgICAgaWYgZW4gaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICB4MiA9IF9udW0oX2ZpcnN0X2F0dHIoZW4sICJ4IikpIGlmIHgyIGlzIE5vbmUgZWxzZSB4MgogICAgICAgICAgICAgICAgeTIgPSBfbnVtKF9maXJzdF9hdHRyKGVuLCAieSIpKSBpZiB5MiBpcyBOb25lIGVsc2UgeTIKICAgICAgICAgICAgdyA9IF9udW0oX2ZpcnN0X2F0dHIoZWwsICJ3aWR0aCIsICJsaW5ld2lkdGgiKSkKICAgICAgICAgICAgaWYgdyBpcyBOb25lIGFuZCBfcmVmX2lkKGVsLCAiTGluZURlc2NSZWYiKToKICAgICAgICAgICAgICAgIHcgPSBsaW5lX2Rlc2MuZ2V0KF9yZWZfaWQoZWwsICJMaW5lRGVzY1JlZiIpKQogICAgICAgICAgICBpZiBOb25lIG5vdCBpbiAoeDEsIHkxLCB4MiwgeTIpIGFuZCB3IGlzIG5vdCBOb25lOgogICAgICAgICAgICAgICAgbGluZXMuYXBwZW5kKHsieDEiOiBfY29udih4MSwgayksICJ5MSI6IF9jb252KHkxLCBrKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIngyIjogX2NvbnYoeDIsIGspLCAieTIiOiBfY29udih5MiwgayksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ3IjogX2NvbnYodywgayksICJuZXQiOiBjLmdldCgibmV0IiksICJsYXllciI6IGMuZ2V0KCJsYXllciIpfSkKICAgICAgICBlbGlmIHRhZyBpbiAoImFyYyIsICJwb2x5c3RlcGFyYyIpOgogICAgICAgICAgICAjIOW8p+e6v+aMiei1t+e7iOeCueW8pui/keS8vO+8mue7n+iuoeWPr+eUqO+8jOeyvuehruW8p+mVv+S4jeS/neivgQogICAgICAgICAgICBub25sb2NhbCBhcmNfbgogICAgICAgICAgICBhcmNfbiArPSAxCiAgICAgICAgICAgIHgxID0gX251bShfZmlyc3RfYXR0cihlbCwgInN0YXJ0eCIsICJ4MSIpKQogICAgICAgICAgICB5MSA9IF9udW0oX2ZpcnN0X2F0dHIoZWwsICJzdGFydHkiLCAieTEiKSkKICAgICAgICAgICAgeDIgPSBfbnVtKF9maXJzdF9hdHRyKGVsLCAiZW5keCIsICJ4MiIpKQogICAgICAgICAgICB5MiA9IF9udW0oX2ZpcnN0X2F0dHIoZWwsICJlbmR5IiwgInkyIikpCiAgICAgICAgICAgIHcgPSBfbnVtKF9maXJzdF9hdHRyKGVsLCAid2lkdGgiLCAibGluZXdpZHRoIikpCiAgICAgICAgICAgIGlmIHcgaXMgTm9uZSBhbmQgX3JlZl9pZChlbCwgIkxpbmVEZXNjUmVmIik6CiAgICAgICAgICAgICAgICB3ID0gbGluZV9kZXNjLmdldChfcmVmX2lkKGVsLCAiTGluZURlc2NSZWYiKSkKICAgICAgICAgICAgaWYgTm9uZSBub3QgaW4gKHgxLCB5MSwgeDIsIHkyKSBhbmQgdyBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZCh7IngxIjogX2NvbnYoeDEsIGspLCAieTEiOiBfY29udih5MSwgayksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ4MiI6IF9jb252KHgyLCBrKSwgInkyIjogX2NvbnYoeTIsIGspLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAidyI6IF9jb252KHcsIGspLCAibmV0IjogYy5nZXQoIm5ldCIpLCAibGF5ZXIiOiBjLmdldCgibGF5ZXIiKX0pCiAgICAgICAgZWxpZiB0YWcgaW4gKCJwb2x5bGluZSIsICJwb2x5c3RlcCIpOgogICAgICAgICAgICBwdHMgPSBbKHgsIHkpIGZvciB4LCB5IGluCiAgICAgICAgICAgICAgICAgICAoKF9udW0oX2ZpcnN0X2F0dHIocCwgIngiKSksIF9udW0oX2ZpcnN0X2F0dHIocCwgInkiKSkpIGZvciBwIGluIGVsIGlmIF9sb2NhbChwLnRhZykubG93ZXIoKSBpbiAoInBvaW50IiwgImxvY2F0aW9uIikpCiAgICAgICAgICAgICAgICAgICBpZiB4IGlzIG5vdCBOb25lIGFuZCB5IGlzIG5vdCBOb25lXQogICAgICAgICAgICB3ID0gX251bShfZmlyc3RfYXR0cihlbCwgIndpZHRoIiwgImxpbmV3aWR0aCIpKQogICAgICAgICAgICBpZiB3IGlzIE5vbmUgYW5kIF9yZWZfaWQoZWwsICJMaW5lRGVzY1JlZiIpOgogICAgICAgICAgICAgICAgdyA9IGxpbmVfZGVzYy5nZXQoX3JlZl9pZChlbCwgIkxpbmVEZXNjUmVmIikpCiAgICAgICAgICAgIGlmIHcgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICBmb3IgKHgxLCB5MSksICh4MiwgeTIpIGluIHppcChwdHMsIHB0c1sxOl0pOgogICAgICAgICAgICAgICAgICAgIGxpbmVzLmFwcGVuZCh7IngxIjogX2NvbnYoeDEsIGspLCAieTEiOiBfY29udih5MSwgayksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAieDIiOiBfY29udih4MiwgayksICJ5MiI6IF9jb252KHkyLCBrKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ3IjogX2NvbnYodywgayksICJuZXQiOiBjLmdldCgibmV0IiksICJsYXllciI6IGMuZ2V0KCJsYXllciIpfSkKICAgICAgICBlbGlmIHRhZyA9PSAidmlhIjoKICAgICAgICAgICAgbG9jID0gX2NoaWxkKGVsLCAiTG9jYXRpb24iKQogICAgICAgICAgICB4ID0gX251bShfZmlyc3RfYXR0cihsb2MgaWYgbG9jIGlzIG5vdCBOb25lIGVsc2UgZWwsICJ4IikpCiAgICAgICAgICAgIHkgPSBfbnVtKF9maXJzdF9hdHRyKGxvYyBpZiBsb2MgaXMgbm90IE5vbmUgZWxzZSBlbCwgInkiKSkKICAgICAgICAgICAgZCA9IF9udW0oX2ZpcnN0X2F0dHIoZWwsICJkaWFtZXRlciIsICJvdXRlciIsICJzaXplIikpCiAgICAgICAgICAgIGhvbGUgPSBfbnVtKF9maXJzdF9hdHRyKGVsLCAiZHJpbGwiLCAiaG9sZWRpYW1ldGVyIiwgImhvbGUiKSkKICAgICAgICAgICAgZHIgPSBfY2hpbGQoZWwsICJEcmlsbCIpCiAgICAgICAgICAgIGlmIGRyIGlzIG5vdCBOb25lIGFuZCBob2xlIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBob2xlID0gX251bShfZmlyc3RfYXR0cihkciwgImRpYW1ldGVyIiwgImRyaWxsIikpCiAgICAgICAgICAgIGlmIHggaXMgbm90IE5vbmUgYW5kIHkgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICB2aWFzLmFwcGVuZCh7IngiOiBfY29udih4LCBrKSwgInkiOiBfY29udih5LCBrKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiZCI6IF9jb252KGQsIGspLCAiaCI6IF9jb252KGhvbGUsIGspLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICJuZXQiOiBjLmdldCgibmV0IiksICJsYXllciI6IGMuZ2V0KCJsYXllciIpfSkKICAgICAgICBlbGlmIHRhZyA9PSAicGFkIjoKICAgICAgICAgICAgbG9jID0gX2NoaWxkKGVsLCAiTG9jYXRpb24iKQogICAgICAgICAgICB4ID0gX251bShfZmlyc3RfYXR0cihsb2MgaWYgbG9jIGlzIG5vdCBOb25lIGVsc2UgZWwsICJ4IikpCiAgICAgICAgICAgIHkgPSBfbnVtKF9maXJzdF9hdHRyKGxvYyBpZiBsb2MgaXMgbm90IE5vbmUgZWxzZSBlbCwgInkiKSkKICAgICAgICAgICAgdyA9IF9udW0oX2ZpcnN0X2F0dHIoZWwsICJ3aWR0aCIpKQogICAgICAgICAgICBoID0gX251bShfZmlyc3RfYXR0cihlbCwgImhlaWdodCIpKQogICAgICAgICAgICBwcmVmID0gX3JlZl9pZChlbCwgIlN0YW5kYXJkUHJpbWl0aXZlUmVmIikKICAgICAgICAgICAgaWYgKHcgaXMgTm9uZSBvciBoIGlzIE5vbmUpIGFuZCBwcmVmOgogICAgICAgICAgICAgICAgcHcsIHBoID0gcHJpbS5nZXQocHJlZiwgKE5vbmUsIE5vbmUpKQogICAgICAgICAgICAgICAgdyA9IHB3IGlmIHcgaXMgTm9uZSBlbHNlIHcKICAgICAgICAgICAgICAgIGggPSBwaCBpZiBoIGlzIE5vbmUgZWxzZSBoCiAgICAgICAgICAgIGhvbGUgPSBfbnVtKF9maXJzdF9hdHRyKGVsLCAiaG9sZSIsICJkcmlsbCIsICJob2xlZGlhbWV0ZXIiKSkKICAgICAgICAgICAgZHIgPSBfY2hpbGQoZWwsICJEcmlsbCIpCiAgICAgICAgICAgIGlmIGRyIGlzIG5vdCBOb25lIGFuZCBob2xlIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBob2xlID0gX251bShfZmlyc3RfYXR0cihkciwgImRpYW1ldGVyIiwgImRyaWxsIikpCiAgICAgICAgICAgIG5ldCA9IGMuZ2V0KCJuZXQiKQogICAgICAgICAgICBpZiBub3QgbmV0OgogICAgICAgICAgICAgICAgcHIgPSBfY2hpbGQoZWwsICJQaW5SZWYiKQogICAgICAgICAgICAgICAgaWYgcHIgaXMgbm90IE5vbmU6CiAgICAgICAgICAgICAgICAgICAgcmVmID0gX2ZpcnN0X2F0dHIocHIsICJjb21wb25lbnRyZWYiLCAiY29tcG9uZW50IikKICAgICAgICAgICAgICAgICAgICBwaW4gPSBfZmlyc3RfYXR0cihwciwgInBpbiIpCiAgICAgICAgICAgICAgICAgICAgbmV0ID0gcGluX25ldC5nZXQoKHJlZiwgcGluKSkKICAgICAgICAgICAgaWYgeCBpcyBub3QgTm9uZSBhbmQgeSBpcyBub3QgTm9uZToKICAgICAgICAgICAgICAgIHBhZHMuYXBwZW5kKHsieCI6IF9jb252KHgsIGspLCAieSI6IF9jb252KHksIGspLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ3IjogX2NvbnYodywgayksICJoIjogX2NvbnYoaCwgayksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgImhvbGUiOiBfY29udihob2xlLCBrKSwgIm5ldCI6IG5ldCwgImxheWVyIjogYy5nZXQoImxheWVyIil9KQogICAgICAgIGZvciBjaGlsZCBpbiBlbDoKICAgICAgICAgICAgd2FsayhjaGlsZCwgYykKCiAgICB3YWxrKHJvb3QsIHt9KQogICAgaWYgYXJjX246CiAgICAgICAgcHJpbnQoIlt3YXJuXSAlZCDlpITlvKflvaLmjInotbfnu4jngrnlvKbov5HkvLzvvIjnur/lrr3nu5/orqHlj6/nlKjvvIzlvKfplb8v57K+56Gu6Ze06Led5Lya5YGP5beu77yJIiAlIGFyY19uLCBmaWxlPXN5cy5zdGRlcnIpCiAgICByZXR1cm4geyJsaW5lcyI6IGxpbmVzLCAidmlhcyI6IHZpYXMsICJwYWRzIjogcGFkcywgImNvbXBzIjogY29tcHN9CgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIENTViAvIEpTT04KZGVmIF9maW5kX2NzdihwYXRocywga2V5d29yZHMpOgogICAgZm9yIHAgaW4gcGF0aHM6CiAgICAgICAgbG93ID0gb3MucGF0aC5iYXNlbmFtZShwKS5sb3dlcigpCiAgICAgICAgaWYgYW55KGsgaW4gbG93IGZvciBrIGluIGtleXdvcmRzKToKICAgICAgICAgICAgcmV0dXJuIHAKICAgIHJldHVybiBOb25lCgoKZGVmIF9yZWFkX2NzdihwYXRoLCB0YWJsZSwgZmllbGRzLCBrKToKICAgIGlmIG5vdCBwYXRoIG9yIG5vdCBvcy5wYXRoLmlzZmlsZShwYXRoKToKICAgICAgICByZXR1cm4gW10KICAgIHdpdGggb3BlbihwYXRoLCBlbmNvZGluZz0idXRmLTgtc2lnIiwgbmV3bGluZT0iIikgYXMgZjoKICAgICAgICByZXR1cm4gW19ub3JtX3JvdyhyLCBmaWVsZHMsIGssIHRhYmxlKSBmb3IgciBpbiBjc3YuRGljdFJlYWRlcihmKV0KCgpkZWYgX3BhcnNlX2Nzdihzb3VyY2UsIGV4cGxpY2l0LCB1bml0PSJtbSIpOgogICAgaWYgdW5pdC5sb3dlcigpIG5vdCBpbiBUT19NSUw6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigi5pyq55+l5Y2V5L2NOiAlcyIgJSB1bml0KQogICAgayA9IFRPX01JTFt1bml0Lmxvd2VyKCldCiAgICBleCA9IHtrZXk6IG9zLnBhdGguZXhwYW5kdXNlcih2KSBpZiB2IGVsc2UgTm9uZSBmb3Iga2V5LCB2IGluIGV4cGxpY2l0Lml0ZW1zKCl9CiAgICBpZiBvcy5wYXRoLmlzZGlyKHNvdXJjZSk6CiAgICAgICAgYWxsX2NzdiA9IFtvcy5wYXRoLmpvaW4oc291cmNlLCBmKSBmb3IgZiBpbiBzb3J0ZWQob3MubGlzdGRpcihzb3VyY2UpKSBpZiBmLmxvd2VyKCkuZW5kc3dpdGgoIi5jc3YiKV0KICAgIGVsaWYgb3MucGF0aC5pc2ZpbGUoc291cmNlKToKICAgICAgICBhbGxfY3N2ID0gW3NvdXJjZV0KICAgIGVsc2U6CiAgICAgICAgcmFpc2UgRmlsZU5vdEZvdW5kRXJyb3IoIkNTViDot6/lvoTkuI3lrZjlnKg6ICVzIiAlIHNvdXJjZSkKICAgIHJldHVybiB7CiAgICAgICAgImxpbmVzIjogX3JlYWRfY3N2KGV4LmdldCgibGluZXMiKSBvciBfZmluZF9jc3YoYWxsX2NzdiwgKCJsaW5lIiwgInRyYWNrIiwgInNlZ21lbnQiKSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICJsaW5lcyIsICgieDEiLCAieTEiLCAieDIiLCAieTIiLCAidyIsICJuZXQiLCAibGF5ZXIiKSwgayksCiAgICAgICAgInZpYXMiOiBfcmVhZF9jc3YoZXguZ2V0KCJ2aWFzIikgb3IgX2ZpbmRfY3N2KGFsbF9jc3YsICgidmlhIiwpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAidmlhcyIsICgieCIsICJ5IiwgImQiLCAiaG9sZSIsICJuZXQiLCAibGF5ZXIiKSwgayksCiAgICAgICAgInBhZHMiOiBfcmVhZF9jc3YoZXguZ2V0KCJwYWRzIikgb3IgX2ZpbmRfY3N2KGFsbF9jc3YsICgicGFkIiwpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAicGFkcyIsICgieCIsICJ5IiwgInciLCAiaCIsICJob2xlIiwgIm5ldCIsICJsYXllciIpLCBrKSwKICAgICAgICAiY29tcHMiOiBfcmVhZF9jc3YoZXguZ2V0KCJjb21wcyIpIG9yIF9maW5kX2NzdihhbGxfY3N2LCAoImNvbXAiLCAiY29tcG9uZW50IikpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAiY29tcHMiLCAoImlkIiwgImRlcyIsICJsYXllciIpLCBrKSwKICAgIH0KCgpkZWYgX3BhcnNlX2pzb24ocGF0aCwgdW5pdD0ibW0iKToKICAgIGlmIHVuaXQubG93ZXIoKSBub3QgaW4gVE9fTUlMOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIuacquefpeWNleS9jTogJXMiICUgdW5pdCkKICAgIGsgPSBUT19NSUxbdW5pdC5sb3dlcigpXQogICAgcmF3ID0ganNvbi5sb2FkKG9wZW4ocGF0aCwgZW5jb2Rpbmc9InV0Zi04IikpCiAgICBpZiBub3QgaXNpbnN0YW5jZShyYXcsIGRpY3QpOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIkpTT04g6aG25bGC5b+F6aG75piv5a+56LGhIikKICAgIGZpZWxkcyA9IHsibGluZXMiOiAoIngxIiwgInkxIiwgIngyIiwgInkyIiwgInciLCAibmV0IiwgImxheWVyIiksCiAgICAgICAgICAgICAgInZpYXMiOiAoIngiLCAieSIsICJkIiwgImhvbGUiLCAibmV0IiwgImxheWVyIiksCiAgICAgICAgICAgICAgInBhZHMiOiAoIngiLCAieSIsICJ3IiwgImgiLCAiaG9sZSIsICJuZXQiLCAibGF5ZXIiKSwKICAgICAgICAgICAgICAiY29tcHMiOiAoImlkIiwgImRlcyIsICJsYXllciIpfQogICAgb3V0ID0ge30KICAgIGZvciBrZXksIGZzIGluIGZpZWxkcy5pdGVtcygpOgogICAgICAgIGFyciA9IHJhdy5nZXQoa2V5KSBvciBbXQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKGFyciwgbGlzdCk6CiAgICAgICAgICAgIGFyciA9IFtdCiAgICAgICAgb3V0W2tleV0gPSBbX25vcm1fcm93KHIsIGZzLCBrLCBrZXkpIGlmIGlzaW5zdGFuY2UociwgZGljdCkgZWxzZSB7fSBmb3IgciBpbiBhcnJdCiAgICByZXR1cm4gb3V0CgoKZGVmIG1haW4oKToKICAgIF91dGY4KCkKICAgIGFwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IkFEIC8gQ2FkZW5jZSAvIEtpQ2FkIOKGkiDnu5/kuIAgUENCIOW/q+eFpyIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tZnJvbSIsIGRlc3Q9ImtpbmQiLCByZXF1aXJlZD1UcnVlLCBjaG9pY2VzPVsiaXBjMjU4MSIsICJjc3YiLCAianNvbiJdKQogICAgYXAuYWRkX2FyZ3VtZW50KCJzb3VyY2UiLCBuYXJncz0iPyIsIGhlbHA9IklQQy0yNTgxICguY3ZnLy54bWwpIC8gQ1NWIOebruW9lSAvIEpTT04g5paH5Lu2IikKICAgIGZvciBrZXkgaW4gKCJsaW5lcyIsICJ2aWFzIiwgInBhZHMiLCAiY29tcHMiKToKICAgICAgICBhcC5hZGRfYXJndW1lbnQoIi0tIiArIGtleSwgZGVzdD1rZXksIGhlbHA9IuaYvuW8j+aMh+WumuivpeihqCBDU1Yg6Lev5b6EIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS11bml0IiwgZGVmYXVsdD0ibW0iLCBjaG9pY2VzPWxpc3QoVE9fTUlMKSwgaGVscD0i6L6T5YWl5Y2V5L2N77yI6L6T5Ye65oGS5Li6IG1pbO+8iSIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi1vIiwgIi0tb3V0IiwgaGVscD0i6L6T5Ye65b+r54WnIEpTT07vvJvnnIHnlaXliJnmiZPljbDliLAgc3Rkb3V0IikKICAgIGEgPSBhcC5wYXJzZV9hcmdzKCkKICAgIGV4cGxpY2l0ID0ge2tleTogZ2V0YXR0cihhLCBrZXkpIGZvciBrZXkgaW4gKCJsaW5lcyIsICJ2aWFzIiwgInBhZHMiLCAiY29tcHMiKX0KICAgIHRyeToKICAgICAgICBpZiBhLmtpbmQgPT0gImlwYzI1ODEiOgogICAgICAgICAgICBpZiBub3QgYS5zb3VyY2U6CiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKCItLWZyb20gaXBjMjU4MSDpnIDopoEgWE1MIOaWh+S7tui3r+W+hCIpCiAgICAgICAgICAgIHNuYXAgPSBfcGFyc2VfaXBjMjU4MShhLnNvdXJjZSwgYS51bml0KQogICAgICAgIGVsaWYgYS5raW5kID09ICJjc3YiOgogICAgICAgICAgICBpZiBub3QgYS5zb3VyY2UgYW5kIG5vdCBhbnkoZXhwbGljaXQudmFsdWVzKCkpOgogICAgICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiLS1mcm9tIGNzdiDpnIDopoHnm67lvZUv5paH5Lu26Lev5b6E5oiWIC0tbGluZXMvLi4uIOaYvuW8j+aMh+WumiIpCiAgICAgICAgICAgIHNuYXAgPSBfcGFyc2VfY3N2KGEuc291cmNlIG9yICIiLCBleHBsaWNpdCwgYS51bml0KQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGlmIG5vdCBhLnNvdXJjZToKICAgICAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIi0tZnJvbSBqc29uIOmcgOimgSBKU09OIOaWh+S7tui3r+W+hCIpCiAgICAgICAgICAgIHNuYXAgPSBfcGFyc2VfanNvbihhLnNvdXJjZSwgYS51bml0KQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHByaW50KCLlr7zlhaXlpLHotKUgKCVzKTogJXMiICUgKGEua2luZCwgZSksIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICByZXR1cm4gMQogICAgbiA9IHtrOiBsZW4odikgZm9yIGssIHYgaW4gc25hcC5pdGVtcygpfQogICAgaWYgc3VtKG4udmFsdWVzKCkpID09IDA6CiAgICAgICAgcHJpbnQoIuWvvOWFpeS4uuepuu+8mmxpbmVzL3ZpYXMvcGFkcy9jb21wcyDlhaggMCDigJTigJQg5qOA5p+l5a+85Ye66YCJ6aG55LiOIC0tdW5pdO+8jOS4jeimgeaKiuepuuW/q+eFp+W9k+S9nOKAnOayoemXrumimOKAneOAgiIsCiAgICAgICAgICAgICAgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAxCiAgICBwcmludCgi5a+85YWl57uf6K6hIChtaWwpOiBsaW5lcz0lZCB2aWFzPSVkIHBhZHM9JWQgY29tcHM9JWQiICUgKG5bImxpbmVzIl0sIG5bInZpYXMiXSwgblsicGFkcyJdLCBuWyJjb21wcyJdKSwKICAgICAgICAgIGZpbGU9c3lzLnN0ZGVycikKICAgIHRleHQgPSBqc29uLmR1bXBzKHNuYXAsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTEpCiAgICBpZiBhLm91dDoKICAgICAgICB3aXRoIG9wZW4oYS5vdXQsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZSh0ZXh0ICsgIlxuIikKICAgICAgICBwcmludCgic25hcHNob3QgLT4iLCBhLm91dCwgZmlsZT1zeXMuc3RkZXJyKQogICAgZWxzZToKICAgICAgICBwcmludCh0ZXh0KQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgc3lzLmV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""pcb_import.py — 把非嘉立创 EDA 的板级数据转成统一快照（纯标准库）
+
+统一快照格式与 lc_gateway.py snapshot() 一致，可直接喂给 pcb_audit.py 与
+pcb_signal_check.py：
+  {"lines":[{"x1","y1","x2","y2","w","net","layer"}],   # 单位 mil
+   "vias": [{"x","y","d","h","net","layer"}],
+   "pads": [{"x","y","w","h","hole","net","layer"}],
+   "comps":[{"id","des","layer"}]}
+
+输入（三选一）：
+  ipc2581  Altium Designer: File > Fabrication Outputs > IPC-2581（常见 .cvg）
+           Cadence Allegro / OrCAD、KiCad 8+、Zuken 的 IPC-2581 XML
+  csv      任意 EDA 导出的 4 个 CSV：lines/tracks、vias、pads、comps
+  json     已有 JSON（字段别名自动归一，可按 --unit 换算）
+
+用法：
+  python scripts/pcb_import.py --from ipc2581 board.cvg -o snap.json [--unit mm|mil|inch]
+  python scripts/pcb_import.py --from csv ./csv_dir -o snap.json [--unit mm]
+  python scripts/pcb_import.py --from csv --lines a.csv --vias b.csv -o snap.json
+  python scripts/pcb_import.py --from json raw.json -o snap.json [--unit mm]
+
+说明：
+  · 输出坐标与尺寸统一为 mil（pcb_audit.py / pcb_signal_check.py 的约定）。
+  · CSV 列名大小写不敏感，支持常见别名；不足字段留空，绝不臆造数值。
+  · IPC-2581 的弧形按起终点弦近似并在 stderr 提示；缺单位声明时按 --unit（默认 mm）。
+  · 导入结果为空（4 类图元全 0）时返回 1，不静默输出空快照。
+"""
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+TO_MIL = {"mm": 39.37007874, "mil": 1.0, "inch": 1000.0, "in": 1000.0, "cm": 393.7007874}
+
+_XY = {"x": ("x", "posx", "pos_x", "centerx", "center_x"),
+       "y": ("y", "posy", "pos_y", "centery", "center_y")}
+_NET_LAYER = {"net": ("net", "net_name", "netname", "netref"),
+              "layer": ("layer", "layer_ref", "layerref", "side")}
+_HOLE = ("hole", "hole_size", "drill", "drill_size", "hole_diameter")
+ALIASES = {
+    "lines": dict(_XY, **_NET_LAYER, **{
+        "x1": ("x1", "startx", "start_x", "sx"), "y1": ("y1", "starty", "start_y", "sy"),
+        "x2": ("x2", "endx", "end_x", "ex"), "y2": ("y2", "endy", "end_y", "ey"),
+        "w": ("w", "width", "line_width", "trace_width", "track_width", "rout_width")}),
+    "vias": dict(_XY, **_NET_LAYER, **{
+        "d": ("d", "outer", "diameter", "size", "pad_size"), "hole": _HOLE}),
+    "pads": dict(_XY, **_NET_LAYER, **{
+        "w": ("w", "width", "size_x", "pad_width"),
+        "h": ("h", "height", "size_y", "pad_height"), "hole": _HOLE}),
+    "comps": dict(_NET_LAYER, **{
+        "id": ("id", "refdes", "ref_des", "reference", "uid"),
+        "des": ("des", "designator", "refdes", "ref_des", "reference", "name")}),
+}
+
+
+def _utf8():
+    for s in (sys.stdout, sys.stderr):
+        try:
+            s.reconfigure(encoding="utf-8")
+        except Exception:
+            pass
+
+
+def _num(v, default=None):
+    if v is None or v == "":
+        return default
+    try:
+        f = float(v)
+        return f if f == f and abs(f) != float("inf") else default
+    except (TypeError, ValueError):
+        return default
+
+
+def _conv(v, k):
+    return None if v is None else round(v * k, 4)
+
+
+def _local(tag):
+    return tag.rsplit("}", 1)[-1] if "}" in tag else tag
+
+
+def _attrs(el):
+    return {_local(k).lower(): v for k, v in el.attrib.items()}
+
+
+def _child(el, name):
+    for c in el:
+        if _local(c.tag).lower() == name.lower():
+            return c
+    return None
+
+
+def _ref_id(el, name):
+    """引用 ID：兼容 <Line x lineDescRef="LD1"/> 与 <Line><LineDescRef id="LD1"/></Line>。"""
+    v = _attrs(el).get(name.lower())
+    if v:
+        return v
+    ref = _child(el, name)
+    return _first_attr(ref, "id", "ref") if ref is not None else None
+
+
+def _first_attr(el, *keys, default=None):
+    a = _attrs(el)
+    for k in keys:
+        for ak, av in a.items():
+            if ak.lower() == k.lower() and av not in (None, ""):
+                return av
+    return default
+
+
+def _row_get(row, key, table="lines"):
+    """按表专属别名表取 CSV / JSON 行中的值。"""
+    keys = ALIASES.get(table, {}).get(key, (key,))
+    low = {str(k).lower().strip().replace(" ", "_"): v for k, v in row.items()}
+    for k in keys:
+        if k in low and low[k] not in (None, ""):
+            return low[k]
+    return None
+
+
+def _norm_row(row, fields, k, table):
+    out = {}
+    for f in fields:
+        raw = _row_get(row, f, table)
+        if f in ("x1", "y1", "x2", "y2", "x", "y", "w", "h", "d", "hole"):
+            v = _num(raw)
+            out[f] = _conv(v, k) if v is not None else None
+        else:
+            out[f] = str(raw).strip() if raw not in (None, "") else None
+    return out
+
+
+# ---------------------------------------------------------------- IPC-2581
+def _parse_ipc2581(path, unit="mm"):
+    """宽容解析 IPC-2581 A/B/C（Altium .cvg / Allegro / KiCad 等）。"""
+    if unit.lower() not in TO_MIL:
+        raise ValueError("未知单位: %s" % unit)
+    k = TO_MIL[unit.lower()]
+    tree = ET.parse(path)
+    root = tree.getroot()
+    declared = _first_attr(root, "units", "unit")
+    if declared:
+        du = declared.lower()
+        if du in TO_MIL:
+            k = TO_MIL[du]
+        else:
+            print("[warn] 无法识别 XML 声明单位 %r，沿用 --unit=%s" % (declared, unit), file=sys.stderr)
+
+    # 轻量字典：LineDesc(lineWidth) 与 StandardPrimitive(Rect/Circle) 尺寸
+    line_desc, prim = {}, {}
+    for el in root.iter():
+        tag = _local(el.tag).lower()
+        a = _attrs(el)
+        if tag == "linedesc" and a.get("id"):
+            w = _num(a.get("linewidth") or a.get("width"))
+            if w is not None:
+                line_desc[a["id"]] = w  # 原始单位，后续统一乘 k
+        elif tag == "standardprimitive" and a.get("id"):
+            for c in el:
+                ct = _local(c.tag).lower()
+                ca = _attrs(c)
+                if ct == "rect":
+                    prim[a["id"]] = (_num(ca.get("x")), _num(ca.get("y")))
+                elif ct == "circle":
+                    d = _num(ca.get("diameter"))
+                    prim[a["id"]] = (d, d)
+                elif ct == "oval":
+                    prim[a["id"]] = (_num(ca.get("width")), _num(ca.get("height")))
+
+    # LogicalNet: (componentRef, pin) -> net
+    pin_net = {}
+    for el in root.iter():
+        if _local(el.tag).lower() == "logicalnet":
+            net = _first_attr(el, "name", "netname")
+            for c in el.iter():
+                if _local(c.tag).lower() == "pinref":
+                    cr = _first_attr(c, "componentref", "component")
+                    pn = _first_attr(c, "pin")
+                    if cr and pn and net:
+                        pin_net[(cr, pn)] = net
+
+    lines, vias, pads, comps = [], [], [], []
+    arc_n = 0
+    # 深度优先传递 layerRef / net 上下文
+    def walk(el, ctx):
+        tag = _local(el.tag).lower()
+        a = _attrs(el)
+        c = dict(ctx)
+        for key, alts in (("layer", ("layerref", "layer", "side")),
+                          ("net", ("net", "netref", "netname"))):
+            for alt in alts:
+                if a.get(alt):
+                    c[key] = a[alt]
+                    break
+        if tag == "component":
+            ref = _first_attr(el, "refdes", "designator", "name", "id")
+            loc = _child(el, "Location")
+            comps.append({
+                "id": ref,
+                "des": ref,
+                "layer": c.get("layer") or a.get("layerref") or _first_attr(el, "side"),
+                "x": _conv(_num(_first_attr(loc, "x")), k) if loc is not None else None,
+                "y": _conv(_num(_first_attr(loc, "y")), k) if loc is not None else None,
+            })
+        elif tag in ("line", "segment", "polystepsegment"):
+            x1 = _num(_first_attr(el, "startx", "x1"))
+            y1 = _num(_first_attr(el, "starty", "y1"))
+            x2 = _num(_first_attr(el, "endx", "x2"))
+            y2 = _num(_first_attr(el, "endy", "y2"))
+            st, en = _child(el, "Start"), _child(el, "End")
+            if st is not None:
+                x1 = _num(_first_attr(st, "x")) if x1 is None else x1
+                y1 = _num(_first_attr(st, "y")) if y1 is None else y1
+            if en is not None:
+                x2 = _num(_first_attr(en, "x")) if x2 is None else x2
+                y2 = _num(_first_attr(en, "y")) if y2 is None else y2
+            w = _num(_first_attr(el, "width", "linewidth"))
+            if w is None and _ref_id(el, "LineDescRef"):
+                w = line_desc.get(_ref_id(el, "LineDescRef"))
+            if None not in (x1, y1, x2, y2) and w is not None:
+                lines.append({"x1": _conv(x1, k), "y1": _conv(y1, k),
+                              "x2": _conv(x2, k), "y2": _conv(y2, k),
+                              "w": _conv(w, k), "net": c.get("net"), "layer": c.get("layer")})
+        elif tag in ("arc", "polysteparc"):
+            # 弧线按起终点弦近似：统计可用，精确弧长不保证
+            nonlocal arc_n
+            arc_n += 1
+            x1 = _num(_first_attr(el, "startx", "x1"))
+            y1 = _num(_first_attr(el, "starty", "y1"))
+            x2 = _num(_first_attr(el, "endx", "x2"))
+            y2 = _num(_first_attr(el, "endy", "y2"))
+            w = _num(_first_attr(el, "width", "linewidth"))
+            if w is None and _ref_id(el, "LineDescRef"):
+                w = line_desc.get(_ref_id(el, "LineDescRef"))
+            if None not in (x1, y1, x2, y2) and w is not None:
+                lines.append({"x1": _conv(x1, k), "y1": _conv(y1, k),
+                              "x2": _conv(x2, k), "y2": _conv(y2, k),
+                              "w": _conv(w, k), "net": c.get("net"), "layer": c.get("layer")})
+        elif tag in ("polyline", "polystep"):
+            pts = [(x, y) for x, y in
+                   ((_num(_first_attr(p, "x")), _num(_first_attr(p, "y"))) for p in el if _local(p.tag).lower() in ("point", "location"))
+                   if x is not None and y is not None]
+            w = _num(_first_attr(el, "width", "linewidth"))
+            if w is None and _ref_id(el, "LineDescRef"):
+                w = line_desc.get(_ref_id(el, "LineDescRef"))
+            if w is not None:
+                for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
+                    lines.append({"x1": _conv(x1, k), "y1": _conv(y1, k),
+                                  "x2": _conv(x2, k), "y2": _conv(y2, k),
+                                  "w": _conv(w, k), "net": c.get("net"), "layer": c.get("layer")})
+        elif tag == "via":
+            loc = _child(el, "Location")
+            x = _num(_first_attr(loc if loc is not None else el, "x"))
+            y = _num(_first_attr(loc if loc is not None else el, "y"))
+            d = _num(_first_attr(el, "diameter", "outer", "size"))
+            hole = _num(_first_attr(el, "drill", "holediameter", "hole"))
+            dr = _child(el, "Drill")
+            if dr is not None and hole is None:
+                hole = _num(_first_attr(dr, "diameter", "drill"))
+            if x is not None and y is not None:
+                vias.append({"x": _conv(x, k), "y": _conv(y, k),
+                             "d": _conv(d, k), "h": _conv(hole, k),
+                             "net": c.get("net"), "layer": c.get("layer")})
+        elif tag == "pad":
+            loc = _child(el, "Location")
+            x = _num(_first_attr(loc if loc is not None else el, "x"))
+            y = _num(_first_attr(loc if loc is not None else el, "y"))
+            w = _num(_first_attr(el, "width"))
+            h = _num(_first_attr(el, "height"))
+            pref = _ref_id(el, "StandardPrimitiveRef")
+            if (w is None or h is None) and pref:
+                pw, ph = prim.get(pref, (None, None))
+                w = pw if w is None else w
+                h = ph if h is None else h
+            hole = _num(_first_attr(el, "hole", "drill", "holediameter"))
+            dr = _child(el, "Drill")
+            if dr is not None and hole is None:
+                hole = _num(_first_attr(dr, "diameter", "drill"))
+            net = c.get("net")
+            if not net:
+                pr = _child(el, "PinRef")
+                if pr is not None:
+                    ref = _first_attr(pr, "componentref", "component")
+                    pin = _first_attr(pr, "pin")
+                    net = pin_net.get((ref, pin))
+            if x is not None and y is not None:
+                pads.append({"x": _conv(x, k), "y": _conv(y, k),
+                             "w": _conv(w, k), "h": _conv(h, k),
+                             "hole": _conv(hole, k), "net": net, "layer": c.get("layer")})
+        for child in el:
+            walk(child, c)
+
+    walk(root, {})
+    if arc_n:
+        print("[warn] %d 处弧形按起终点弦近似（线宽统计可用，弧长/精确间距会偏差）" % arc_n, file=sys.stderr)
+    return {"lines": lines, "vias": vias, "pads": pads, "comps": comps}
+
+
+# ---------------------------------------------------------------- CSV / JSON
+def _find_csv(paths, keywords):
+    for p in paths:
+        low = os.path.basename(p).lower()
+        if any(k in low for k in keywords):
+            return p
+    return None
+
+
+def _read_csv(path, table, fields, k):
+    if not path or not os.path.isfile(path):
+        return []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return [_norm_row(r, fields, k, table) for r in csv.DictReader(f)]
+
+
+def _parse_csv(source, explicit, unit="mm"):
+    if unit.lower() not in TO_MIL:
+        raise ValueError("未知单位: %s" % unit)
+    k = TO_MIL[unit.lower()]
+    ex = {key: os.path.expanduser(v) if v else None for key, v in explicit.items()}
+    if os.path.isdir(source):
+        all_csv = [os.path.join(source, f) for f in sorted(os.listdir(source)) if f.lower().endswith(".csv")]
+    elif os.path.isfile(source):
+        all_csv = [source]
+    else:
+        raise FileNotFoundError("CSV 路径不存在: %s" % source)
+    return {
+        "lines": _read_csv(ex.get("lines") or _find_csv(all_csv, ("line", "track", "segment")),
+                           "lines", ("x1", "y1", "x2", "y2", "w", "net", "layer"), k),
+        "vias": _read_csv(ex.get("vias") or _find_csv(all_csv, ("via",)),
+                          "vias", ("x", "y", "d", "hole", "net", "layer"), k),
+        "pads": _read_csv(ex.get("pads") or _find_csv(all_csv, ("pad",)),
+                          "pads", ("x", "y", "w", "h", "hole", "net", "layer"), k),
+        "comps": _read_csv(ex.get("comps") or _find_csv(all_csv, ("comp", "component")),
+                           "comps", ("id", "des", "layer"), k),
+    }
+
+
+def _parse_json(path, unit="mm"):
+    if unit.lower() not in TO_MIL:
+        raise ValueError("未知单位: %s" % unit)
+    k = TO_MIL[unit.lower()]
+    raw = json.load(open(path, encoding="utf-8"))
+    if not isinstance(raw, dict):
+        raise ValueError("JSON 顶层必须是对象")
+    fields = {"lines": ("x1", "y1", "x2", "y2", "w", "net", "layer"),
+              "vias": ("x", "y", "d", "hole", "net", "layer"),
+              "pads": ("x", "y", "w", "h", "hole", "net", "layer"),
+              "comps": ("id", "des", "layer")}
+    out = {}
+    for key, fs in fields.items():
+        arr = raw.get(key) or []
+        if not isinstance(arr, list):
+            arr = []
+        out[key] = [_norm_row(r, fs, k, key) if isinstance(r, dict) else {} for r in arr]
+    return out
+
+
+def main():
+    _utf8()
+    ap = argparse.ArgumentParser(description="AD / Cadence / KiCad → 统一 PCB 快照")
+    ap.add_argument("--from", dest="kind", required=True, choices=["ipc2581", "csv", "json"])
+    ap.add_argument("source", nargs="?", help="IPC-2581 (.cvg/.xml) / CSV 目录 / JSON 文件")
+    for key in ("lines", "vias", "pads", "comps"):
+        ap.add_argument("--" + key, dest=key, help="显式指定该表 CSV 路径")
+    ap.add_argument("--unit", default="mm", choices=list(TO_MIL), help="输入单位（输出恒为 mil）")
+    ap.add_argument("-o", "--out", help="输出快照 JSON；省略则打印到 stdout")
+    a = ap.parse_args()
+    explicit = {key: getattr(a, key) for key in ("lines", "vias", "pads", "comps")}
+    try:
+        if a.kind == "ipc2581":
+            if not a.source:
+                raise ValueError("--from ipc2581 需要 XML 文件路径")
+            snap = _parse_ipc2581(a.source, a.unit)
+        elif a.kind == "csv":
+            if not a.source and not any(explicit.values()):
+                raise ValueError("--from csv 需要目录/文件路径或 --lines/... 显式指定")
+            snap = _parse_csv(a.source or "", explicit, a.unit)
+        else:
+            if not a.source:
+                raise ValueError("--from json 需要 JSON 文件路径")
+            snap = _parse_json(a.source, a.unit)
+    except Exception as e:
+        print("导入失败 (%s): %s" % (a.kind, e), file=sys.stderr)
+        return 1
+    n = {k: len(v) for k, v in snap.items()}
+    if sum(n.values()) == 0:
+        print("导入为空：lines/vias/pads/comps 全 0 —— 检查导出选项与 --unit，不要把空快照当作“没问题”。",
+              file=sys.stderr)
+        return 1
+    print("导入统计 (mil): lines=%d vias=%d pads=%d comps=%d" % (n["lines"], n["vias"], n["pads"], n["comps"]),
+          file=sys.stderr)
+    text = json.dumps(snap, ensure_ascii=False, indent=1)
+    if a.out:
+        with open(a.out, "w", encoding="utf-8") as f:
+            f.write(text + "\n")
+        print("snapshot ->", a.out, file=sys.stderr)
+    else:
+        print(text)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

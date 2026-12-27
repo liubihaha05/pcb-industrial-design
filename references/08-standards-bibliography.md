@@ -1,1 +1,140 @@
-IyAwOCDCtyDmoIflh4bkuI7mlofnjK7kvp3mja7vvIjpmIjlgLzpgJDmnaHmuq/mupDvvIkKCj4gKirnm67lvZUqKu+8mjEg5L6d5o2u5YiG57qnIMK3IDIg5qCH5YeG5riF5Y2V77yISVBDL0otU1RE77yJwrcgMyDkuabnsY0gwrcgNCDoiq/niYfljoLlupTnlKjnrJTorrAgwrcgNSDpmIjlgLzpgJDmnaHmuq/mupDooaggwrcgNiDlt7Lov4fml7Yv5pyJ5LqJ6K6u55qE6KeE5YiZIMK3IDcg5oCO5LmI5byV55SoCgrmnKzmlofku7blm57nrZTkuIDkuKrpl67popjvvJoqKuaKgOiDvemHjOeahOavj+S4quaVsOWtl++8jOaYr+WTquadpeeahOOAgeacieWkmuehrOOAgeiDveS4jeiDveW9k+e6oue6v+OAgioqCuWHoeaYr+aghyBDL0Qg55qE5pWw5a2X77yM5bGe5LqO4oCc57uP6aqM55uu5qCH4oCd77yM5oql5ZGK6YeM5b+F6aG75YaZ5piO4oCc57uP6aqM5YC877yM5peg5qCH5YeG5by65Yi24oCd77yb5o2i5p2/L+aNouadv+WOguimgemHjeaWsOehruiupOOAggoKLS0tCgojIyAxLiDkvp3mja7liIbnuqcKCnwg57qnIHwg57G75Z6LIHwg5L6L5a2QIHwg5oql5ZGK6YeM55qE5YaZ5rOVIHwKfC0tLXwtLS18LS0tfC0tLXwKfCAqKkEqKiB8IOato+W8j+agh+WHhiAvIOWNj+iuruinhOiMgyB8IElQQy0yMjIxIOeUteawlOmXtOmameOAgUlQQy03NTI1IOmdouenr+avlOOAgU1JUEkgMTAwIM6pwrExMCXjgIFJUEMtNDc2MSBWSUkg5Z6LIHwg4oCc5oyJIElQQy03NTI1Q+KAnSB8CnwgKipCKiogfCDmnb/ljoLlt6Xoibrog73lipvvvIjpmo/mnb/ljoIv5bel6Im6L+mTnOWOmuWPmO+8iSB8IOe6v+WuvS/nur/ot53kuIvpmZDjgIHkuJ3ljbDot53lvIDnqpcgMC4xNSBtbeOAgemYu+eEiuWdnSAwLjEwIG1t44CB6Zi754SK5byA56qXIHwg4oCc5oyJIFhYIOadv+WOgiAxIG96IOe7v+ayueW3peiJuu+8jOmcgOS4i+WNleWJjeaguOWvueKAnSB8CnwgKipDKiogfCDoiq/niYfljoLlupTnlKjnrJTorrAgLyDlmajku7bmiYvlhowgfCBUSSDlvIDlhbPnlLXmupDluIPlsYDjgIFTVCBBTjI4Njcg5pm25oyv44CBUlYxMTI2QiDmjIfljZcgTUlQSSDmlbDlgLwgfCDigJzmjIkgU1QgQU4yODY3IC8gUlYxMTI2QiDnoazku7borr7orqHmjIfljZfigJ0gfAp8ICoqRCoqIHwg5bel56iL57uP6aqMIC8g6aG555uu5a6e5rWL77yI5peg5aSW6YOo5Ye65aSE77yJIHwg5Y676ICmIDEuNSBtbeOAgUVTRCAyIG1t44CB54Ot5Zue6LevIDIw4oCTMzAgbW3CsuOAgUdORCDlrZTljaDmr5QgNTDigJM3NSUgfCDigJznu4/pqozlgLzvvIhEIOe6p++8ie+8jOS+m+WPguiAg++8jOmdnumqjOaUtue6oue6v+KAnSB8Cgo+IOWOn+WIme+8mioqQSDnuqflj6/lhpnnuqLnur/vvJtCIOe6p+WGmeKAnOmcgOadv+WOguehruiupOKAne+8m0Mg57qn5oyJ5a+55bqU5Zmo5Lu2L+WNj+iuru+8m0Qg57qn5Y+q6IO95b2T5Y+C6ICD55uu5qCH77yM5LiN6IO95YaZ5oiQ4oCc5LiN5ZCI5qC84oCd44CCKioKCi0tLQoKIyMgMi4g5qCH5YeG5riF5Y2V77yI55So5LqOIFBDQiDorr7orqEgLyBERk0gLyDor4TlrqHvvIkKCnwg5qCH5YeGIHwg5ZCN56ewIC8g55So6YCUIHwg5pys5oqA6IO955So5Yiw55qE5p2h5qy+IHwKfC0tLXwtLS18LS0tfAp8ICoqSVBDLTIyMjFCIC8gMjIyMUMqKiB8IOWNsOWItuadv+iuvuiuoemAmueUqOagh+WHhu+8iDIyMjFDIDIwMjMtMTLvvIkgfCDCpzYuMyDnlLXmsJTpl7TpmpnooajvvIjmjInnlLXljosv5YaF5bGCL+WkluWxguaYr+WQpua2guimhu+8ie+8m+i9vea1gee7j+mqjOWFrOW8j+WHuuWkhO+8iOS9huW3suiiqyAyMTUyIOe7huWMlu+8iSB8CnwgKipJUEMtMjE1Mioq77yIMjAwOS0wOO+8iSB8IOWNsOWItuadv+i9vea1geiDveWKm+a1i+Wumuagh+WHhiB8IOWPluS7oyAyMjIxIOi9vea1geWbvuihqO+8muWunua1i+aVsOaNruOAgeWGheWxguS4jeWGjeeugOWNleWHj+WNiuOAgeWQq+adv+WOmi/pk5zljpov5bmz6Z2i6Led56a75L+u5q2jIHwKfCAqKklQQy0yMTQxQSoqIHwg6auY6YCf5Y+X5o6n6Zi75oqX55S16Lev5p2/6K6+6K6h5oyH5Y2XIHwg5b6u5bimL+W4pueKtue6v+mYu+aKl++8m+W3ruWIhui/keS8vCB8CnwgKipJUEMtNzM1MUIqKiB8IOihqOmdoui0tOijheeEiuebmOWbvuW9ouagh+WHhiB8IOmYu+eEiuW8gOeql++8mlNNRCDmjqjojZAgMC4wNeKAkzAuMDc1IG1tL+i+ue+8jOmAmuWtlCAwLjEgbW0v6L65IHwKfCAqKklQQy03NTI1Qyoq77yIMjAyMS0xMe+8iSB8IOmSoue9keiuvuiuoeaMh+WNlyB8IOmdouenr+avlCA+IDAuNjbjgIHlrr3ljprmr5QgPiAxLjXvvJvnlLXpk7jplY3lj6/kvY7oh7PnuqYgMC41MOKAkzAuNTfvvJvpmLbmoq/pkqLnvZEga2VlcC1vdXQgfAp8ICoqSVBDLTYwMTJFL0YqKiB8IOWImuaAp+adv+mJtOWumuS4juaAp+iDveinhOiMgyB8IOeOr+Wuve+8iENsYXNzIDIg5aSW5bGC5pyA5bCPIDAuMDUgbW3vvIzorr7orqHluLjnlKggMC4xNSBtbe+8ieOAgemYu+eEiuOAgemqjOaUtuetiee6pyB8CnwgKipJUEMtNDc2MSoq77yIMjAwNu+8iSB8IOi/h+WtlOS/neaKpOiuvuiuoeaMh+WNlyB8IEnigJNWSUkg5Z6L77ybKipWSUkg5Z6LID0g5qCR6ISC5aGr5YWFK+W5s+WdpuWMlivpk5zluL3vvIhWSVBQTy9QT0ZW77yJKiogfAp8ICoqSVBDLUEtNjEwKiogfCDnlLXlrZDnu4Tku7blj6/mjqXlj5fmgKcgfCDnhIrngrkv5Lid5Y2wL+mYu+eEiuWkluingumqjOaUtiB8CnwgKipKLVNURC0wMDEgLyBKLVNURC0wMDUqKiB8IOeEiuaOpeimgeaxgiAvIOmUoeiGj+imgeaxgiB8IOmUoeiGj+exu+Wei+OAgeW3peiJuu+8iOmSoue9keeroOiKguiDjOaZr++8iSB8CnwgKipJUEMtOTU5MkIqKiB8IOeUtea6kOi9rOaNouiuvuWkh+imgeaxgiB8IOeUtea6kOadv++8iOmrmCBkaS9kdCDluIPlsYDjgIHlronop4Tot53nprvvvIkgfAoKPiDms6jvvJrnvZHkuIrkuI3lsJHmlofnq6DmiorigJzpmLvnhIrlnZ0g4omlMC4xIG1t4oCd5YaZ5oiQIElQQy03NTI177yI6YKj5piv6ZKi572R5qCH5YeG77yJ77ybKirpmLvnhIrlnZ3lsZ7kuo7mnb/ljoLog73lipsgKyBJUEMtNjAxMiDpqozmlLbojIPnlbQqKu+8jDAuMTAvMC4xMyBtbSDnmoTmlbDlgLzmnaXoh6rmnb/ljoLlt6Xoibrop4TmoLzvvIjlpoLlmInnq4vliJvvvInvvIzlvJXnlKjml7blhpnmnb/ljoLvvIzkuI3lhpkgSVBDLTc1MjXjgIIKCi0tLQoKIyMgMy4g5Lmm57GN77yI6LWE5rex5bel56iL5biI5YWx6K+G55qE5Ye65aSE77yJCgp8IOS5piB8IOS9nOiAhSAvIOeJiOacrCB8IOWvueW6lOaKgOiDveWGheWuuSB8CnwtLS18LS0tfC0tLXwKfCAqUENCIEN1cnJlbnRzOiBIb3cgVGhleSBGbG93LCBIb3cgVGhleSBSZWFjdCogfCBEb3VnbGFzIEcuIEJyb29rcywgSm9oYW5uZXMgQWRhbe+8jFByZW50aWNlIEhhbGwgMjAxMyB8IOi9vea1gS/muKnljYfmnKzotKjvvJtJUEMtMjIyMSDkuI4gSVBDLTIxNTIg55qE5YWz57O777yb5YaF5bGC5bm26Z2e5pu054OtIHwKfCAqU2lnbmFsIGFuZCBQb3dlciBJbnRlZ3JpdHkg4oCTIFNpbXBsaWZpZWQq77yIM3JkIGVkLu+8iSB8IEVyaWMgQm9nYXRpbu+8jFByZW50aWNlIEhhbGwgMjAxOCB8IOS8oOi+k+e6v+OAgemYu+aKl+OAgeWbnua1geOAgeS4suaJsOOAgTkwwrAg5ouQ6KeS5b2x5ZON5b6I5bCP77yI57qmIDUwIGZGIOmHj+e6p++8ieOAgeWOu+iApuS4jiBQRE4gfAp8ICpFbGVjdHJvbWFnbmV0aWMgQ29tcGF0aWJpbGl0eSBFbmdpbmVlcmluZyogfCBIZW5yeSBXLiBPdHTvvIxXaWxleSAyMDA5IHwg5Zyw5bmz6Z2i44CB5Zue5rWB44CB5YWx5qih6L6Q5bCE44CB6L+e5o6l5ZmoL+eUtee8hiBFTUPjgIHljrvogKYgfAp8ICpIaWdoLVNwZWVkIERpZ2l0YWwgRGVzaWduOiBBIEhhbmRib29rIG9mIEJsYWNrIE1hZ2ljKiAvICpIaWdoLVNwZWVkIFNpZ25hbCBQcm9wYWdhdGlvbiogfCBIb3dhcmQgSm9obnNvbiwgTWFydGluIEdyYWhhbe+8jDE5OTMgLyAyMDAzIHwg5beu5YiG5a+544CB56uv5o6l44CB5Liy5omw44CB6L+H5a2UIHN0dWLjgIHlsYLlj6AgfAp8ICpHcm91bmRpbmcgYW5kIFNoaWVsZGluZzogQ2lyY3VpdHMgYW5kIEludGVyZmVyZW5jZSrvvIg2dGggZWQu77yJIHwgUmFscGggTW9ycmlzb27vvIxXaWxleSAyMDE2IHwg5o6l5Zyw44CB5bGP6JS944CB5Zue5rWB6Lev5b6EIHwKfCAqRU1DIGFuZCB0aGUgUHJpbnRlZCBDaXJjdWl0IEJvYXJkKiAvICpQQ0IgRGVzaWduIFRlY2huaXF1ZXMgZm9yIEVNQyBDb21wbGlhbmNlKiB8IE1hcmsgTW9udHJvc2XvvIxJRUVFIFByZXNzIC8gV2lsZXkgfCDliIbljLrjgIFJL08g5ruk5rOi44CBRVNEIOWFpeWPo+OAgemTuumTnOS4juWcsCB8CgotLS0KCiMjIDQuIOiKr+eJh+WOguW6lOeUqOeslOiusCAvIOaJi+WGjO+8iOWFt+S9k+mYiOWAvOeahOS4gOaJi+WHuuWkhO+8iQoKfCDmlofmoaMgfCDnu5nlh7rnmoTnu5PorrogfCDnlKjkuo4gfAp8LS0tfC0tLXwtLS18CnwgVEkgKipBTi0xMTQ5KirvvIhTTlZBMDIx77yJ44CBKipBTi0xMjI5KirvvIhTTlZBMDU077yJ44CBTE01MzYwMyAvIExNNjA0MzAg5pWw5o2u5omL5YaMIMKnTGF5b3V0IHwg6L6T5YWl55S15a6557Sn6LS0IFZJTi9QR05E77ybKirmnIDlsI/ljJYgQ0lO4oCTU1figJNQR05EIOeDreWbnui3r+mdouenryoq77ybVkNDL0JJQVMg5peB6Lev55S15a65ICoq4omkNCBtbSoq77ybQUdORC9QR05EIOWIhuW8gCB8IEJ1Y2sg5biD5bGA77yI5Y6f5paH5Y+q6KaB5rGC4oCc5pyA5bCP5YyW6Z2i56ev4oCd77yM5pegIDIw4oCTMzAgbW3CsiDmlbDlrZfvvIkgfAp8IFNUICoqQU4yODY3KiogfCDmmbbmjK/ntKfotLQgTUNV77ybZ3VhcmQgcmluZyDljIXlnLDvvJvotJ/ovb3nlLXlrrnotLTov5HmmbbmjK/lvJXohJrvvJvotbDnur/nn63jgIHkuIvmlrnlh4DnqbogfCDmmbbmjK/luIPlsYDvvIjml6Dnu5/kuIDigJziiaQ1IG1t4oCd5pWw5a2X77yM5bGe5bqU55So56yU6K6w57K+56We77yJIHwKfCBJbnRlbCAqKkFOIDc1NCoq77yITUlQSSBELVBIWe+8iSB8IDEwMCDOqSDlt67liIYgLyA1MCDOqSDljZXnq6/vvJvnrYnplb/vvJvml6Agc3R1Yu+8m+S6kui/numjnuihjOaXtumXtCA8IDIgbnPvvJvkuI3lu7rorq7lvLrogKblkIggfCDlt67liIYv562J6ZW/L+mYu+aKlyB8CnwgUm9ja2NoaXAgKipSVjExMjZCIOehrOS7tuiuvuiuoeaMh+WNlyoq77yITUlQSSDnq6DvvIkgfCDlt67liIYgKioxMDAgzqnCsTEwJSoq77yb5a+55YaFIHNrZXcgKio8IDYgbWls77yIMC4xNTIgbW3vvIkqKu+8m+aXtumSny3mlbDmja4gKio8IDEyIG1pbO+8iDAuMzA1IG1t77yJKirvvJvotbDnur8gKio8IDYgaW5jaCoq77yb5q+P5L+h5Y+36L+H5a2UICoq4omkNCoq77yb5a+56Ze0IOKJpSA0V++8iOacgOS9jiAzV++8iSB8IOacrOadvyBNSVBJIOWIpOaNriB8Cnwg5ZiJ56uL5Yib77yISkxDUENC77yJ5bel6Im66aG1IHwg5aSa5bGC5pyA5bCP57q/5a69L+e6v+i3nSAwLjA5IG1t77yI5o6o6I2QIDAuMTDvvInvvJvkuJ3ljbDot53lvIDnqpcg4omlMC4xNSBtbe+8iOaOqOiNkCAwLjI1IG1t77yJ77yb6Zi754SK5aSW5ompIDAuMDUgbW0v6L6577yb6Zi754SK5Z2dIDEgb3og57u/5rK5IOKJpTAuMTAgbW3jgIHpu5Ev55m9IOKJpTAuMTMgbW3vvJvpmLvnhIrlvIDnqpcgMTox77yITERJ77yJIHwgQiDnuqfvvJrmnb/ljoLog73lipsgfAoKLS0tCgojIyA1LiDpmIjlgLzpgJDmnaHmuq/mupDooajvvIjlr7nlupQgYFNLSUxMLm1kYCDCpzYg6YCf5p+l5Y2h77yJCgp8IOmhuSB8IOaKgOiDvemHjOeahOWAvCB8IOWHuuWkhCB8IOe6p+WIqyB8IOWkh+azqCB8CnwtLS18LS0tfC0tLXwtLS18LS0tfAp8IOS/oeWPt+e6v+WuvSB8IDggbWlsIOm7mOiupO+8mzcuNSBtaWwg5LuF55+t5q61IHwg5p2/5Y6C6IO95YqbIDAuMDnigJMwLjEwIG1tICsg5YaX5L2Z77yb6Z2e5qCH5YeGIHwgQi9EIHwg6buY6K6k5YC877yM5LiN5piv5qCH5YeG77yb5Y+v6ZqP5p2/5Y6C5LiL6LCDIHwKfCDnur8t57q/IC8g57q/LeebmCAvIOebmC3nm5ggfCA0IC8gNiAvIDYgbWlsIHwg6aG555uu6KeE5YiZ77ybSVBDLTIyMjEgwqc2LjMg5LuF5L2O5Y6L55S15rCU6Ze06ZqZIDAuMDUgbW0gfCBEIHwg5bGe6K6+6K6h6KeE5YiZ77yM5LiN5piv5Zu95qCH5by65Yi2IHwKfCDpk5wt5p2/6L65IHwg4omlMC4zIG1tIHwgSVBDLTIyMjEg5biD57q/6L656LedIDAuMjUgbW0gKyDkvZnph48gfCBBL0QgfCAwLjI1IOaYr+agh+WHhu+8jDAuMyDmmK/nlZnkvZkgfAp8IOi/h+WtlCB8IDAuMzAvMC42MSBtbe+8jOWFqOebluayuSB8IOW4uOinhOWKoOW3peiDveWKm++8m+e6teaoquavlCDiiaQ4OjHvvJtJUEMtNDc2MSBJIOWei+ebluayuSB8IEIvQSB8IDAuMzAvMC42MSDkuLrluLjnlKjnu4TlkIggfAp8IOWOu+iApiB8IOWwj+WwgeijhSDiiaQxLjUgbW3jgIHlpKfnlLXlrrkg4omkNSBtbeOAgUdORCDlrZQg4omkMSBtbSB8IFRJIOaVsOaNruaJi+WGjOKAnOi1sOe6vyA8MC4xIGluY2jvvIgyLjU0IG1t77yJ4oCd77ybQm9nYXRpbiAvIExlYXJuRU1D4oCcKirov4flrZTkvY3nva7mr5TnlLXlrrnliLAgSUMg6Led56a75pu05YWz6ZSuKirigJ0gfCBDL0QgfCAxLjUgbW0g5piv5pu05Lil57uP6aqM5YC877yb5Zue6Lev57q/5q+U55u057q/6Led56a76YeN6KaBIHwKfCDmmbbmjK8gfCDiiaQ1IG1t44CB5LiL5pa556aB57q/44CB5YyF5ZywICsg4omlMiDlnLDlrZQgfCBTVCBBTjI4NjfvvIjntKfotLTjgIFndWFyZCByaW5n44CB5LiL5pa55YeA56m677yJIHwgQy9EIHwg5peg57uf5LiAIG1tIOagh+WHhiB8CnwgRVNEIHwg4omkMiBtbeOAgeS4u+e6v+S5i+WJjSB8IFRJIEVTRCDluIPlsYDmjIfljZfigJzlsL3lj6/og73pnaDov5Hov57mjqXlmajigJ3vvIjml6DlhbfkvZMgbW3vvIkgfCBDL0QgfCAyIG1tIOS4uue7j+mqjOebruaghyB8CnwgQnVjayB8IOi+k+WFpeeUteWuuSDiiaQyIG1t44CB54Ot5Zue6LevIOKJpDIw4oCTMzAgbW3CsuOAgUZCIOemuyBTVyDiiaUzIG1tIHwgVEkgQU4tMTE0OSAvIExNNTM2MDPvvJrmnIDlsI/ljJYgQ0lO4oCTU1figJNQR05EIOWbnui3r++8m0ZCIOi/nOemuyBTVyB8IEMvRCB8ICoqMjDigJMzMCBtbcKyIOaYr+e7j+mqjOebruaghyoq77yM5Y6f5paH5Y+q6KaB5rGC5pyA5bCP5YyWIHwKfCBHTkQg5a2U5Y2g5q+UIHwgNTDigJM3NSUgfCDmnKzpobnnm64gdjI4IOWunua1i++8iDY5LjMl77yJIHwgRCB8ICoq57qv6aG555uu5oyH5qCH77yM5LiN6IO95b2T6aqM5pS257qi57q/KirvvJvmjaLmnb/mjInlm57mtYHpnIDmsYLph43mlrDlrpogfAp8IOW3ruWIhumYu+aKlyB8IDEwMCDOqSDCsTEwJSB8IE1JUEkgRC1QSFkgLyBSVjExMjZCIOaMh+WNlyAvIEludGVsIEFONzU0IHwgQSB8IOWNj+iuruinhOiMgyB8Cnwg5a+55YaFIHNrZXcgfCDiiaQwLjI1IG1tIHwgUlYxMTI2QiDmjIfljZcgPDYgbWls77yIMC4xNTIgbW3vvInvvJvooYzkuJrluLjop4Eg4omkMTIgbWls77yb5pys5oqA6IO95Y+WIDAuMjUgbW0g5YGP5a69IHwgQy9EIHwgKirlupTmjInmjqXlj6Pop4TojIPmlLbntKfliLAgMC4xNSBtbSoq77ybMC4yNSBtbSDlj6rmmK/lupXnur8gfAp8IOS4neWNsOi3neW8gOeqlyB8IOKJpTAuMTUgbW3vvIjmjqjojZAgMC4yNe+8iSB8IOWYieeri+WIm+S4neWNsOW3peiJuuinhOiMg++8iOKJpTAuMTXvvIzlronlhagg4omlMC4yNe+8iSB8IEIgfCDpnZ4gSVBDIOW8uuWItu+8m0NBTSDkvJroh6rliqjoo4Hmjonljovnm5jkuJ3ljbAgfAp8IOmYu+eEiuW8gOeqlyB8IOeEiuebmCArIDLDlzAuMDI14oCTMC4wNSBtbSB8IElQQy03MzUxQiDmjqjojZAgU01EIDAuMDXigJMwLjA3NSAvIFRIIDAuMe+8mzAuMDI1IOS+nei1liBMREkg5p2/5Y6CIHwgQS9CIHwgMC4wMjXigJMwLjA1IOWxnue7humXtOi3neaUtue0p+WAvO+8jOimgeadv+WOguehruiupCB8Cnwg6Zi754SK5Z2dIHwg4omlMC4xMCBtbSB8IOWYieeri+WImyAxIG96IOe7v+ayuSDiiaUwLjEw44CB6buRL+eZvSDiiaUwLjEz77ybSVBDLTYwMTIg6aqM5pS2IHwgQiB8IOS4jeaYryBJUEMtNzUyNSB8Cnwg6ZKi572R6Z2i56ev5q+UIC8g5a695Y6a5q+UIHwg4omlMC42NiAvIOKJpTEuNSB8ICoqSVBDLTc1MjVDKiogfCBBIHwg55S16ZO46ZWN5Y+v5YiwIH4wLjU3IHwKfCDmi7zniYggfCDlt6Xoibrovrkg4omlNSBtbeOAgTMgTWFya+OAgTIg5a6a5L2N5a2UIHwgU01UIOihjOS4muaDr+S+iyAvIEpMQ1BDQiDmi7zniYjopoHmsYIgfCBCL0MgfCDmjInotLTniYfljoLopoHmsYIgfAp8IOebmOS4reWtlCB8IOWQjOe9kSDihpIgVklQUE/vvJvlvILnvZHnpoHmraIgfCAqKklQQy00NzYxIFZJSSDlnosqKu+8iOWhq+WtlCvlubPlnaYr6ZOc5bi977yJIHwgQSB8IOS4i+WNleWbvue6uOimgeWGmeaYjiBUeXBlIFZJSSB8Cnwg6L295rWBIHwgSVBDLTIyMjEg5YWs5byPIGBJPWvCt86UVF4wLjQ0wrdBXjAuNzI1YCB8IOa6kOiHqiAxOTU2IE5CUyAvIE1JTC1TVEQtMjc177ybKirlt7LooqsgSVBDLTIxNTLvvIgyMDA577yJ5Y+W5LujL+e7huWMlioqIHwgQe+8iOaXp++8iSB8IOingSDCpzbvvJvlj6rog73lvZPkv53lrojliJ3lgLwgfAp8IOW3ruWIhumYu+aKl+WFrOW8jyB8IGBaZGlmZj0yWjAoMeKIkjAuMzQ3ZV4o4oiSMi45cy9oKSlgIHwg57uP6aqM6L+R5Ly877yI6ICm5ZCI5b6u5bim77yJIHwgRCB8IOWPquWBmui2i+WKv+aguOeul++8m+aKleadv+S7peadv+WOgumYu+aKl+iuoeeuly/mtYvor5XmnaHkuLrlh4YgfAoKLS0tCgojIyA2LiDlt7Lov4fml7YgLyDmnInkuonorq7nmoTop4TliJnvvIjlv4XpobvlkYror4nnlKjmiLfvvIkKCjEuICoqSVBDLTIyMjEg6L295rWB5puy57q/5LiN5piv4oCc546w5Zyo55qE5qCH5YeG4oCdKirvvJrlroPmnaXoh6ogMTk1NiDlubQgTkJTIOaVsOaNru+8jOe7jyBNSUwtU1RELTI3NeOAgUlQQy1ELTI3NSDmsr/nlKjvvJsqKklQQy0yMTUy77yIMjAwOe+8iSoqIOaJjeaYr+eOsOihjOi9vea1geagh+WHhuOAguWvueeOsOS7o+WkmuWxguadv+WkluWxgu+8jDIyMjEg5YGP5L+d5a6I77yIMjE1MiDlkIzmnaHku7bnlLXmtYHnuqbkvY4gMjUlIOeahOivtOazleadpeiHqiBCcm9va3MgMjAxNSDorrrmlofvvIzkvYbliqDkuoblubPpnaLlkI7lrp7pmYXlj4jkuI3lkIzvvInvvJvlr7nlhoXlsYLvvIwyMjIxIOeahCBrPTAuMDI077yI55u05o6l5YeP5Y2K77yJ6KKr6K+B5piO5rKh5pyJ54mp55CG5L6d5o2u4oCU4oCU5YaF5bGC5Zug5LuL6LSo5a+854Ot77yM5Ya35b6X5ZKM6KGo5bGC5beu5LiN5aSa55Sa6Iez5pu05aW944CCKirnu5PorrrvvJpgcGNiX2NhbGMucHkgY3VycmVudC93aWR0aGAg5LuF5L2c5L+d5a6I5Yid5YC877yb4omlMyBBIOaIluWGheWxguS4u+W5suivt+afpSBJUEMtMjE1MiDlm77ooaggLyDnlKjmnb/ljoLlt6XlhbcgLyDng63ku7/nnJ/jgIIqKgoyLiAqKuKAnDkwwrAg6LWw57q/5Lya6L6Q5bCEL+iFkOiagOKAneWfuuacrOaYr+ivr+WMuioq77yaQm9nYXRpbiDnmoTmtYvph48v5Lu/55yf57uZ5Ye6IDkwwrAg5ouQ6KeS6aKd5aSW55S15a6557qm5Yeg5Y2BIGZG77yM5a+55aSa5pWw5L+h5Y+35Y+v5b+955Wl77ybNDXCsCDmmK/lt6XoibrkuI7kuaDmg6/vvIzkuI3mmK/nlLXmsJTnoazmgKfopoHmsYLvvIjpmaTpnZ7mnoHpq5jpopEv6auY5Y6L6JqA5Yi75bel6Im677yJ44CCCjMuICoq4oCc5Y676ICm55S15a655b+F6aG7IOKJpDEuNSBtbeKAneS4jeaYr+agh+WHhioq77yaVEkg5pWw5o2u5omL5YaM6KaB5rGC6L+e5o6l6LWw57q/IDwwLjEgaW5jaO+8iDIuNTQgbW3vvInvvIzlubblvLrosIMqKueUteWuueWcsOerr+Wwsei/keaJk+WtlCoq77yb55yf6KaB5oqg77yM5piv55yL5Zue6Lev6Z2i56ev77yM5LiN5piv5YWD5Lu26Ze06Led44CCCjQuICoq4oCcR05EIOi/h+WtlOWNoOavlCA1MOKAkzc1JeKAneS4jeaYr+ihjOS4muagh+WHhioq77ya5Y+q5piv5pys6aG555uu57uf6K6h5YC877yM5o2i5p2/5rKh5pyJ5pmu6YCC5oCn77yM5LiN6KaB5YaZ5oiQ6K+E5a6h57qi57q/44CCCjUuICoq4oCc5Lid5Y2w5Y6L55uY5bCx5Lya6KKr5p2/5Y6C5Yig4oCdKirvvJrlmInnq4vliJvpu5jorqTkvJrliKAv6KOBIDAuMTUgbW0g5YaF55qE5Lid5Y2w77yM5omA5Lul5b+F6aG76K6+6K6h6Zi25q615bCx5Li6IDDvvJvlhbbku5bmnb/ljoLpmIjlgLzlj6/og73kuI3lkIzjgIIKNi4gKirigJzpkqLnvZHlhoXnvKnlvIDlrZTlj6/mlLnlloTpnaLnp6/mr5TigJ0qKu+8mumUmeivr+KAlOKAlOWGhee8qeiuqemdouenr+avlOabtOW3ru+8jOWPquiDveWHj+iWhOmSoue9kS/nlLXpk7gv6Zi25qKv77yISVBDLTc1MjXvvInjgIIKNy4gKirigJxJUEMtMjE0MSDlvq7luKblhazlvI/lj6/nlKjkuo7ku7vmhI/nur/lrr3igJ0qKu+8mumUmeivr+KAlOKAlOWFtuWjsOaYjuiMg+WbtOS7hSBgMC4xIDwgdy9oIDwgMi4wYO+8jOWuvee6v+WPr+WBj+S9jue6piAzMCXvvJsKICAg5a6957q/L+mrmOeyvuW6puW6lOS7pSBIYW1tZXJzdGFkICYgSmVuc2VuICgxOTgwKSDmiJYgMkQg5Zy65rGC6Kej5Zmo5Li65YeG77yIYHBjYl9jYWxjLnB5IGNvbXBhcmVg77yJ44CCCgotLS0KCiMjIDcuIOaAjuS5iOW8leeUqO+8iOaKpeWRiuiMg+W8j++8iQoKLSBBIOe6p++8mmDmjIkgSVBDLTc1MjVDIOmdouenr+avlCDiiaUwLjY2YO+8m2DmjIkgSVBDLTIyMjEgwqc2LjMg55S15rCU6Ze06ZqZIDAuMDUgbW1g77ybYOaMiSBNSVBJIEQtUEhZIDEwMCDOqcKxMTAlYOOAggotIEIg57qn77yaYOaMieWYieeri+WImyAxIG96IOe7v+ayuemYu+eEiuWdnSDiiaUwLjEwIG1t77yI5LiL5Y2V5YmN6ZyA5oyJ5a6e6ZmF5p2/5Y6C5qC45a+577yJYOOAggotIEMg57qn77yaYOaMiSBUSSBBTi0xMTQ5IOacgOWwj+WMliBDSU7igJNTV+KAk1BHTkQg5Zue6LevYO+8m2DmjIkgU1QgQU4yODY3IOWMheWcsGDjgIIKLSBEIOe6p++8mmDnu4/pqoznm67moIfvvIhEIOe6p++8jOaXoOagh+WHhuW8uuWItu+8ie+8muWOu+iApiDiiaQxLjUgbW1g44CCCi0g56aB5q2i77ya5oqKIEQg57qn5YaZ5oiQ4oCc5LiN56ym5ZCI5qCH5YeGL+S4jeWQiOagvOKAne+8m+aKiiBCIOe6p+WGmeaIkOKAnElQQyDop4TlrprigJ3vvJvmioogMjIyMSDovb3mtYHlvZPmnIDnu4jkvp3mja7jgIIKCi0tLQoKIyMgOC4g6K6w5b+G44CB5rWB56iL5LiO5bel5L2c5rOV55qE5p2l5rqQCgrmnKzmiYvlhozopobnm5bnmoTmmK8qKueUteawlC/lt6XoibrpmIjlgLwqKuOAguWPpuS4pOexu+WGheWuueeahOWHuuWkhOWNleWIl++8jOmBv+WFjea3t+a3hu+8mgotICoq5bel5L2c5rOV5LiO5o6I5p2D5YiG57qnKirvvIhgMDktbWlkLWxldmVsLWF1dG9ub215Lm1kYO+8ie+8muadpeiHquacrOmhueebriBSVjExMjZCSiAyMCDkvZnova7lrp7miJggKyDmlbDlrZfmnb/ooYzkuJrpgJrooYzlgZrms5XvvIzmoIfms6ggQy9EIOe6p++8mwogIOWPoOWxguaooeadv+OAgee8neWQiOWtlOmXtOi3neOAgeeDreWbnui3r+mdouenr+S4uue7j+mqjC9EIOe6p++8jOS4jeW+l+W9k+agh+WHhuWIpOKAnOS4jeWQiOagvOKAneOAggotICoq5Liq5Lq65Lmg5oOv6K6w5b+G5Y2P6K6uKirvvIhgMTAtbWVtb3J5LXByb3RvY29sLm1kYO+8ie+8muiuvuiuoeS4juS6pOS6kuWPguiAgyBPcGVuQ2xhdyDorrDlv4bmlofmoaPvvIhVU0VSL01FTU9SWS/ml6Xlv5fliIblsYLvvInjgIEKICBmb2NrdXMvc2tpbGwtbWVtb3J5LWJhbmvjgIFzb21lc3RheTA3L2NsYXVkZS1tZW1vcnktc2tpbGzjgIFsaXJyZW5zaS9tZW1vcnktYmFua+OAgUFnZW50IENvbnRleHQgU3lzdGVtIOS4jiBBbnRocm9waWMgU2tpbGxzIOa4kOi/m+aKq+mcsu+8jAogIOmdnueUteawlOagh+WHhu+8m+iusOW/huawuOi/nOS9juS6jiBBIOe6p+WuieWFqOmXqOemgeOAggoKLS0tCgojIyA5LiDpmLvmipflhazlvI/kuI7kv6Hlj7fnur/nqLPlrprmgKfkvp3mja7vvIh2MS40LjAg5aKe6KGl77yM6K+m6KeBIGAxMi1zaS1kZXRlY3Rpb24ubWRg77yJCgp8IOS4u+mimCB8IOaWh+eMriAvIOagh+WHhiB8IOS+neaNruetiee6pyB8IOWFs+mUrue7k+iuuiB8CnwtLS18LS0tfC0tLXwtLS18Cnwg5b6u5bim6auY57K+5bqm6Zet5byPIHwgRS4gSGFtbWVyc3RhZCwgw5guIEplbnNlbiwgIkFjY3VyYXRlIE1vZGVscyBmb3IgTWljcm9zdHJpcCBDb21wdXRlci1BaWRlZCBEZXNpZ24iLCBJRUVFIE1UVC1TIDE5ODAsIERPSSAxMC4xMTA5L01XU1lNLjE5ODAuMTEyNDMwMyB8IEEgfCBaMDEg6K+v5beuIDAuMDElKHU8MSkvMC4wMyUodTwxMDAwKe+8jM61ZWZmIDwwLjIl77yb5ZCrIFdoZWVsZXIg6ZOc5Y6a5L+u5q2jIHwKfCDlvq7luKblhazlvI/nu7zov7AgfCBCLi1DLiBBaG4sIE0uIENob2ksICJUb3dhcmRzIFNpbXBsZSBhbmQgQWNjdXJhdGUgTWljcm9zdHJpcCBMaW5lIEZvcm11bGFzIiwgMjAxMiB8IEEgfCBXaGVlbGVyKDE5NzcpIOebuOWvuSBISiDlgY/lt64g4oiSMC42MjYl772eKzAuMzY3JSB8Cnwg5Y6a5a+85L2T5b2x5ZONIHwgQi4tQy4gQWhuLCAiQWNjdXJhY3kgb2YgRm9ybXVsYXMgZm9yIHRoZSBDaGFyYWN0ZXJpc3RpYyBJbXBlZGFuY2UgYW5kIFN0YXRpYyBFZmZlY3RpdmUgUGVybWl0dGl2aXR5IG9mIE9wZW4gTWljcm9zdHJpcCBMaW5lcyB3aXRoIFRoaWNrIE1ldGFsbGl6YXRpb24iLCAxOTk4IHwgQSB8IOWOmumHkeWxnuS4iyBXaGVlbGVyL0hKL0JhaGwtR2FyZyDlt67lvILmmL7okZfvvIx0L2gg5aSn5pe26aG75qC45a+5IHwKfCBJUEMg5LiOIFdhZGVsbCDlr7nnhacgfCBBLiBKLiBCdXJraGFyZHQsIEMuIFMuIEdyZWdnLCBKLiBBLiBTdGFuaWZvcnRoLCAiQ2FsY3VsYXRpb24gb2YgUENCIFRyYWNrIEltcGVkYW5jZSIsIFBvbGFyIEluc3RydW1lbnRzIDE5OTkgfCBBIHwgSVBDLTIxNDEg5bGe566A5YyW57uP6aqM5byP77ybV2FkZWxsIOWfuuS6jiBXaGVlbGVyIOabtOeyvuehriB8Cnwg5a+556ew5bim54q257q/IHwgUy4gQi4gQ29obiwgIkNoYXJhY3RlcmlzdGljIEltcGVkYW5jZSBvZiB0aGUgU2hpZWxkZWQtU3RyaXAgVHJhbnNtaXNzaW9uIExpbmUiLCBJUkUgVHJhbnMuIE1UVC0yLCAxOTU077ybSVBDLTIxNDFBIHwgQSB8IOWxheS4rei/keS8vOS7hSB3Lyhi4oiSdCk8MC4zNe+8m+WBj+e9rumcgCBvZmZzZXQg5qih5Z6LIHwKfCDlvq7luKbkuLLmibAgfCBOSVNUSVIgNTAxNSwgIkNyb3NzdGFsayBCZXR3ZWVuIE1pY3Jvc3RyaXAgVHJhbnNtaXNzaW9uIExpbmVzIu+8iEhpbGwsIENhdmNleSwgSm9obmvvvIkgfCBBIHwg5byx6ICm5ZCI6L+R56uvL+i/nOerr+S4suaJsOeQhuiuuu+8jDUwIE1IeuKAkzUgR0h6IOWunua1i+WQu+WQiO+8mzNXIOS4uiBEIOe6p+e7j+mqjCB8Cnwg5Zue5rWB5LiN6L+e57utIHwgQS4gQ2ljY29tYW5jaW5pIFNjb2duYSwgRS4gQm9nYXRpbiwgSUVFRSBJU0VNQyAyMDEwLCBET0kgMTAuMTEwOS9JU0VNQy4yMDEwLjU3MTEyMzcgfCBBIHwg5Zue5rWB5LiN6L+e57ut5pi+6JGX5b2x5ZON5Y2V56uv5Zyw5by577yb5beu5YiG5Y+v5aSn5bmF6ZmN5L2O77yb5o6l5Zyw6L+H5a2U5Li76KaB6ZmN5YWx5qih5Zmq5aOwIHwKfCDkupLov57lnYfljIDmgKcgfCBFLiBCb2dhdGluLCAiRXNzZW50aWFsIFByaW5jaXBsZXMgb2YgU2lnbmFsIEludGVncml0eSIsIElFRUUgTWljcm93YXZlIE1hZ2F6aW5lIDIwMTEsIERPSSAxMC4xMTA5L01NTS4yMDExLjk0MTQxMSB8IEEvQyB8IOWdh+WMgOS8oOi+k+e6vyArIOefreS4jei/nue7re+8m+i/h+WtlOWRiOWuueaAp++8jHN0dWIg5pe25bu2IOKJpDIwJSDkuIrljYfml7bpl7QgfAp8IOmYu+aKl+a1i+ivlSB8IElQQy1UTS02NTAgMi41LjUuN++8iFREUiDms5XvvInvvJtJUEMtNjAxMu+8iENsYXNzIDEvMi8zIOmqjOaUtu+8iSB8IEEgfCDmnIDnu4jpmLvmipfku6Xmnb/ljoLlj6DlsYLkuI7mtYvor5XmnaHlrp7mtYvkuLrlh4YgfAp8IOi9vea1geeOsOihjOagh+WHhiB8IElQQy0yMTUy77yIMjAwOe+8ie+8m0lQQy0yMjIxQ++8iDIwMjMtMTLvvIkgfCBBIHwgMjE1MiDlj5bku6MgMjIyMSDnlKjkuo7ovb3mtYEt5rip5Y2H6K+E5Lu3IHwK
+# 08 · 标准与文献依据（阈值逐条溯源）
+
+> **目录**：1 依据分级 · 2 标准清单（IPC/J-STD）· 3 书籍 · 4 芯片厂应用笔记 · 5 阈值逐条溯源表 · 6 已过时/有争议的规则 · 7 怎么引用
+
+本文件回答一个问题：**技能里的每个数字，是哪来的、有多硬、能不能当红线。**
+凡是标 C/D 的数字，属于“经验目标”，报告里必须写明“经验值，无标准强制”；换板/换板厂要重新确认。
+
+---
+
+## 1. 依据分级
+
+| 级 | 类型 | 例子 | 报告里的写法 |
+|---|---|---|---|
+| **A** | 正式标准 / 协议规范 | IPC-2221 电气间隙、IPC-7525 面积比、MIPI 100 Ω±10%、IPC-4761 VII 型 | “按 IPC-7525C” |
+| **B** | 板厂工艺能力（随板厂/工艺/铜厚变） | 线宽/线距下限、丝印距开窗 0.15 mm、阻焊坝 0.10 mm、阻焊开窗 | “按 XX 板厂 1 oz 绿油工艺，需下单前核对” |
+| **C** | 芯片厂应用笔记 / 器件手册 | TI 开关电源布局、ST AN2867 晶振、RV1126B 指南 MIPI 数值 | “按 ST AN2867 / RV1126B 硬件设计指南” |
+| **D** | 工程经验 / 项目实测（无外部出处） | 去耦 1.5 mm、ESD 2 mm、热回路 20–30 mm²、GND 孔占比 50–75% | “经验值（D 级），供参考，非验收红线” |
+
+> 原则：**A 级可写红线；B 级写“需板厂确认”；C 级按对应器件/协议；D 级只能当参考目标，不能写成“不合格”。**
+
+---
+
+## 2. 标准清单（用于 PCB 设计 / DFM / 评审）
+
+| 标准 | 名称 / 用途 | 本技能用到的条款 |
+|---|---|---|
+| **IPC-2221B / 2221C** | 印制板设计通用标准（2221C 2023-12） | §6.3 电气间隙表（按电压/内层/外层是否涂覆）；载流经验公式出处（但已被 2152 细化） |
+| **IPC-2152**（2009-08） | 印制板载流能力测定标准 | 取代 2221 载流图表：实测数据、内层不再简单减半、含板厚/铜厚/平面距离修正 |
+| **IPC-2141A** | 高速受控阻抗电路板设计指南 | 微带/带状线阻抗；差分近似 |
+| **IPC-7351B** | 表面贴装焊盘图形标准 | 阻焊开窗：SMD 推荐 0.05–0.075 mm/边，通孔 0.1 mm/边 |
+| **IPC-7525C**（2021-11） | 钢网设计指南 | 面积比 > 0.66、宽厚比 > 1.5；电铸镍可低至约 0.50–0.57；阶梯钢网 keep-out |
+| **IPC-6012E/F** | 刚性板鉴定与性能规范 | 环宽（Class 2 外层最小 0.05 mm，设计常用 0.15 mm）、阻焊、验收等级 |
+| **IPC-4761**（2006） | 过孔保护设计指南 | I–VII 型；**VII 型 = 树脂填充+平坦化+铜帽（VIPPO/POFV）** |
+| **IPC-A-610** | 电子组件可接受性 | 焊点/丝印/阻焊外观验收 |
+| **J-STD-001 / J-STD-005** | 焊接要求 / 锡膏要求 | 锡膏类型、工艺（钢网章节背景） |
+| **IPC-9592B** | 电源转换设备要求 | 电源板（高 di/dt 布局、安规距离） |
+
+> 注：网上不少文章把“阻焊坝 ≥0.1 mm”写成 IPC-7525（那是钢网标准）；**阻焊坝属于板厂能力 + IPC-6012 验收范畴**，0.10/0.13 mm 的数值来自板厂工艺规格（如嘉立创），引用时写板厂，不写 IPC-7525。
+
+---
+
+## 3. 书籍（资深工程师共识的出处）
+
+| 书 | 作者 / 版本 | 对应技能内容 |
+|---|---|---|
+| *PCB Currents: How They Flow, How They React* | Douglas G. Brooks, Johannes Adam，Prentice Hall 2013 | 载流/温升本质；IPC-2221 与 IPC-2152 的关系；内层并非更热 |
+| *Signal and Power Integrity – Simplified*（3rd ed.） | Eric Bogatin，Prentice Hall 2018 | 传输线、阻抗、回流、串扰、90° 拐角影响很小（约 50 fF 量级）、去耦与 PDN |
+| *Electromagnetic Compatibility Engineering* | Henry W. Ott，Wiley 2009 | 地平面、回流、共模辐射、连接器/电缆 EMC、去耦 |
+| *High-Speed Digital Design: A Handbook of Black Magic* / *High-Speed Signal Propagation* | Howard Johnson, Martin Graham，1993 / 2003 | 差分对、端接、串扰、过孔 stub、层叠 |
+| *Grounding and Shielding: Circuits and Interference*（6th ed.） | Ralph Morrison，Wiley 2016 | 接地、屏蔽、回流路径 |
+| *EMC and the Printed Circuit Board* / *PCB Design Techniques for EMC Compliance* | Mark Montrose，IEEE Press / Wiley | 分区、I/O 滤波、ESD 入口、铺铜与地 |
+
+---
+
+## 4. 芯片厂应用笔记 / 手册（具体阈值的一手出处）
+
+| 文档 | 给出的结论 | 用于 |
+|---|---|---|
+| TI **AN-1149**（SNVA021）、**AN-1229**（SNVA054）、LM53603 / LM60430 数据手册 §Layout | 输入电容紧贴 VIN/PGND；**最小化 CIN–SW–PGND 热回路面积**；VCC/BIAS 旁路电容 **≤4 mm**；AGND/PGND 分开 | Buck 布局（原文只要求“最小化面积”，无 20–30 mm² 数字） |
+| ST **AN2867** | 晶振紧贴 MCU；guard ring 包地；负载电容贴近晶振引脚；走线短、下方净空 | 晶振布局（无统一“≤5 mm”数字，属应用笔记精神） |
+| Intel **AN 754**（MIPI D-PHY） | 100 Ω 差分 / 50 Ω 单端；等长；无 stub；互连飞行时间 < 2 ns；不建议强耦合 | 差分/等长/阻抗 |
+| Rockchip **RV1126B 硬件设计指南**（MIPI 章） | 差分 **100 Ω±10%**；对内 skew **< 6 mil（0.152 mm）**；时钟-数据 **< 12 mil（0.305 mm）**；走线 **< 6 inch**；每信号过孔 **≤4**；对间 ≥ 4W（最低 3W） | 本板 MIPI 判据 |
+| 嘉立创（JLCPCB）工艺页 | 多层最小线宽/线距 0.09 mm（推荐 0.10）；丝印距开窗 ≥0.15 mm（推荐 0.25 mm）；阻焊外扩 0.05 mm/边；阻焊坝 1 oz 绿油 ≥0.10 mm、黑/白 ≥0.13 mm；阻焊开窗 1:1（LDI） | B 级：板厂能力 |
+
+---
+
+## 5. 阈值逐条溯源表（对应 `SKILL.md` §6 速查卡）
+
+| 项 | 技能里的值 | 出处 | 级别 | 备注 |
+|---|---|---|---|---|
+| 信号线宽 | 8 mil 默认；7.5 mil 仅短段 | 板厂能力 0.09–0.10 mm + 冗余；非标准 | B/D | 默认值，不是标准；可随板厂下调 |
+| 线-线 / 线-盘 / 盘-盘 | 4 / 6 / 6 mil | 项目规则；IPC-2221 §6.3 仅低压电气间隙 0.05 mm | D | 属设计规则，不是国标强制 |
+| 铜-板边 | ≥0.3 mm | IPC-2221 布线边距 0.25 mm + 余量 | A/D | 0.25 是标准，0.3 是留余 |
+| 过孔 | 0.30/0.61 mm，全盖油 | 常规加工能力；纵横比 ≤8:1；IPC-4761 I 型盖油 | B/A | 0.30/0.61 为常用组合 |
+| 去耦 | 小封装 ≤1.5 mm、大电容 ≤5 mm、GND 孔 ≤1 mm | TI 数据手册“走线 <0.1 inch（2.54 mm）”；Bogatin / LearnEMC“**过孔位置比电容到 IC 距离更关键**” | C/D | 1.5 mm 是更严经验值；回路线比直线距离重要 |
+| 晶振 | ≤5 mm、下方禁线、包地 + ≥2 地孔 | ST AN2867（紧贴、guard ring、下方净空） | C/D | 无统一 mm 标准 |
+| ESD | ≤2 mm、主线之前 | TI ESD 布局指南“尽可能靠近连接器”（无具体 mm） | C/D | 2 mm 为经验目标 |
+| Buck | 输入电容 ≤2 mm、热回路 ≤20–30 mm²、FB 离 SW ≥3 mm | TI AN-1149 / LM53603：最小化 CIN–SW–PGND 回路；FB 远离 SW | C/D | **20–30 mm² 是经验目标**，原文只要求最小化 |
+| GND 孔占比 | 50–75% | 本项目 v28 实测（69.3%） | D | **纯项目指标，不能当验收红线**；换板按回流需求重新定 |
+| 差分阻抗 | 100 Ω ±10% | MIPI D-PHY / RV1126B 指南 / Intel AN754 | A | 协议规范 |
+| 对内 skew | ≤0.25 mm | RV1126B 指南 <6 mil（0.152 mm）；行业常见 ≤12 mil；本技能取 0.25 mm 偏宽 | C/D | **应按接口规范收紧到 0.15 mm**；0.25 mm 只是底线 |
+| 丝印距开窗 | ≥0.15 mm（推荐 0.25） | 嘉立创丝印工艺规范（≥0.15，安全 ≥0.25） | B | 非 IPC 强制；CAM 会自动裁掉压盘丝印 |
+| 阻焊开窗 | 焊盘 + 2×0.025–0.05 mm | IPC-7351B 推荐 SMD 0.05–0.075 / TH 0.1；0.025 依赖 LDI 板厂 | A/B | 0.025–0.05 属细间距收紧值，要板厂确认 |
+| 阻焊坝 | ≥0.10 mm | 嘉立创 1 oz 绿油 ≥0.10、黑/白 ≥0.13；IPC-6012 验收 | B | 不是 IPC-7525 |
+| 钢网面积比 / 宽厚比 | ≥0.66 / ≥1.5 | **IPC-7525C** | A | 电铸镍可到 ~0.57 |
+| 拼版 | 工艺边 ≥5 mm、3 Mark、2 定位孔 | SMT 行业惯例 / JLCPCB 拼版要求 | B/C | 按贴片厂要求 |
+| 盘中孔 | 同网 → VIPPO；异网禁止 | **IPC-4761 VII 型**（填孔+平坦+铜帽） | A | 下单图纸要写明 Type VII |
+| 载流 | IPC-2221 公式 `I=k·ΔT^0.44·A^0.725` | 源自 1956 NBS / MIL-STD-275；**已被 IPC-2152（2009）取代/细化** | A（旧） | 见 §6；只能当保守初值 |
+| 差分阻抗公式 | `Zdiff=2Z0(1−0.347e^(−2.9s/h))` | 经验近似（耦合微带） | D | 只做趋势核算；投板以板厂阻抗计算/测试条为准 |
+
+---
+
+## 6. 已过时 / 有争议的规则（必须告诉用户）
+
+1. **IPC-2221 载流曲线不是“现在的标准”**：它来自 1956 年 NBS 数据，经 MIL-STD-275、IPC-D-275 沿用；**IPC-2152（2009）** 才是现行载流标准。对现代多层板外层，2221 偏保守（2152 同条件电流约低 25% 的说法来自 Brooks 2015 论文，但加了平面后实际又不同）；对内层，2221 的 k=0.024（直接减半）被证明没有物理依据——内层因介质导热，冷得和表层差不多甚至更好。**结论：`pcb_calc.py current/width` 仅作保守初值；≥3 A 或内层主干请查 IPC-2152 图表 / 用板厂工具 / 热仿真。**
+2. **“90° 走线会辐射/腐蚀”基本是误区**：Bogatin 的测量/仿真给出 90° 拐角额外电容约几十 fF，对多数信号可忽略；45° 是工艺与习惯，不是电气硬性要求（除非极高频/高压蚀刻工艺）。
+3. **“去耦电容必须 ≤1.5 mm”不是标准**：TI 数据手册要求连接走线 <0.1 inch（2.54 mm），并强调**电容地端就近打孔**；真要抠，是看回路面积，不是元件间距。
+4. **“GND 过孔占比 50–75%”不是行业标准**：只是本项目统计值，换板没有普适性，不要写成评审红线。
+5. **“丝印压盘就会被板厂删”**：嘉立创默认会删/裁 0.15 mm 内的丝印，所以必须设计阶段就为 0；其他板厂阈值可能不同。
+6. **“钢网内缩开孔可改善面积比”**：错误——内缩让面积比更差，只能减薄钢网/电铸/阶梯（IPC-7525）。
+7. **“IPC-2141 微带公式可用于任意线宽”**：错误——其声明范围仅 `0.1 < w/h < 2.0`，宽线可偏低约 30%；
+   宽线/高精度应以 Hammerstad & Jensen (1980) 或 2D 场求解器为准（`pcb_calc.py compare`）。
+
+---
+
+## 7. 怎么引用（报告范式）
+
+- A 级：`按 IPC-7525C 面积比 ≥0.66`；`按 IPC-2221 §6.3 电气间隙 0.05 mm`；`按 MIPI D-PHY 100 Ω±10%`。
+- B 级：`按嘉立创 1 oz 绿油阻焊坝 ≥0.10 mm（下单前需按实际板厂核对）`。
+- C 级：`按 TI AN-1149 最小化 CIN–SW–PGND 回路`；`按 ST AN2867 包地`。
+- D 级：`经验目标（D 级，无标准强制）：去耦 ≤1.5 mm`。
+- 禁止：把 D 级写成“不符合标准/不合格”；把 B 级写成“IPC 规定”；把 2221 载流当最终依据。
+
+---
+
+## 8. 记忆、流程与工作法的来源
+
+本手册覆盖的是**电气/工艺阈值**。另两类内容的出处单列，避免混淆：
+- **工作法与授权分级**（`09-mid-level-autonomy.md`）：来自本项目 RV1126BJ 20 余轮实战 + 数字板行业通行做法，标注 C/D 级；
+  叠层模板、缝合孔间距、热回路面积为经验/D 级，不得当标准判“不合格”。
+- **个人习惯记忆协议**（`10-memory-protocol.md`）：设计与交互参考 OpenClaw 记忆文档（USER/MEMORY/日志分层）、
+  fockus/skill-memory-bank、somestay07/claude-memory-skill、lirrensi/memory-bank、Agent Context System 与 Anthropic Skills 渐进披露，
+  非电气标准；记忆永远低于 A 级安全门禁。
+
+---
+
+## 9. 阻抗公式与信号线稳定性依据（v1.4.0 增补，详见 `12-si-detection.md`）
+
+| 主题 | 文献 / 标准 | 依据等级 | 关键结论 |
+|---|---|---|---|
+| 微带高精度闭式 | E. Hammerstad, Ø. Jensen, "Accurate Models for Microstrip Computer-Aided Design", IEEE MTT-S 1980, DOI 10.1109/MWSYM.1980.1124303 | A | Z01 误差 0.01%(u<1)/0.03%(u<1000)，εeff <0.2%；含 Wheeler 铜厚修正 |
+| 微带公式综述 | B.-C. Ahn, M. Choi, "Towards Simple and Accurate Microstrip Line Formulas", 2012 | A | Wheeler(1977) 相对 HJ 偏差 −0.626%～+0.367% |
+| 厚导体影响 | B.-C. Ahn, "Accuracy of Formulas for the Characteristic Impedance and Static Effective Permittivity of Open Microstrip Lines with Thick Metallization", 1998 | A | 厚金属下 Wheeler/HJ/Bahl-Garg 差异显著，t/h 大时须核对 |
+| IPC 与 Wadell 对照 | A. J. Burkhardt, C. S. Gregg, J. A. Staniforth, "Calculation of PCB Track Impedance", Polar Instruments 1999 | A | IPC-2141 属简化经验式；Wadell 基于 Wheeler 更精确 |
+| 对称带状线 | S. B. Cohn, "Characteristic Impedance of the Shielded-Strip Transmission Line", IRE Trans. MTT-2, 1954；IPC-2141A | A | 居中近似仅 w/(b−t)<0.35；偏置需 offset 模型 |
+| 微带串扰 | NISTIR 5015, "Crosstalk Between Microstrip Transmission Lines"（Hill, Cavcey, Johnk） | A | 弱耦合近端/远端串扰理论，50 MHz–5 GHz 实测吻合；3W 为 D 级经验 |
+| 回流不连续 | A. Ciccomancini Scogna, E. Bogatin, IEEE ISEMC 2010, DOI 10.1109/ISEMC.2010.5711237 | A | 回流不连续显著影响单端地弹；差分可大幅降低；接地过孔主要降共模噪声 |
+| 互连均匀性 | E. Bogatin, "Essential Principles of Signal Integrity", IEEE Microwave Magazine 2011, DOI 10.1109/MMM.2011.941411 | A/C | 均匀传输线 + 短不连续；过孔呈容性，stub 时延 ≤20% 上升时间 |
+| 阻抗测试 | IPC-TM-650 2.5.5.7（TDR 法）；IPC-6012（Class 1/2/3 验收） | A | 最终阻抗以板厂叠层与测试条实测为准 |
+| 载流现行标准 | IPC-2152（2009）；IPC-2221C（2023-12） | A | 2152 取代 2221 用于载流-温升评价 |

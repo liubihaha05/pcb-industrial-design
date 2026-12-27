@@ -1,1 +1,88 @@
-IyAxMSDCtyBBbHRpdW0gRGVzaWduZXIgLyBDYWRlbmNlIOmAgumFje+8iElQQy0yNTgxIC8gQ1NWIOKGkiDnu5/kuIDlv6vnhafvvIkKCj4g5pys5oqA6IO955qEKirmlrnms5XlsYLvvIgwMeKAkzA044CBMDbigJMxMO+8ieS4jui9r+S7tuaXoOWFsyoq77yb5ZiJ56uL5Yib5LiT55So55qE5pivIGBsY19nYXRld2F5LnB5YCDnmoTlrp7ml7bor7vlhpnmoaXmjqXjgIIKPiDlnKggQUQgLyBDYWRlbmNlIOS4iu+8jOeUqCBgcGNiX2ltcG9ydC5weWAg5oqK5Y6f55Sf5a+85Ye66L2s5oiQ5LiOIGBsY19nYXRld2F5LnNuYXBzaG90KClgIOWQjOe7k+aehOeahOe7n+S4gOW/q+eFp++8jAo+IOWwseiDvei3keWQjOS4gOWllyBgcGNiX2F1ZGl0LnB5YCAvIGBwY2Jfc2lnbmFsX2NoZWNrLnB5YCAvIGBnZXJiZXJfY2hlY2sucHlgIC8gYHBjYl9jYWxjLnB5YOOAggo+Cj4gKiror5rlrp7lo7DmmI4qKu+8mmBwY2JfaW1wb3J0LnB5YCDlt7LnlKjlkIjmiJAgSVBDLTI1ODEgLyBDU1YgLyBKU09OIOagt+S+i+iHqua1i++8myoq5pyq5Zyo55yf5py6IEFsdGl1bSBEZXNpZ25lcuOAgQo+IENhZGVuY2UgQWxsZWdyby9PckNBRCDkuIrlrp7mtYsqKuOAgummluasoeS9v+eUqOivt+aMiSDCpzQg5YGa5Y2V5L2N5LiO5Yeg5L2V5qC45a+577yM5LiN6KaB55u05o6l6YeH5L+h57uT5p6c44CCCgotLS0KCiMjIDEuIOS4ieatpemXreeOr++8iEFEIC8gQ2FkZW5jZSDpgJrnlKjvvIkKCmBgYGJhc2gKIyDikaAg5LuOIEVEQSDlr7zlh7ogSVBDLTI1ODHvvIhBRCDluLjop4HmianlsZXlkI0gLmN2Z++8m0FsbGVncm8vS2lDYWQg5Li6IC54bWwgLyAuY3Zn77yJCiMgICAgQUQ6IEZpbGUgPiBGYWJyaWNhdGlvbiBPdXRwdXRzID4gSVBDLTI1ODHvvIjpnIAgSVBDMjU4MSDmianlsZXvvIzpu5jorqTpmo8gQUQg5a6J6KOF77yJCiMgICAgQWxsZWdyby9PckNBRDogRmlsZSA+IEV4cG9ydCA+IElQQy0yNTgx77yI5LiN5ZCM54mI5pys6I+c5Y2V5ZCN55Wl5pyJ5beu5byC77yJCiMgICAg5ZCM5pe25a+85Ye6IFJTLTI3NFggR2VyYmVyICsg6ZK75a2U77yM5L6bIGdlcmJlcl9jaGVjay5weSDni6znq4vmoLjpqowKCiMg4pGhIOi9rOaIkOe7n+S4gOW/q+eFp++8iG1pbO+8iQpweXRob24gc2NyaXB0cy9wY2JfaW1wb3J0LnB5IC0tZnJvbSBpcGMyNTgxIDxib2FyZC5jdmc+IC1vIHNuYXAuanNvbiAtLXVuaXQgbW0KCiMg4pGiIOWQjOS4gOWll+WuoeiuoSArIOS/oeWPt+eos+WumuaAp+etm+afpSArIEdlcmJlciDmoLjpqowKcHl0aG9uIHNjcmlwdHMvcGNiX2F1ZGl0LnB5IHNuYXAuanNvbiAtLWpzb24gYXVkaXQuanNvbgpweXRob24gc2NyaXB0cy9wY2Jfc2lnbmFsX2NoZWNrLnB5IHNuYXAuanNvbiAtLWpzb24gc2kuanNvbgpweXRob24gc2NyaXB0cy9nZXJiZXJfY2hlY2sucHkgPGdlcmJlcuebruW9lT4gLS1zY2FsZSA1MCAtLWpzb24gY2hlY2suanNvbgpweXRob24gc2NyaXB0cy9wY2JfY2FsYy5weSBjb21wYXJlIDEwIDguMjgzIDQuNCAtLXQgMS4zNzggICAjIOmYu+aKl+WFrOW8j+S6pOWPieaguOWvuQpgYGAKCuiLpei9r+S7tuS4jeaUr+aMgSBJUEMtMjU4Me+8jOaIluWvvOWHuuWQjuWHoOS9leWtl+autee8uuWkse+8jOeUqCDCpzIg55qEIENTViDpgJrpgZPlhZzlupXjgIIKCi0tLQoKIyMgMi4gQ1NWIOWFnOW6leagvOW8j++8iOWIl+WQjeWkp+Wwj+WGmeS4jeaVj+aEn++8jOaUr+aMgeW4uOingeWIq+WQje+8iQoK5oqKIDQg5Liq6KGo5pS+5Yiw5ZCM5LiA55uu5b2V77yM5oiW6YCQ5Liq55SoIGAtLWxpbmVzLy0tdmlhcy8tLXBhZHMvLS1jb21wc2Ag5oyH5a6a77yaCgp8IOaWh+S7tiB8IOW/hemcgOWIlyB8IOWPr+mAieWIlyB8IOWNleS9jSB8CnwtLS18LS0tfC0tLXwtLS18CnwgYGxpbmVzLmNzdmDvvIjkuZ/orqQgYHRyYWNrcy9zZWdtZW50c2DvvIkgfCBgeDEseTEseDIseTIsd2lkdGhgIHwgYG5ldCxsYXllcmAgfCDnlLEgYC0tdW5pdGAg5oyH5a6a77yM6L6T5Ye65oGS5Li6IG1pbCB8CnwgYHZpYXMuY3N2YCB8IGB4LHksb3V0ZXIsZHJpbGxgIHwgYG5ldCxsYXllcmAgfCDlkIzkuIogfAp8IGBwYWRzLmNzdmAgfCBgeCx5LHdpZHRoLGhlaWdodGAgfCBgaG9sZSxuZXQsbGF5ZXJg77yIYGhvbGU9MGAg6KeG5Li6IFNNRO+8iSB8IOWQjOS4iiB8CnwgYGNvbXBzLmNzdmDvvIjkuZ/orqQgYGNvbXBvbmVudHNg77yJIHwgYGRlc2lnbmF0b3JgIHwgYGxheWVyYCB8IOWQjOS4iiB8CgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL3BjYl9pbXBvcnQucHkgLS1mcm9tIGNzdiAuL2V4cG9ydF9jc3YgLW8gc25hcC5qc29uIC0tdW5pdCBtbQpweXRob24gc2NyaXB0cy9wY2JfaW1wb3J0LnB5IC0tZnJvbSBjc3YgLS1saW5lcyBMLmNzdiAtLXZpYXMgVi5jc3YgLS1wYWRzIFAuY3N2IC1vIHNuYXAuanNvbiAtLXVuaXQgbWlsCmBgYAoKSlNPTiDpgJrpgZPvvIhgLS1mcm9tIGpzb24gcmF3Lmpzb25g77yJ5o6l5Y+X5ZCM57uT5p6E5a+56LGh5bm26Ieq5Yqo5b2S5LiA5Yir5ZCN77yM6YCC5ZCI6Ieq5YaZIEFEIFNjcmlwdCAvIEFsbGVncm8gU0tJTEwg5a+85Ye644CCCgotLS0KCiMjIDMuIElQQy0yNTgxIOino+aekOiMg+WbtOS4juW3suefpemZkOWItgoKfCDop6PmnpDpobkgfCDlrp7njrDmlrnlvI8gfCDpmZDliLYgfAp8LS0tfC0tLXwtLS18Cnwg6LWw57q/IHwgYDxMYXllckZlYXR1cmU+LzxTZXQ+LzxMaW5lPi88U2VnbWVudD4vPFBvbHlsaW5lPmDjgIFgbGluZURlc2NSZWZgIOafpSBgPERpY3Rpb25hcnlMaW5lRGVzYz5gIHwgYDxBcmM+YCDmjInotbfnu4jngrnlvKbov5HkvLzvvIjnur/lrr3nu5/orqHlj6/nlKjvvIzlvKfplb8v57K+56Gu6Ze06Led5aSx55yf77yJ77yb6K2m5ZGK5YaZ5YWlIHN0ZGVyciB8Cnwg6L+H5a2UIHwgYDxWaWE+YCDnmoQgYDxMb2NhdGlvbj5g44CBYDxEcmlsbCBkaWFtZXRlcj5g44CB5aSW5b6E5bGe5oCnIHwg5peg5aSW5b6E5pe2IGBkPU5vbmVg77yMYHBjYl9hdWRpdC5weWAg6Lez6L+H6K+l5a2U57uf6K6h77yI5LiN54ycIDDvvIkgfAp8IOeEiuebmCB8IGA8UGFkPmAg55qEIGA8TG9jYXRpb24+YOOAgWA8U3RhbmRhcmRQcmltaXRpdmVSZWY+YCDmn6UgYDxEaWN0aW9uYXJ5U3RhbmRhcmQ+YO+8iFJlY3QvQ2lyY2xlL092YWzvvIkgfCDlvILlvaIv6Ieq5a6a5LmJIHBhZHN0YWNrIOWwuuWvuOWPr+iDvee8uu+8m2Bob2xlPU5vbmVgIOaXtuS4jeivr+WIpOS4uiBTTUQgfAp8IOe9kee7nCB8IGA8U2V0IG5ldD5g44CBYDxMb2dpY2FsTmV0PmAgKyBgPFBpblJlZj5gIOWPjeafpSB8IOe9kee7nOe8uuWkseiusCBgTm9uZWDvvIjmiqXlkYrkuK3kuLogYD9g77yJ77yM5LiN5Lya6IeG6YCg572R57uc5ZCNIHwKfCDlmajku7YgfCBgPENvbXBvbmVudCByZWZEZXM+YCArIGA8TG9jYXRpb24+YCB8IOS9jeWPt+WJjee8gO+8iOWmgiBgQ01QOlUxYO+8ieaMieWvvOWHuuWOn+agt+S/neeVmSB8Cnwg5Y2V5L2NIHwgWE1MIOWjsOaYjuS8mOWFiO+8jOWQpuWImSBgLS11bml0YO+8iOm7mOiupCBtbe+8iSB8IElQQy0yNTgxIEEvQi9DIOWNleS9jeeUseWvvOWHuuiuvue9ruWGs+Wumu+8jOacquWGmeWFpeagueWxnuaAp+aXtuW/hemhu+S6uuW3peaguOWvuSB8CgotLS0KCiMjIDQuIOmmluasoeS9v+eUqOW/heWBmuaguOWvue+8iOmYsuatouWNleS9jS/lnZDmoIfplJkgMzkuMzcg5YCN77yJCgoxLiBgcHl0aG9uIHNjcmlwdHMvcGNiX2F1ZGl0LnB5IHNuYXAuanNvbmAg55yLIGDnur/lrr0gbWluYCDkuI7lrp7pmYXorr7orqHmmK/lkKbkuIDoh7TvvIjkvovlpoLlupTkuLogOCBtaWwg6ICM5LiN5pivIDAuMiBtaWwg5oiWIDMxNSBtaWzvvInjgIIKMi4g5qC45a+5IGDov4flrZRgIOeahOWtlOW+hC/lpJblvoTvvIjluLjop4EgMC4zMCAvIDAuNjEgbW0gPSAxMS44IC8gMjQgbWls77yJ44CCCjMuIOaguOWvuSBg5Zu+5YWDYCDmlbDph4/nuqfkuI4gRURBIOaKpeWRiumdouadv+S4gOiHtO+8m+iLpSBgbGluZXM9MGAg5oiWIGB2aWFzPTBg77yM5qOA5p+lIGBTZXQgbmV0YCDlr7zlh7rpgInpobnkuI4gYC0tdW5pdGDvvIwqKuS4jeimgeaKiuepuuW/q+eFp+W9k+aIkOKAnOadv+WtkOayoemXrumimOKAnSoq77yI6ISa5pys5Lya55u05o6lIHJjPTHvvInjgIIKNC4g6IulIHkg6L206ZWc5YOP77yIQUQg5LiO5ZiJ56uL5YibIHkg5pa55ZCR5Y+v6IO955u45Y+N77yJ77ya5Y2V5q616ZW/5bqmL+e6v+WuvS/pl7Tot53kuI3lj5flvbHlk43vvJvmtonlj4rlnZDmoIflr7nnhafml7blhYjlj5bmnb/moYYgYmJveCDpqoznrKblj7fjgIIKNS4g5Y+g5bGC44CB6Zi75oqX44CB6Leo5YiG5Ymy44CBc3R1YiDplb/luqbnrYnpnIDopoHlj6DlsYIv5bmz6Z2i5pWw5o2u55qE5Yik5o2u77yM5b+r54Wn5pyq5pC65bim5pe26L6T5Ye6IGBub3RfYXBwbGljYWJsZWDvvIzpobvphY3lkIjmnb/ljoLlj6DlsYLooajkuI4gYHBjYl9jYWxjLnB5YCDmiYvlt6XmoLjlr7njgIIKCi0tLQoKIyMgNS4g5LiO5byA5rqQ5bel5YW355qE5LqS6KGl5a6a5L2N77yI6LCD56CU57uT6K6677yMMjAyNi0xMu+8iQoKfCDlt6XlhbcgfCDlrprkvY0gfCDkuI7mnKzmioDog73lhbPns7sgfAp8LS0tfC0tLXwtLS18CnwgYGdlcmJ2YCAvIGBwY2ItY2FtYCAvIGBtb29uYml0LWdlcmJlcmtpdGAgfCBHZXJiZXIvRXhjZWxsb24g6Kej5p6Q5LiO5p+l55yL44CB5Z+656GAIERGTSB8IOWPr+WBmuS6pOWPieWkjeaguO+8m+acrOaKgOiDvSBgZ2VyYmVyX2NoZWNrLnB5YCDkvqfph43kuJ3ljbDiiKnpmLvnhIrlvIDnqpfjgIHpkqLnvZEv6Zi754SK5Yy56YWNIHwKfCBgbWZncy11cy9wY2ItZGZtYCB8IHNjaGVtYSDpqbHliqggR2VyYmVyIERGTe+8iDY1IOmhueinhOWIme+8jOe8uuWPoOWxguaXtuivmuWuniBgbm90X2FwcGxpY2FibGVg77yJIHwg5oCd6Lev5bey6YeH57qz77ya5pys5oqA6IO95a+55peg5Y+g5bGCL+W5s+mdouaVsOaNrueahCBTSSDpobnlkIzmoLfnu5kgYG5vdF9hcHBsaWNhYmxlYO+8jOS4jeiHhumAoCB8CnwgYGtpY2FkLWNsaWAgLyBga2ljYWQtdG9vbHNgIHwgS2lDYWQg5Y6f55SfIERSQyArIOWOguWVhuinhOWImSB8IOS4iemBk+mXuO+8iG5hdGl2ZSBEUkMg4oaSIOWOguWVhuinhOWImSDihpIg5p2/5Y6CIERGTe+8ieS4jeWPr+S6kuebuOabv+S7oyB8CnwgYGtpc2lgIC8gYGdlcmJlcjJlbXNgIC8gYFdheXJpQ0FEYCB8IDJELzNEIOWcuuaxguino+OAgVMg5Y+C5pWw44CB55y85Zu+44CBUEROIHwg5pys5oqA6IO955qEIGBwY2Jfc2lnbmFsX2NoZWNrLnB5YCDmmK8qKuWHoOS9leWQr+WPkeW8j+mihOetmyoq77yM6auY57K+5bqmIFNJIOW6lOS6pOe7mei/meexu+Wcuuaxguino+WZqCB8CnwgYGF0bGNgIC8gYHJmLXRvb2xgIC8gYHdjYWxjYCB8IOS8oOi+k+e6v+Wcuuino+S4jumrmOeyvuW6puWFrOW8jyB8IOacrOaKgOiDvSBgcGNiX2NhbGMucHkgY29tcGFyZWAg57uZ5aSa5qih5Z6L5Lqk5Y+J5qC45a+55LiO6YCC55So6IyD5Zu05ZGK6K2m77yM5b+F6KaB5pe255So5Zy66Kej5Zmo5YWc5bqVIHwKCj4g5Y6f5YiZ77yaKipuYXRpdmUgRFJDIOKJoCDmnb/ljoIgREZNIOKJoCBTSSDku7/nnJ8qKuOAguacrOaKgOiDveimhueblueahOaYr+KAnOivhOWuoeWGs+etliArIOWHoOS9lemihOetmyArIOWkjemqjOe6quW+i+KAne+8jAo+IOS4jeWuo+ensOabv+S7o+Wcuuaxguino+OAgUVNQy/lronop4TorqTor4HmiJbmnb/ljoIgQ0FNIOWuoeaguOOAguivpuingSBgcmVmZXJlbmNlcy8xMi1zaS1kZXRlY3Rpb24ubWRg44CCCg==
+# 11 · Altium Designer / Cadence 适配（IPC-2581 / CSV → 统一快照）
+
+> 本技能的**方法层（01–04、06–10）与软件无关**；嘉立创专用的是 `lc_gateway.py` 的实时读写桥接。
+> 在 AD / Cadence 上，用 `pcb_import.py` 把原生导出转成与 `lc_gateway.snapshot()` 同结构的统一快照，
+> 就能跑同一套 `pcb_audit.py` / `pcb_signal_check.py` / `gerber_check.py` / `pcb_calc.py`。
+>
+> **诚实声明**：`pcb_import.py` 已用合成 IPC-2581 / CSV / JSON 样例自测；**未在真机 Altium Designer、
+> Cadence Allegro/OrCAD 上实测**。首次使用请按 §4 做单位与几何核对，不要直接采信结果。
+
+---
+
+## 1. 三步闭环（AD / Cadence 通用）
+
+```bash
+# ① 从 EDA 导出 IPC-2581（AD 常见扩展名 .cvg；Allegro/KiCad 为 .xml / .cvg）
+#    AD: File > Fabrication Outputs > IPC-2581（需 IPC2581 扩展，默认随 AD 安装）
+#    Allegro/OrCAD: File > Export > IPC-2581（不同版本菜单名略有差异）
+#    同时导出 RS-274X Gerber + 钻孔，供 gerber_check.py 独立核验
+
+# ② 转成统一快照（mil）
+python scripts/pcb_import.py --from ipc2581 <board.cvg> -o snap.json --unit mm
+
+# ③ 同一套审计 + 信号稳定性筛查 + Gerber 核验
+python scripts/pcb_audit.py snap.json --json audit.json
+python scripts/pcb_signal_check.py snap.json --json si.json
+python scripts/gerber_check.py <gerber目录> --scale 50 --json check.json
+python scripts/pcb_calc.py compare 10 8.283 4.4 --t 1.378   # 阻抗公式交叉核对
+```
+
+若软件不支持 IPC-2581，或导出后几何字段缺失，用 §2 的 CSV 通道兜底。
+
+---
+
+## 2. CSV 兜底格式（列名大小写不敏感，支持常见别名）
+
+把 4 个表放到同一目录，或逐个用 `--lines/--vias/--pads/--comps` 指定：
+
+| 文件 | 必需列 | 可选列 | 单位 |
+|---|---|---|---|
+| `lines.csv`（也认 `tracks/segments`） | `x1,y1,x2,y2,width` | `net,layer` | 由 `--unit` 指定，输出恒为 mil |
+| `vias.csv` | `x,y,outer,drill` | `net,layer` | 同上 |
+| `pads.csv` | `x,y,width,height` | `hole,net,layer`（`hole=0` 视为 SMD） | 同上 |
+| `comps.csv`（也认 `components`） | `designator` | `layer` | 同上 |
+
+```bash
+python scripts/pcb_import.py --from csv ./export_csv -o snap.json --unit mm
+python scripts/pcb_import.py --from csv --lines L.csv --vias V.csv --pads P.csv -o snap.json --unit mil
+```
+
+JSON 通道（`--from json raw.json`）接受同结构对象并自动归一别名，适合自写 AD Script / Allegro SKILL 导出。
+
+---
+
+## 3. IPC-2581 解析范围与已知限制
+
+| 解析项 | 实现方式 | 限制 |
+|---|---|---|
+| 走线 | `<LayerFeature>/<Set>/<Line>/<Segment>/<Polyline>`、`lineDescRef` 查 `<DictionaryLineDesc>` | `<Arc>` 按起终点弦近似（线宽统计可用，弧长/精确间距失真）；警告写入 stderr |
+| 过孔 | `<Via>` 的 `<Location>`、`<Drill diameter>`、外径属性 | 无外径时 `d=None`，`pcb_audit.py` 跳过该孔统计（不猜 0） |
+| 焊盘 | `<Pad>` 的 `<Location>`、`<StandardPrimitiveRef>` 查 `<DictionaryStandard>`（Rect/Circle/Oval） | 异形/自定义 padstack 尺寸可能缺；`hole=None` 时不误判为 SMD |
+| 网络 | `<Set net>`、`<LogicalNet>` + `<PinRef>` 反查 | 网络缺失记 `None`（报告中为 `?`），不会臆造网络名 |
+| 器件 | `<Component refDes>` + `<Location>` | 位号前缀（如 `CMP:U1`）按导出原样保留 |
+| 单位 | XML 声明优先，否则 `--unit`（默认 mm） | IPC-2581 A/B/C 单位由导出设置决定，未写入根属性时必须人工核对 |
+
+---
+
+## 4. 首次使用必做核对（防止单位/坐标错 39.37 倍）
+
+1. `python scripts/pcb_audit.py snap.json` 看 `线宽 min` 与实际设计是否一致（例如应为 8 mil 而不是 0.2 mil 或 315 mil）。
+2. 核对 `过孔` 的孔径/外径（常见 0.30 / 0.61 mm = 11.8 / 24 mil）。
+3. 核对 `图元` 数量级与 EDA 报告面板一致；若 `lines=0` 或 `vias=0`，检查 `Set net` 导出选项与 `--unit`，**不要把空快照当成“板子没问题”**（脚本会直接 rc=1）。
+4. 若 y 轴镜像（AD 与嘉立创 y 方向可能相反）：单段长度/线宽/间距不受影响；涉及坐标对照时先取板框 bbox 验符号。
+5. 叠层、阻抗、跨分割、stub 长度等需要叠层/平面数据的判据，快照未携带时输出 `not_applicable`，须配合板厂叠层表与 `pcb_calc.py` 手工核对。
+
+---
+
+## 5. 与开源工具的互补定位（调研结论，2026-12）
+
+| 工具 | 定位 | 与本技能关系 |
+|---|---|---|
+| `gerbv` / `pcb-cam` / `moonbit-gerberkit` | Gerber/Excellon 解析与查看、基础 DFM | 可做交叉复核；本技能 `gerber_check.py` 侧重丝印∩阻焊开窗、钢网/阻焊匹配 |
+| `mfgs-us/pcb-dfm` | schema 驱动 Gerber DFM（65 项规则，缺叠层时诚实 `not_applicable`） | 思路已采纳：本技能对无叠层/平面数据的 SI 项同样给 `not_applicable`，不臆造 |
+| `kicad-cli` / `kicad-tools` | KiCad 原生 DRC + 厂商规则 | 三道闸（native DRC → 厂商规则 → 板厂 DFM）不可互相替代 |
+| `kisi` / `gerber2ems` / `WayriCAD` | 2D/3D 场求解、S 参数、眼图、PDN | 本技能的 `pcb_signal_check.py` 是**几何启发式预筛**，高精度 SI 应交给这类场求解器 |
+| `atlc` / `rf-tool` / `wcalc` | 传输线场解与高精度公式 | 本技能 `pcb_calc.py compare` 给多模型交叉核对与适用范围告警，必要时用场解器兜底 |
+
+> 原则：**native DRC ≠ 板厂 DFM ≠ SI 仿真**。本技能覆盖的是“评审决策 + 几何预筛 + 复验纪律”，
+> 不宣称替代场求解、EMC/安规认证或板厂 CAM 审核。详见 `references/12-si-detection.md`。

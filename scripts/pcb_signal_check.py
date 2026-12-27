@@ -1,1 +1,395 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiJwY2Jfc2lnbmFsX2NoZWNrLnB5IOKAlCDkv6Hlj7fnur/nqLPlrprmgKflh6DkvZXpooTnrZvvvIjnuq/moIflh4blupPvvIkKCui+k+WFpe+8mue7n+S4gOW/q+eFpyBKU09O77yIbGNfZ2F0ZXdheS5zbmFwc2hvdCgpIOaIliBwY2JfaW1wb3J0LnB5IOi+k+WHuu+8jOWNleS9jSBtaWzvvInjgIIK6L6T5Ye677ya5paH5pys5oql5ZGKICsg5Y+v6YCJIC0tanNvbu+8m+S4jeiDveS7juW/q+eFp+WIpOWumueahOmhueaYjuehruWGmSBub3RfYXBwbGljYWJsZe+8jOe7neS4jeiHhumAoOKAnOWQiOagvOKAneOAggoK5qOA5rWL6aG577yI5Z2H5Li65Yeg5L2V5ZCv5Y+R5byP6aKE562b77yM5LiN5pu/5LujIDJELzNEIOWcuuaxguino+S4jiBURFIg5a6e5rWL77yJ77yaCiAgMS4g6ZW/6Led56a75bm26KGM5Liy5omw5YCZ6YCJ77yIM1cg57uP6aqM6KeE5YiZ77yMRCDnuqfvvJvnkIborrrop4EgTklTVElSIDUwMTXvvIkKICAyLiDlkIznvZHlkIzlsYLotbDnur/lrr3luqbnqoHlj5gg4oaSIOmYu+aKl+S4jei/nue7reWAmemAie+8iEJvZ2F0aW4gMjAxMe+8jEEvQyDnuqfljp/liJnvvIkKICAzLiDlt67liIblr7nlrr3luqYv6ZW/5bqm5LiA6Ie05oCn77yIc2tldyDpmIjlgLzmjInmjqXlj6Pop4TojIPovpPlhaXvvIzpu5jorqQgNiBtaWziiYgwLjE1MiBtbSDkuLogTUlQSSDnpLrkvovvvIkKICA0LiDpq5jpgJ/nvZHmjaLlsYLov4flrZTpmYTov5HnmoQgR05EIOWbnua1geWtlO+8iDEgbW0g5YaF77yMRCDnuqfnu4/pqozvvJtDaWNjb21hbmNpbmkgU2NvZ25hICYgQm9nYXRpbiAyMDEw77yJCiAgNS4g6Leo5YiG5YmyIC8g6L+H5a2UIHN0dWIgLyDmnb/ovrnpl7Tot53vvJrnvLrlubPpnaIv5Y+g5bGCL+adv+ahhuaVsOaNruaXtui+k+WHuiBub3RfYXBwbGljYWJsZQoK55So5rOV77yaCiAgcHl0aG9uIHNjcmlwdHMvcGNiX3NpZ25hbF9jaGVjay5weSBzbmFwLmpzb24gLS1qc29uIHNpLmpzb24KICBweXRob24gc2NyaXB0cy9wY2Jfc2lnbmFsX2NoZWNrLnB5IHNuYXAuanNvbiAtLW1pbi1wYXJhbGxlbC1tbSA1IC0tc2tldy1taWwgNiAtLWhpZ2gtc3BlZWQgIk1JUEksVVNCIgoiIiIKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBtYXRoCmltcG9ydCBvcwppbXBvcnQgc3lzCmZyb20gY29sbGVjdGlvbnMgaW1wb3J0IENvdW50ZXIsIGRlZmF1bHRkaWN0CgpNTTJNSUwgPSAzOS4zNzAwNzg3NApIU19ISU5UUyA9ICgiTUlQSSIsICJDU0kiLCAiRFNJIiwgIlVTQiIsICJIRE1JIiwgIkVUSCIsICJSR01JSSIsICJMVkRTIiwgIlBDSUUiLCAiRERSIiwgIlNESU8iLCAiQ0xLIikKCgpkZWYgX3V0ZjgoKToKICAgIGZvciBzIGluIChzeXMuc3Rkb3V0LCBzeXMuc3RkZXJyKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHMucmVjb25maWd1cmUoZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBwYXNzCgoKZGVmIF9udW0odiwgZD0wLjApOgogICAgdHJ5OgogICAgICAgIHJldHVybiBmbG9hdCh2KQogICAgZXhjZXB0IChUeXBlRXJyb3IsIFZhbHVlRXJyb3IpOgogICAgICAgIHJldHVybiBkCgoKZGVmIF9zZWcobCk6CiAgICByZXR1cm4gKF9udW0obC5nZXQoIngxIikpLCBfbnVtKGwuZ2V0KCJ5MSIpKSwgX251bShsLmdldCgieDIiKSksIF9udW0obC5nZXQoInkyIikpLAogICAgICAgICAgICBfbnVtKGwuZ2V0KCJ3IikpKQoKCmRlZiBfc2VnX2xlbih4MSwgeTEsIHgyLCB5Mik6CiAgICByZXR1cm4gbWF0aC5oeXBvdCh4MiAtIHgxLCB5MiAtIHkxKQoKCmRlZiBfcG9pbnRfc2VnX2Rpc3QocHgsIHB5LCB4MSwgeTEsIHgyLCB5Mik6CiAgICBkeCwgZHkgPSB4MiAtIHgxLCB5MiAtIHkxCiAgICBsbCA9IGR4ICogZHggKyBkeSAqIGR5CiAgICBpZiBsbCA8PSAxZS0xMjoKICAgICAgICByZXR1cm4gbWF0aC5oeXBvdChweCAtIHgxLCBweSAtIHkxKQogICAgdCA9IG1heCgwLjAsIG1pbigxLjAsICgocHggLSB4MSkgKiBkeCArIChweSAtIHkxKSAqIGR5KSAvIGxsKSkKICAgIHJldHVybiBtYXRoLmh5cG90KHB4IC0gKHgxICsgdCAqIGR4KSwgcHkgLSAoeTEgKyB0ICogZHkpKQoKCmRlZiBfYW5nbGVfYnVja2V0KHgxLCB5MSwgeDIsIHkyLCBkZWc9NS4wKToKICAgIG4gPSBpbnQocm91bmQoMTgwLjAgLyBkZWcpKQogICAgYSA9IG1hdGguYXRhbjIoeTIgLSB5MSwgeDIgLSB4MSkgJSBtYXRoLnBpCiAgICByZXR1cm4gaW50KHJvdW5kKGEgLyBtYXRoLnJhZGlhbnMoZGVnKSkpICUgbgoKCmRlZiBfcGFyYWxsZWxfZ2FwKGwxLCBsMiwgdG9sX2RlZz01LjApOgogICAgIiIi6L+R5Ly85bmz6KGM57q/5q6155qE5pyA5bCP6L655Yiw6L656Ze06Led5LiO6YeN5Y+g6ZW/5bqm77yb6Z2e5bmz6KGM6L+U5ZueIE5vbmXjgIIiIiIKICAgIHgxLCB5MSwgeDIsIHkyLCB3MSA9IGwxCiAgICBhMSwgYjEsIGEyLCBiMiwgdzIgPSBsMgogICAgbGwxID0gX3NlZ19sZW4oeDEsIHkxLCB4MiwgeTIpCiAgICBsbDIgPSBfc2VnX2xlbihhMSwgYjEsIGEyLCBiMikKICAgIGlmIGxsMSA8IDFlLTkgb3IgbGwyIDwgMWUtOToKICAgICAgICByZXR1cm4gTm9uZQogICAgdTEgPSAoKHgyIC0geDEpIC8gbGwxLCAoeTIgLSB5MSkgLyBsbDEpCiAgICB1MiA9ICgoYTIgLSBhMSkgLyBsbDIsIChiMiAtIGIxKSAvIGxsMikKICAgIGRvdCA9IGFicyh1MVswXSAqIHUyWzBdICsgdTFbMV0gKiB1MlsxXSkKICAgIGlmIGRvdCA8IG1hdGguY29zKG1hdGgucmFkaWFucyh0b2xfZGVnKSk6CiAgICAgICAgcmV0dXJuIE5vbmUKICAgICMg5bCGIGwyIOS4pOerr+aKleW9seWIsCBsMSDmlrnlkJHmsYLph43lj6DljLrpl7QKICAgIHAxID0gKChhMSAtIHgxKSAqIHUxWzBdICsgKGIxIC0geTEpICogdTFbMV0pCiAgICBwMiA9ICgoYTIgLSB4MSkgKiB1MVswXSArIChiMiAtIHkxKSAqIHUxWzFdKQogICAgbG8gPSBtYXgoMC4wLCBtaW4ocDEsIHAyKSkKICAgIGhpID0gbWluKGxsMSwgbWF4KHAxLCBwMikpCiAgICBvdmVybGFwID0gaGkgLSBsbwogICAgaWYgb3ZlcmxhcCA8PSAwOgogICAgICAgIHJldHVybiBOb25lCiAgICAjIOWcqOmHjeWPoOauteS4iuWPliA5IOS4qumHh+agt+eCue+8jOaxguWIsCBsMiDnmoTmnIDnn63ot53nprsKICAgIGdhcCA9IGZsb2F0KCJpbmYiKQogICAgZm9yIGkgaW4gcmFuZ2UoOSk6CiAgICAgICAgdCA9IGxvICsgb3ZlcmxhcCAqIGkgLyA4LjAKICAgICAgICBweCwgcHkgPSB4MSArIHUxWzBdICogdCwgeTEgKyB1MVsxXSAqIHQKICAgICAgICBnYXAgPSBtaW4oZ2FwLCBfcG9pbnRfc2VnX2Rpc3QocHgsIHB5LCBhMSwgYjEsIGEyLCBiMikpCiAgICBlZGdlX2dhcCA9IGdhcCAtICh3MSArIHcyKSAvIDIuMAogICAgcmV0dXJuIGVkZ2VfZ2FwLCBvdmVybGFwCgoKZGVmIF9jcm9zc3RhbGsobGluZXMsIGZhY3RvciwgbWluX3BhcmFsbGVsX21pbCk6CiAgICAiIiLnqbrpl7TnvZHmoLwgKyDmlrnlkJHliIbmobbvvIzpgb/lhY0gTyhuwrIp77yb6L+U5ZueICjmgLvlkb3kuK3mlbAsIOacgOS4pemHjeiLpeW5suadoSnjgIIiIiIKICAgIGJ5X2xheWVyID0gZGVmYXVsdGRpY3QobGlzdCkKICAgIGZvciBpLCBsIGluIGVudW1lcmF0ZShsaW5lcyk6CiAgICAgICAgYnlfbGF5ZXJbc3RyKGwuZ2V0KCJsYXllciIpIG9yICI/IildLmFwcGVuZChpKQogICAgaGl0cyA9IFtdCiAgICBjZWxsID0gMTAwLjAgICMgbWlsIOe9keagvAogICAgZm9yIGxheWVyLCBpZHhzIGluIGJ5X2xheWVyLml0ZW1zKCk6CiAgICAgICAgZ3JpZCA9IGRlZmF1bHRkaWN0KGxpc3QpCiAgICAgICAgYnVja2V0cyA9IGRlZmF1bHRkaWN0KGxpc3QpCiAgICAgICAgZm9yIGkgaW4gaWR4czoKICAgICAgICAgICAgeDEsIHkxLCB4MiwgeTIsIHcgPSBfc2VnKGxpbmVzW2ldKQogICAgICAgICAgICBpZiB3IDw9IDAgb3IgX3NlZ19sZW4oeDEsIHkxLCB4MiwgeTIpIDwgMS4wOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgYnVja2V0c1tfYW5nbGVfYnVja2V0KHgxLCB5MSwgeDIsIHkyKV0uYXBwZW5kKGkpCiAgICAgICAgICAgIHgwLCB4eCA9IChtaW4oeDEsIHgyKSAtIGNlbGwsIG1heCh4MSwgeDIpICsgY2VsbCkKICAgICAgICAgICAgeTAsIHl5ID0gKG1pbih5MSwgeTIpIC0gY2VsbCwgbWF4KHkxLCB5MikgKyBjZWxsKQogICAgICAgICAgICBmb3IgZ3ggaW4gcmFuZ2UoaW50KG1hdGguZmxvb3IoeDAgLyBjZWxsKSksIGludChtYXRoLmZsb29yKHh4IC8gY2VsbCkpICsgMSk6CiAgICAgICAgICAgICAgICBmb3IgZ3kgaW4gcmFuZ2UoaW50KG1hdGguZmxvb3IoeTAgLyBjZWxsKSksIGludChtYXRoLmZsb29yKHl5IC8gY2VsbCkpICsgMSk6CiAgICAgICAgICAgICAgICAgICAgZ3JpZFsoZ3gsIGd5KV0uYXBwZW5kKGkpCiAgICAgICAgc2VlbiA9IHNldCgpCiAgICAgICAgZm9yIGkgaW4gaWR4czoKICAgICAgICAgICAgeDEsIHkxLCB4MiwgeTIsIHcxID0gX3NlZyhsaW5lc1tpXSkKICAgICAgICAgICAgaWYgdzEgPD0gMCBvciBfc2VnX2xlbih4MSwgeTEsIHgyLCB5MikgPCAxLjA6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBuMSA9IHN0cihsaW5lc1tpXS5nZXQoIm5ldCIpIG9yICIiKQogICAgICAgICAgICBpZiBub3QgbjE6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBiaSA9IF9hbmdsZV9idWNrZXQoeDEsIHkxLCB4MiwgeTIpCiAgICAgICAgICAgIGNhbmQgPSBzZXQoKQogICAgICAgICAgICBmb3IgYiBpbiAoYmkgLSAxLCBiaSwgYmkgKyAxKToKICAgICAgICAgICAgICAgIGNhbmQudXBkYXRlKGJ1Y2tldHNbYiAlIDM2XSkKICAgICAgICAgICAgeDAsIHh4ID0gKG1pbih4MSwgeDIpIC0gY2VsbCwgbWF4KHgxLCB4MikgKyBjZWxsKQogICAgICAgICAgICB5MCwgeXkgPSAobWluKHkxLCB5MikgLSBjZWxsLCBtYXgoeTEsIHkyKSArIGNlbGwpCiAgICAgICAgICAgIGZvciBneCBpbiByYW5nZShpbnQobWF0aC5mbG9vcih4MCAvIGNlbGwpKSwgaW50KG1hdGguZmxvb3IoeHggLyBjZWxsKSkgKyAxKToKICAgICAgICAgICAgICAgIGZvciBneSBpbiByYW5nZShpbnQobWF0aC5mbG9vcih5MCAvIGNlbGwpKSwgaW50KG1hdGguZmxvb3IoeXkgLyBjZWxsKSkgKyAxKToKICAgICAgICAgICAgICAgICAgICBjYW5kLnVwZGF0ZShncmlkLmdldCgoZ3gsIGd5KSwgKCkpKQogICAgICAgICAgICBmb3IgaiBpbiBjYW5kOgogICAgICAgICAgICAgICAgaWYgaiA8PSBpIG9yIChpLCBqKSBpbiBzZWVuOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICBzZWVuLmFkZCgoaSwgaikpCiAgICAgICAgICAgICAgICBuMiA9IHN0cihsaW5lc1tqXS5nZXQoIm5ldCIpIG9yICIiKQogICAgICAgICAgICAgICAgaWYgbm90IG4yIG9yIG4xID09IG4yOgogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICByID0gX3BhcmFsbGVsX2dhcCgoeDEsIHkxLCB4MiwgeTIsIHcxKSwgX3NlZyhsaW5lc1tqXSkpCiAgICAgICAgICAgICAgICBpZiByIGlzIE5vbmU6CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIGdhcCwgb3ZlcmxhcCA9IHIKICAgICAgICAgICAgICAgIGxpbWl0ID0gZmFjdG9yICogbWF4KHcxLCBfbnVtKGxpbmVzW2pdLmdldCgidyIpKSkKICAgICAgICAgICAgICAgIGlmIGdhcCA8IGxpbWl0IGFuZCBvdmVybGFwID49IG1pbl9wYXJhbGxlbF9taWw6CiAgICAgICAgICAgICAgICAgICAgaGl0cy5hcHBlbmQoewogICAgICAgICAgICAgICAgICAgICAgICAibmV0X2EiOiBuMSwgIm5ldF9iIjogbjIsICJsYXllciI6IGxheWVyLAogICAgICAgICAgICAgICAgICAgICAgICAiZ2FwX21pbCI6IHJvdW5kKGdhcCwgMSksICJnYXBfbW0iOiByb3VuZChnYXAgKiBNTTJNSUwgKiogLTEsIDMpLAogICAgICAgICAgICAgICAgICAgICAgICAibGltaXRfbWlsIjogcm91bmQobGltaXQsIDEpLCAicGFyYWxsZWxfbW0iOiByb3VuZChvdmVybGFwICogTU0yTUlMICoqIC0xLCAyKSwKICAgICAgICAgICAgICAgICAgICAgICAgIngiOiByb3VuZCh4MSwgMSksICJ5Ijogcm91bmQoeTEsIDEpLAogICAgICAgICAgICAgICAgICAgIH0pCiAgICBoaXRzLnNvcnQoa2V5PWxhbWJkYSBkOiAoLWRbInBhcmFsbGVsX21tIl0sIGRbImdhcF9taWwiXSkpCiAgICByZXR1cm4gbGVuKGhpdHMpLCBoaXRzWzoyMF0KCgpkZWYgX3dpZHRoX3N0ZXBzKGxpbmVzLCByYXRpbz0xLjUpOgogICAgIiIi5ZCM572R5ZCM5bGC56uv54K555u45o6l55qE55u46YK757q/5q615a695bqm56qB5Y+Y44CCIiIiCiAgICBieV9uZXRfbGF5ZXIgPSBkZWZhdWx0ZGljdChsaXN0KQogICAgZm9yIGksIGwgaW4gZW51bWVyYXRlKGxpbmVzKToKICAgICAgICB3ID0gX251bShsLmdldCgidyIpKQogICAgICAgIGlmIHcgPD0gMDoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBieV9uZXRfbGF5ZXJbKHN0cihsLmdldCgibmV0Iikgb3IgIj8iKSwgc3RyKGwuZ2V0KCJsYXllciIpIG9yICI/IikpXS5hcHBlbmQoaSkKICAgIGhpdHMgPSBbXQogICAgZm9yIChuZXQsIGxheWVyKSwgaWR4cyBpbiBieV9uZXRfbGF5ZXIuaXRlbXMoKToKICAgICAgICBlbmRzID0gZGVmYXVsdGRpY3QobGlzdCkKICAgICAgICBmb3IgaSBpbiBpZHhzOgogICAgICAgICAgICB4MSwgeTEsIHgyLCB5MiwgXyA9IF9zZWcobGluZXNbaV0pCiAgICAgICAgICAgIGVuZHNbKHJvdW5kKHgxLCAxKSwgcm91bmQoeTEsIDEpKV0uYXBwZW5kKGkpCiAgICAgICAgICAgIGVuZHNbKHJvdW5kKHgyLCAxKSwgcm91bmQoeTIsIDEpKV0uYXBwZW5kKGkpCiAgICAgICAgc2VlbiA9IHNldCgpCiAgICAgICAgZm9yIHBhaXIgaW4gZW5kcy52YWx1ZXMoKToKICAgICAgICAgICAgaWYgbGVuKHBhaXIpIDwgMjoKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGZvciBhX2lkeCBpbiByYW5nZShsZW4ocGFpcikpOgogICAgICAgICAgICAgICAgZm9yIGJfaWR4IGluIHJhbmdlKGFfaWR4ICsgMSwgbGVuKHBhaXIpKToKICAgICAgICAgICAgICAgICAgICBpLCBqID0gc29ydGVkKChwYWlyW2FfaWR4XSwgcGFpcltiX2lkeF0pKQogICAgICAgICAgICAgICAgICAgIGlmIChpLCBqKSBpbiBzZWVuOgogICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIHNlZW4uYWRkKChpLCBqKSkKICAgICAgICAgICAgICAgICAgICB3MSwgdzIgPSBfbnVtKGxpbmVzW2ldLmdldCgidyIpKSwgX251bShsaW5lc1tqXS5nZXQoInciKSkKICAgICAgICAgICAgICAgICAgICBsbywgaGkgPSBtaW4odzEsIHcyKSwgbWF4KHcxLCB3MikKICAgICAgICAgICAgICAgICAgICBpZiBsbyA8PSAwIG9yIGhpIC8gbG8gPCByYXRpbzoKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgICAgICB4MSwgeTEsIHgyLCB5MiwgXyA9IF9zZWcobGluZXNbaV0pCiAgICAgICAgICAgICAgICAgICAgbmFycm93X2xlbiA9IF9zZWdfbGVuKHgxLCB5MSwgeDIsIHkyKSBpZiB3MSA9PSBsbyBlbHNlIF9zZWdfbGVuKAogICAgICAgICAgICAgICAgICAgICAgICAqKF9zZWcobGluZXNbal0pWzo0XSkpCiAgICAgICAgICAgICAgICAgICAgaWYgbmFycm93X2xlbiA8PSAzLjAgKiBsbzogICMg55+t5Ye657q/6aKI57yp5LiN566X6ZW/6Led56a76Zi75oqX56qB5Y+YCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgaGl0cy5hcHBlbmQoeyJuZXQiOiBuZXQsICJsYXllciI6IGxheWVyLCAid19uYXJyb3ciOiByb3VuZChsbywgMSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ3X3dpZGUiOiByb3VuZChoaSwgMSksICJyYXRpbyI6IHJvdW5kKGhpIC8gbG8sIDIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAibmFycm93X2xlbl9tbSI6IHJvdW5kKG5hcnJvd19sZW4gKiBNTTJNSUwgKiogLTEsIDIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAieCI6IHJvdW5kKHgxLCAxKSwgInkiOiByb3VuZCh5MSwgMSl9KQogICAgaGl0cy5zb3J0KGtleT1sYW1iZGEgZDogLWRbInJhdGlvIl0pCiAgICByZXR1cm4gbGVuKGhpdHMpLCBoaXRzWzoxNV0KCgpkZWYgX2RpZmZfcGFpcnMobGluZXMsIHNrZXdfbWlsKToKICAgICIiIuaMieW4uOingeWRveWQjeinhOWImeivhuWIq+W3ruWIhuWvueW5tuaguOWvueWuveW6pi/plb/luqbkuIDoh7TmgKfjgIIiIiIKICAgIGdyb3VwcyA9IGRlZmF1bHRkaWN0KGxhbWJkYTogeyJQIjogW10sICJOIjogW119KQogICAgZm9yIGwgaW4gbGluZXM6CiAgICAgICAgbmV0ID0gc3RyKGwuZ2V0KCJuZXQiKSBvciAiIikKICAgICAgICBpZiBub3QgbmV0OgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHVwID0gbmV0LnVwcGVyKCkKICAgICAgICBzaWRlID0gTm9uZQogICAgICAgIGJhc2UgPSB1cAogICAgICAgIGZvciBwb3MsIG5lZyBpbiAoKCJfUCIsICJfTiIpLCAoIl9EUCIsICJfRE4iKSwgKCIrIiwgIi0iKSwgKCJfUE9TIiwgIl9ORUciKSwgKCJfUCIsICJfTSIpKToKICAgICAgICAgICAgaWYgdXAuZW5kc3dpdGgocG9zKToKICAgICAgICAgICAgICAgIHNpZGUsIGJhc2UgPSAiUCIsIHVwWzotbGVuKHBvcyldCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICBpZiB1cC5lbmRzd2l0aChuZWcpOgogICAgICAgICAgICAgICAgc2lkZSwgYmFzZSA9ICJOIiwgdXBbOi1sZW4obmVnKV0KICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgc2lkZToKICAgICAgICAgICAgZ3JvdXBzW2Jhc2VdW3NpZGVdLmFwcGVuZChsKQogICAgb3V0ID0gW10KICAgIGZvciBiYXNlLCBwYWlyIGluIHNvcnRlZChncm91cHMuaXRlbXMoKSk6CiAgICAgICAgcCwgbiA9IHBhaXJbIlAiXSwgcGFpclsiTiJdCiAgICAgICAgaWYgbm90IHAgb3Igbm90IG46CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgbHAgPSBzdW0oX3NlZ19sZW4oKl9zZWcobClbOjRdKSBmb3IgbCBpbiBwKQogICAgICAgIGxuID0gc3VtKF9zZWdfbGVuKCpfc2VnKGwpWzo0XSkgZm9yIGwgaW4gbikKICAgICAgICB3cCA9IENvdW50ZXIocm91bmQoX251bShsLmdldCgidyIpKSwgMSkgZm9yIGwgaW4gcCkKICAgICAgICB3biA9IENvdW50ZXIocm91bmQoX251bShsLmdldCgidyIpKSwgMSkgZm9yIGwgaW4gbikKICAgICAgICBza2V3ID0gYWJzKGxwIC0gbG4pCiAgICAgICAgb3V0LmFwcGVuZCh7CiAgICAgICAgICAgICJwYWlyIjogYmFzZSwgImxlbl9wX21tIjogcm91bmQobHAgKiBNTTJNSUwgKiogLTEsIDIpLCAibGVuX25fbW0iOiByb3VuZChsbiAqIE1NMk1JTCAqKiAtMSwgMiksCiAgICAgICAgICAgICJza2V3X21pbCI6IHJvdW5kKHNrZXcsIDEpLCAic2tld19tbSI6IHJvdW5kKHNrZXcgKiBNTTJNSUwgKiogLTEsIDMpLAogICAgICAgICAgICAic2tld19vdmVyIjogc2tldyA+IHNrZXdfbWlsLAogICAgICAgICAgICAid2lkdGhfcF9taWwiOiB3cC5tb3N0X2NvbW1vbigxKVswXVswXSBpZiB3cCBlbHNlIE5vbmUsCiAgICAgICAgICAgICJ3aWR0aF9uX21pbCI6IHduLm1vc3RfY29tbW9uKDEpWzBdWzBdIGlmIHduIGVsc2UgTm9uZSwKICAgICAgICAgICAgIndpZHRoX21pc21hdGNoIjogYm9vbCh3cCBhbmQgd24gYW5kIHdwLm1vc3RfY29tbW9uKDEpWzBdWzBdICE9IHduLm1vc3RfY29tbW9uKDEpWzBdWzBdKSwKICAgICAgICB9KQogICAgcmV0dXJuIG91dAoKCmRlZiBhbmFseXplKHNuYXAsIGZhY3Rvcj0zLjAsIG1pbl9wYXJhbGxlbF9tbT01LjAsIHNrZXdfbWlsPTYuMCwgaGlnaF9zcGVlZD1Ob25lKToKICAgIGxpbmVzID0gc25hcC5nZXQoImxpbmVzIikgb3IgW10KICAgIHZpYXMgPSBzbmFwLmdldCgidmlhcyIpIG9yIFtdCiAgICBvdXQgPSB7CiAgICAgICAgImlucHV0X2NvdW50cyI6IHsibGluZXMiOiBsZW4obGluZXMpLCAidmlhcyI6IGxlbih2aWFzKSwKICAgICAgICAgICAgICAgICAgICAgICAgICJwYWRzIjogbGVuKHNuYXAuZ2V0KCJwYWRzIikgb3IgW10pLCAiY29tcHMiOiBsZW4oc25hcC5nZXQoImNvbXBzIikgb3IgW10pfSwKICAgICAgICAiYmFzaXMiOiAi5Yeg5L2V5ZCv5Y+R5byP6aKE562b77yb5L6d5o2u562J57qnIEEg5qCH5YeGIC8gQyDlupTnlKjnrJTorrAgLyBEIOe7j+mqjOWAvO+8jOivpuingSByZWZlcmVuY2VzLzEyLXNpLWRldGVjdGlvbi5tZCIsCiAgICAgICAgIm5vdF9hcHBsaWNhYmxlIjogW10sCiAgICB9CiAgICBocyA9IFtzLnVwcGVyKCkgZm9yIHMgaW4gKGhpZ2hfc3BlZWQgb3IgbGlzdChIU19ISU5UUykpXQogICAgaXNfaHMgPSBsYW1iZGEgbmV0OiBhbnkoaCBpbiBzdHIobmV0IG9yICIiKS51cHBlcigpIGZvciBoIGluIGhzKQoKICAgICMgMS4g5Liy5omwCiAgICBjX24sIGNfd29yc3QgPSBfY3Jvc3N0YWxrKGxpbmVzLCBmYWN0b3IsIG1pbl9wYXJhbGxlbF9tbSAqIE1NMk1JTCkKICAgIG91dFsiY3Jvc3N0YWxrXzN3Il0gPSB7CiAgICAgICAgImJhc2lzIjogIkQg57qnIDNXIOe7j+mqjOinhOWIme+8iOS4reW/g+i3neKJpTNX77yJ77yb54mp55CG5L6d5o2uIE5JU1RJUiA1MDE1IC8gSGFsbCDogKblkIjnur/nkIborroiLAogICAgICAgICJydWxlIjogIuWQjOWxguW8gue9kei/keW5s+ihjOOAgei+ueWIsOi+uemXtOi3nSA8ICUuMWbDl21heCh3MSx3Mikg5LiU6YeN5Y+g6ZW/5bqmIOKJpSAlZyBtbSIgJSAoZmFjdG9yLCBtaW5fcGFyYWxsZWxfbW0pLAogICAgICAgICJjb3VudCI6IGNfbiwgIndvcnN0IjogY193b3JzdCwKICAgIH0KCiAgICAjIDIuIOe6v+WuveeqgeWPmCAvIOmYu+aKl+S4jei/nue7rQogICAgc19uLCBzX3dvcnN0ID0gX3dpZHRoX3N0ZXBzKGxpbmVzKQogICAgb3V0WyJ3aWR0aF9kaXNjb250aW51aXR5Il0gPSB7CiAgICAgICAgImJhc2lzIjogIkEvQyDnuqfljp/liJnvvJpCb2dhdGluIDIwMTEg5Z2H5YyA5Lyg6L6T57q/5LiO4oCc5LiN6L+e57ut5bC95Y+v6IO955+t4oCdIiwKICAgICAgICAicnVsZSI6ICLlkIznvZHlkIzlsYLnq6/ngrnnm7jmjqXjgIHlrr3luqbmr5Qg4omlMS41IOS4lOeqhOautemVvyA+M8OX56qE5a69IiwKICAgICAgICAiY291bnQiOiBzX24sICJ3b3JzdCI6IHNfd29yc3QsCiAgICB9CgogICAgIyAzLiDlt67liIblr7kKICAgIHBhaXJzID0gX2RpZmZfcGFpcnMobGluZXMsIHNrZXdfbWlsKQogICAgb3V0WyJkaWZmX3BhaXIiXSA9IHsKICAgICAgICAiYmFzaXMiOiAi5o6l5Y+j6KeE6IyD77yI5aaCIE1JUEkg5a+55YaFIHNrZXcgPDAuMTUyIG1t77yJ77ybc2tldyDpmIjlgLznlLEgLS1za2V3LW1pbCDmjIflrprvvIzpu5jorqQgNiBtaWwg5LuF5Li656S65L6LIiwKICAgICAgICAic2tld19saW1pdF9taWwiOiBza2V3X21pbCwgInBhaXJzX2ZvdW5kIjogbGVuKHBhaXJzKSwKICAgICAgICAic2tld19vdmVyX2NvdW50Ijogc3VtKDEgZm9yIHAgaW4gcGFpcnMgaWYgcFsic2tld19vdmVyIl0pLAogICAgICAgICJ3aWR0aF9taXNtYXRjaF9jb3VudCI6IHN1bSgxIGZvciBwIGluIHBhaXJzIGlmIHBbIndpZHRoX21pc21hdGNoIl0pLAogICAgICAgICJkZXRhaWwiOiBwYWlyc1s6MjBdLAogICAgfQoKICAgICMgNC4g6auY6YCf572R5o2i5bGC6L+H5a2U6ZmE6L+RIEdORCDlm57mtYHlrZQKICAgIGduZF92aWFzID0gWyhmbG9hdChfbnVtKHYuZ2V0KCJ4IikpKSwgZmxvYXQoX251bSh2LmdldCgieSIpKSkpCiAgICAgICAgICAgICAgICBmb3IgdiBpbiB2aWFzIGlmIHN0cih2LmdldCgibmV0Iikgb3IgIiIpLnVwcGVyKCkuc3RhcnRzd2l0aCgiR05EIildCiAgICBoc192aWFzID0gW3YgZm9yIHYgaW4gdmlhcyBpZiBpc19ocyh2LmdldCgibmV0IikpXQogICAgcmVmX21pc3MgPSBbXQogICAgaWYgaHNfdmlhczoKICAgICAgICBpZiBub3QgZ25kX3ZpYXM6CiAgICAgICAgICAgIG91dFsibm90X2FwcGxpY2FibGUiXS5hcHBlbmQoInJldHVybl92aWE6IOW/q+eFp+S4reayoeaciSBHTkQg572R57uc6L+H5a2U77yM5peg5rOV5Yik5a6a5o2i5bGC5Zue5rWB5a2U77yI5LiN6IeG6YCg5Li66YCa6L+H77yJIikKICAgICAgICBlbHNlOgogICAgICAgICAgICBmb3IgdiBpbiBoc192aWFzOgogICAgICAgICAgICAgICAgdngsIHZ5ID0gX251bSh2LmdldCgieCIpKSwgX251bSh2LmdldCgieSIpKQogICAgICAgICAgICAgICAgZG1pbiA9IG1pbihtYXRoLmh5cG90KHZ4IC0gZ3gsIHZ5IC0gZ3kpIGZvciBneCwgZ3kgaW4gZ25kX3ZpYXMpCiAgICAgICAgICAgICAgICBpZiBkbWluID4gMzkuMzc6ICAjIDEgbW0KICAgICAgICAgICAgICAgICAgICByZWZfbWlzcy5hcHBlbmQoeyJuZXQiOiB2LmdldCgibmV0IiksICJ4Ijogcm91bmQodngsIDEpLCAieSI6IHJvdW5kKHZ5LCAxKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJuZWFyZXN0X2duZF9tbSI6IHJvdW5kKGRtaW4gKiBNTTJNSUwgKiogLTEsIDIpfSkKICAgICAgICAgICAgcmVmX21pc3Muc29ydChrZXk9bGFtYmRhIGQ6IC1kWyJuZWFyZXN0X2duZF9tbSJdKQogICAgb3V0WyJyZXR1cm5fdmlhIl0gPSB7CiAgICAgICAgImJhc2lzIjogIkQg57qn57uP6aqM77yI5o2i5bGC5a2UIDEgbW0g5YaF6YWNIEdORCDlm57mtYHlrZTvvInvvJtDaWNjb21hbmNpbmkgU2NvZ25hICYgQm9nYXRpbiAyMDEwIOivgeaYjuWbnua1geS4jei/nue7reW9seWTjeaYvuiRlyIsCiAgICAgICAgImhpZ2hfc3BlZWRfdmlhcyI6IGxlbihoc192aWFzKSwgImduZF92aWFzIjogbGVuKGduZF92aWFzKSwKICAgICAgICAibWlzc2luZ18xbW1fY291bnQiOiBsZW4ocmVmX21pc3MpLCAid29yc3QiOiByZWZfbWlzc1s6MTVdLAogICAgICAgICJub3RlIjogIuaciSBHTkQg6L+H5a2U6K6w5b2V5pe25omN5Yik5a6a77yb6Leo5YiG5Ymy5LuN6ZyA5Y+C6ICD5bmz6Z2i5aSa6L655b2i77yM6KeBIG5vdF9hcHBsaWNhYmxlIiwKICAgIH0KCiAgICAjIDUuIOaVsOaNruS4jei2s+eahOmhue+8muivmuWunuagh+azqO+8jOe7neS4jeWBh+ijhemAmui/hwogICAgaWYgbm90IHNuYXAuZ2V0KCJwbGFuZXMiKSBhbmQgbm90IHNuYXAuZ2V0KCJ6b25lcyIpOgogICAgICAgIG91dFsibm90X2FwcGxpY2FibGUiXS5hcHBlbmQoInBsYW5lX3NwbGl0OiDlv6vnhafml6Dlj4LogIPlubPpnaIv6ZOc55qu5aSa6L655b2i77yM5peg5rOV5Yik5a6a5L+h5Y+36Leo5YiG5YmyIikKICAgIGlmIG5vdCBzbmFwLmdldCgic3RhY2t1cCIpIGFuZCBub3Qgc25hcC5nZXQoIm91dGxpbmUiKToKICAgICAgICBvdXRbIm5vdF9hcHBsaWNhYmxlIl0uYXBwZW5kKCJ2aWFfc3R1YiAvIGVkZ2VfY2xlYXJhbmNlOiDlv6vnhafml6Dlj6DlsYLjgIHog4zpkrvkuI7mnb/moYbmlbDmja7vvIzml6Dms5XliKTlrprmrovmoankuI7mnb/ovrnpl7Tot50iKQogICAgcmV0dXJuIG91dAoKCmRlZiBfc3VtbWFyeShtKToKICAgIEwgPSBbXQogICAgTC5hcHBlbmQoJ+i+k+WFpTog57q/5q61ICVkIHwg6L+H5a2UICVkIHwg54SK55uYICVkIHwg5Zmo5Lu2ICVk77yI5Y2V5L2NIG1pbO+8iScgJSAoCiAgICAgICAgbVsiaW5wdXRfY291bnRzIl1bImxpbmVzIl0sIG1bImlucHV0X2NvdW50cyJdWyJ2aWFzIl0sCiAgICAgICAgbVsiaW5wdXRfY291bnRzIl1bInBhZHMiXSwgbVsiaW5wdXRfY291bnRzIl1bImNvbXBzIl0pKQogICAgYyA9IG1bImNyb3NzdGFsa18zdyJdCiAgICBMLmFwcGVuZCgnW0TnuqddIDNXIOmVv+i3neemu+W5tuihjOS4suaJsOWAmemAiTogJWQg5aSE77yIJXPvvIknICUgKGNbImNvdW50Il0sIGNbInJ1bGUiXSkpCiAgICBmb3IgaCBpbiBjWyJ3b3JzdCJdWzo2XToKICAgICAgICBMLmFwcGVuZCgnICAgJXMg4oaUICVzIEwlcyBnYXA9JS4yZm1tKDwlLjJmKSDlubbooYwgJS4yZm1tIEAoJS4wZiwlLjBmKScgJSAoCiAgICAgICAgICAgIGhbIm5ldF9hIl0sIGhbIm5ldF9iIl0sIGhbImxheWVyIl0sIGhbImdhcF9tbSJdLCBoWyJsaW1pdF9taWwiXSAqIE1NMk1JTCAqKiAtMSwKICAgICAgICAgICAgaFsicGFyYWxsZWxfbW0iXSwgaFsieCJdLCBoWyJ5Il0pKQogICAgdyA9IG1bIndpZHRoX2Rpc2NvbnRpbnVpdHkiXQogICAgTC5hcHBlbmQoJ1tBL0PnuqddIOe6v+WuveeqgeWPmC/pmLvmipfkuI3ov57nu63lgJnpgIk6ICVkIOWkhO+8iCVz77yJJyAlICh3WyJjb3VudCJdLCB3WyJydWxlIl0pKQogICAgZm9yIGggaW4gd1sid29yc3QiXVs6NV06CiAgICAgICAgTC5hcHBlbmQoJyAgICVzIEwlcyAlLjFm4oaSJS4xZiBtaWwgKCUuMmbDlykg56qE5q61ICUuMmZtbSBAKCUuMGYsJS4wZiknICUgKAogICAgICAgICAgICBoWyJuZXQiXSwgaFsibGF5ZXIiXSwgaFsid193aWRlIl0sIGhbIndfbmFycm93Il0sIGhbInJhdGlvIl0sCiAgICAgICAgICAgIGhbIm5hcnJvd19sZW5fbW0iXSwgaFsieCJdLCBoWyJ5Il0pKQogICAgZCA9IG1bImRpZmZfcGFpciJdCiAgICBMLmFwcGVuZCgnW+aOpeWPo10g5beu5YiG5a+5OiDor4bliKsgJWQg5a+577yMc2tldyDotoUgJWcgbWlsIOaciSAlZCDlr7nvvIzlrr3luqbkuI3nrYkgJWQg5a+5JyAlICgKICAgICAgICBkWyJwYWlyc19mb3VuZCJdLCBkWyJza2V3X2xpbWl0X21pbCJdLCBkWyJza2V3X292ZXJfY291bnQiXSwgZFsid2lkdGhfbWlzbWF0Y2hfY291bnQiXSkpCiAgICBmb3IgcCBpbiBkWyJkZXRhaWwiXVs6OF06CiAgICAgICAgaWYgcFsic2tld19vdmVyIl0gb3IgcFsid2lkdGhfbWlzbWF0Y2giXToKICAgICAgICAgICAgTC5hcHBlbmQoJyAgICVzIHNrZXc9JS4zZm1tIHc9JXMvJXMgbWlsJyAlICgKICAgICAgICAgICAgICAgIHBbInBhaXIiXSwgcFsic2tld19tbSJdLCBwWyJ3aWR0aF9wX21pbCJdLCBwWyJ3aWR0aF9uX21pbCJdKSkKICAgIHIgPSBtWyJyZXR1cm5fdmlhIl0KICAgIEwuYXBwZW5kKCdbROe6p10g6auY6YCf572R6L+H5a2UICVkIOS4qiAvIEdORCDov4flrZQgJWQg5Liq77ybMW1tIOWGheaXoCBHTkQg5Zue5rWB5a2UOiAlZCDkuKonICUgKAogICAgICAgIHJbImhpZ2hfc3BlZWRfdmlhcyJdLCByWyJnbmRfdmlhcyJdLCByWyJtaXNzaW5nXzFtbV9jb3VudCJdKSkKICAgIGZvciBoIGluIHJbIndvcnN0Il1bOjVdOgogICAgICAgIEwuYXBwZW5kKCcgICAlcyBAKCUuMGYsJS4wZikg5pyA6L+RIEdORCAlLjJmbW0nICUgKGhbIm5ldCJdLCBoWyJ4Il0sIGhbInkiXSwgaFsibmVhcmVzdF9nbmRfbW0iXSkpCiAgICBmb3IgbiBpbiBtWyJub3RfYXBwbGljYWJsZSJdOgogICAgICAgIEwuYXBwZW5kKCdbbm90X2FwcGxpY2FibGVdICcgKyBuKQogICAgTC5hcHBlbmQoJ+aPkOekuu+8muS7peS4iuS4uuWHoOS9lemihOetm++8jOS4jeaYr+Wcuuaxguino+aIliBURFIg57uT6K6677yb5L6d5o2u562J57qn5LiO5YWs5byP6KeBIHJlZmVyZW5jZXMvMTItc2ktZGV0ZWN0aW9uLm1kJykKICAgIHJldHVybiAnXG4nLmpvaW4oTCkKCgpkZWYgbWFpbigpOgogICAgX3V0ZjgoKQogICAgYXAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj0iUENCIOS/oeWPt+e6v+eos+WumuaAp+WHoOS9lemihOetmyIpCiAgICBhcC5hZGRfYXJndW1lbnQoInNuYXBzaG90IiwgbmFyZ3M9Ij8iLCBoZWxwPSLnu5/kuIDlv6vnhacgSlNPTu+8m+ecgeeVpeWImeeOsOWcuuivu+WYieeri+WIm+e9keWFsyIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tanNvbiIsIGRlc3Q9Im91dCIsIGhlbHA9IuaMh+agh+WGmeWFpSBqc29uIikKICAgIGFwLmFkZF9hcmd1bWVudCgiLS1nYXAtZmFjdG9yIiwgdHlwZT1mbG9hdCwgZGVmYXVsdD0zLjAsIGhlbHA9IjNXIOS4suaJsOezu+aVsO+8jOm7mOiupCAzLjAiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLW1pbi1wYXJhbGxlbC1tbSIsIHR5cGU9ZmxvYXQsIGRlZmF1bHQ9NS4wLCBoZWxwPSLlubbooYzplb/luqbkuIvpmZAgbW3vvIzpu5jorqQgNSIpCiAgICBhcC5hZGRfYXJndW1lbnQoIi0tc2tldy1taWwiLCB0eXBlPWZsb2F0LCBkZWZhdWx0PTYuMCwgaGVscD0i5beu5YiG5a+55YaFIHNrZXcg5LiK6ZmQIG1pbO+8jOm7mOiupCA277yITUlQSSDnpLrkvovvvIkiKQogICAgYXAuYWRkX2FyZ3VtZW50KCItLWhpZ2gtc3BlZWQiLCBkZWZhdWx0PU5vbmUsIGhlbHA9IumrmOmAn+e9kee7nOWQjeWFs+mUruWtl++8iOmAl+WPt+WIhumalO+8ie+8jOimhueblum7mOiupOWIl+ihqCIpCiAgICBhID0gYXAucGFyc2VfYXJncygpCiAgICBpZiBhLmdhcF9mYWN0b3IgPD0gMCBvciBhLm1pbl9wYXJhbGxlbF9tbSA8IDAgb3IgYS5za2V3X21pbCA8PSAwOgogICAgICAgIHByaW50KCflj4LmlbDplJnor6/vvJotLWdhcC1mYWN0b3IvLS1za2V3LW1pbCDlv4XpobsgPjDvvIwtLW1pbi1wYXJhbGxlbC1tbSA+PTAnLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDIKICAgIGlmIGEuc25hcHNob3Q6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBzbmFwID0ganNvbi5sb2FkKG9wZW4oYS5zbmFwc2hvdCwgZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBwcmludCgn6K+75Y+W5b+r54Wn5aSx6LSlOicsIGEuc25hcHNob3QsICctPicsIGUsIGZpbGU9c3lzLnN0ZGVycikKICAgICAgICAgICAgcmV0dXJuIDEKICAgIGVsc2U6CiAgICAgICAgc3lzLnBhdGguaW5zZXJ0KDAsIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkKICAgICAgICBpbXBvcnQgbGNfZ2F0ZXdheQogICAgICAgIG9rLCBpbmZvID0gbGNfZ2F0ZXdheS5vbmxpbmUoKQogICAgICAgIGlmIG5vdCBvazoKICAgICAgICAgICAgcHJpbnQoJ2dhdGV3YXkgT0ZGTElORTonLCBpbmZvLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgICAgIHJldHVybiAxCiAgICAgICAgdHJ5OgogICAgICAgICAgICBzbmFwID0gbGNfZ2F0ZXdheS5zbmFwc2hvdCgpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBwcmludCgn6K+75Y+WIFBDQiDlv6vnhaflpLHotKU6JywgZSwgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgICAgICByZXR1cm4gMQogICAgaWYgbm90IGlzaW5zdGFuY2Uoc25hcCwgZGljdCkgb3Igbm90IGFueShrIGluIHNuYXAgZm9yIGsgaW4gKCJsaW5lcyIsICJ2aWFzIiwgInBhZHMiLCAiY29tcHMiKSk6CiAgICAgICAgcHJpbnQoJ+W/q+eFp+agvOW8j+S4jeespu+8mue8uiBsaW5lcy92aWFzL3BhZHMvY29tcHMg4oCU4oCUIOWFiOeUqCBwY2JfaW1wb3J0LnB5IOaIliBsY19nYXRld2F5LnB5IHNuYXBzaG90IOeUn+aIkCcsCiAgICAgICAgICAgICAgZmlsZT1zeXMuc3RkZXJyKQogICAgICAgIHJldHVybiAxCiAgICBpZiBub3QgYW55KHNuYXAuZ2V0KGspIGZvciBrIGluICgibGluZXMiLCAidmlhcyIsICJwYWRzIiwgImNvbXBzIikpOgogICAgICAgIHByaW50KCflv6vnhafkuLrnqbrvvJrkuI3opoHmiornqbrlv6vnhaflvZPmiJDigJzmnb/lrZDmsqHpl67popjigJ0nLCBmaWxlPXN5cy5zdGRlcnIpCiAgICAgICAgcmV0dXJuIDEKICAgIGhzID0gW3Muc3RyaXAoKSBmb3IgcyBpbiBhLmhpZ2hfc3BlZWQuc3BsaXQoIiwiKSBpZiBzLnN0cmlwKCldIGlmIGEuaGlnaF9zcGVlZCBlbHNlIE5vbmUKICAgIG0gPSBhbmFseXplKHNuYXAsIGEuZ2FwX2ZhY3RvciwgYS5taW5fcGFyYWxsZWxfbW0sIGEuc2tld19taWwsIGhzKQogICAgcHJpbnQoX3N1bW1hcnkobSkpCiAgICBpZiBhLm91dDoKICAgICAgICB3aXRoIG9wZW4oYS5vdXQsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAganNvbi5kdW1wKG0sIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTEpCiAgICAgICAgcHJpbnQoJ21ldHJpY3MgLT4nLCBhLm91dCkKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""pcb_signal_check.py — 信号线稳定性几何预筛（纯标准库）
+
+输入：统一快照 JSON（lc_gateway.snapshot() 或 pcb_import.py 输出，单位 mil）。
+输出：文本报告 + 可选 --json；不能从快照判定的项明确写 not_applicable，绝不臆造“合格”。
+
+检测项（均为几何启发式预筛，不替代 2D/3D 场求解与 TDR 实测）：
+  1. 长距离并行串扰候选（3W 经验规则，D 级；理论见 NISTIR 5015）
+  2. 同网同层走线宽度突变 → 阻抗不连续候选（Bogatin 2011，A/C 级原则）
+  3. 差分对宽度/长度一致性（skew 阈值按接口规范输入，默认 6 mil≈0.152 mm 为 MIPI 示例）
+  4. 高速网换层过孔附近的 GND 回流孔（1 mm 内，D 级经验；Ciccomancini Scogna & Bogatin 2010）
+  5. 跨分割 / 过孔 stub / 板边间距：缺平面/叠层/板框数据时输出 not_applicable
+
+用法：
+  python scripts/pcb_signal_check.py snap.json --json si.json
+  python scripts/pcb_signal_check.py snap.json --min-parallel-mm 5 --skew-mil 6 --high-speed "MIPI,USB"
+"""
+import argparse
+import json
+import math
+import os
+import sys
+from collections import Counter, defaultdict
+
+MM2MIL = 39.37007874
+HS_HINTS = ("MIPI", "CSI", "DSI", "USB", "HDMI", "ETH", "RGMII", "LVDS", "PCIE", "DDR", "SDIO", "CLK")
+
+
+def _utf8():
+    for s in (sys.stdout, sys.stderr):
+        try:
+            s.reconfigure(encoding="utf-8")
+        except Exception:
+            pass
+
+
+def _num(v, d=0.0):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return d
+
+
+def _seg(l):
+    return (_num(l.get("x1")), _num(l.get("y1")), _num(l.get("x2")), _num(l.get("y2")),
+            _num(l.get("w")))
+
+
+def _seg_len(x1, y1, x2, y2):
+    return math.hypot(x2 - x1, y2 - y1)
+
+
+def _point_seg_dist(px, py, x1, y1, x2, y2):
+    dx, dy = x2 - x1, y2 - y1
+    ll = dx * dx + dy * dy
+    if ll <= 1e-12:
+        return math.hypot(px - x1, py - y1)
+    t = max(0.0, min(1.0, ((px - x1) * dx + (py - y1) * dy) / ll))
+    return math.hypot(px - (x1 + t * dx), py - (y1 + t * dy))
+
+
+def _angle_bucket(x1, y1, x2, y2, deg=5.0):
+    n = int(round(180.0 / deg))
+    a = math.atan2(y2 - y1, x2 - x1) % math.pi
+    return int(round(a / math.radians(deg))) % n
+
+
+def _parallel_gap(l1, l2, tol_deg=5.0):
+    """近似平行线段的最小边到边间距与重叠长度；非平行返回 None。"""
+    x1, y1, x2, y2, w1 = l1
+    a1, b1, a2, b2, w2 = l2
+    ll1 = _seg_len(x1, y1, x2, y2)
+    ll2 = _seg_len(a1, b1, a2, b2)
+    if ll1 < 1e-9 or ll2 < 1e-9:
+        return None
+    u1 = ((x2 - x1) / ll1, (y2 - y1) / ll1)
+    u2 = ((a2 - a1) / ll2, (b2 - b1) / ll2)
+    dot = abs(u1[0] * u2[0] + u1[1] * u2[1])
+    if dot < math.cos(math.radians(tol_deg)):
+        return None
+    # 将 l2 两端投影到 l1 方向求重叠区间
+    p1 = ((a1 - x1) * u1[0] + (b1 - y1) * u1[1])
+    p2 = ((a2 - x1) * u1[0] + (b2 - y1) * u1[1])
+    lo = max(0.0, min(p1, p2))
+    hi = min(ll1, max(p1, p2))
+    overlap = hi - lo
+    if overlap <= 0:
+        return None
+    # 在重叠段上取 9 个采样点，求到 l2 的最短距离
+    gap = float("inf")
+    for i in range(9):
+        t = lo + overlap * i / 8.0
+        px, py = x1 + u1[0] * t, y1 + u1[1] * t
+        gap = min(gap, _point_seg_dist(px, py, a1, b1, a2, b2))
+    edge_gap = gap - (w1 + w2) / 2.0
+    return edge_gap, overlap
+
+
+def _crosstalk(lines, factor, min_parallel_mil):
+    """空间网格 + 方向分桶，避免 O(n²)；返回 (总命中数, 最严重若干条)。"""
+    by_layer = defaultdict(list)
+    for i, l in enumerate(lines):
+        by_layer[str(l.get("layer") or "?")].append(i)
+    hits = []
+    cell = 100.0  # mil 网格
+    for layer, idxs in by_layer.items():
+        grid = defaultdict(list)
+        buckets = defaultdict(list)
+        for i in idxs:
+            x1, y1, x2, y2, w = _seg(lines[i])
+            if w <= 0 or _seg_len(x1, y1, x2, y2) < 1.0:
+                continue
+            buckets[_angle_bucket(x1, y1, x2, y2)].append(i)
+            x0, xx = (min(x1, x2) - cell, max(x1, x2) + cell)
+            y0, yy = (min(y1, y2) - cell, max(y1, y2) + cell)
+            for gx in range(int(math.floor(x0 / cell)), int(math.floor(xx / cell)) + 1):
+                for gy in range(int(math.floor(y0 / cell)), int(math.floor(yy / cell)) + 1):
+                    grid[(gx, gy)].append(i)
+        seen = set()
+        for i in idxs:
+            x1, y1, x2, y2, w1 = _seg(lines[i])
+            if w1 <= 0 or _seg_len(x1, y1, x2, y2) < 1.0:
+                continue
+            n1 = str(lines[i].get("net") or "")
+            if not n1:
+                continue
+            bi = _angle_bucket(x1, y1, x2, y2)
+            cand = set()
+            for b in (bi - 1, bi, bi + 1):
+                cand.update(buckets[b % 36])
+            x0, xx = (min(x1, x2) - cell, max(x1, x2) + cell)
+            y0, yy = (min(y1, y2) - cell, max(y1, y2) + cell)
+            for gx in range(int(math.floor(x0 / cell)), int(math.floor(xx / cell)) + 1):
+                for gy in range(int(math.floor(y0 / cell)), int(math.floor(yy / cell)) + 1):
+                    cand.update(grid.get((gx, gy), ()))
+            for j in cand:
+                if j <= i or (i, j) in seen:
+                    continue
+                seen.add((i, j))
+                n2 = str(lines[j].get("net") or "")
+                if not n2 or n1 == n2:
+                    continue
+                r = _parallel_gap((x1, y1, x2, y2, w1), _seg(lines[j]))
+                if r is None:
+                    continue
+                gap, overlap = r
+                limit = factor * max(w1, _num(lines[j].get("w")))
+                if gap < limit and overlap >= min_parallel_mil:
+                    hits.append({
+                        "net_a": n1, "net_b": n2, "layer": layer,
+                        "gap_mil": round(gap, 1), "gap_mm": round(gap * MM2MIL ** -1, 3),
+                        "limit_mil": round(limit, 1), "parallel_mm": round(overlap * MM2MIL ** -1, 2),
+                        "x": round(x1, 1), "y": round(y1, 1),
+                    })
+    hits.sort(key=lambda d: (-d["parallel_mm"], d["gap_mil"]))
+    return len(hits), hits[:20]
+
+
+def _width_steps(lines, ratio=1.5):
+    """同网同层端点相接的相邻线段宽度突变。"""
+    by_net_layer = defaultdict(list)
+    for i, l in enumerate(lines):
+        w = _num(l.get("w"))
+        if w <= 0:
+            continue
+        by_net_layer[(str(l.get("net") or "?"), str(l.get("layer") or "?"))].append(i)
+    hits = []
+    for (net, layer), idxs in by_net_layer.items():
+        ends = defaultdict(list)
+        for i in idxs:
+            x1, y1, x2, y2, _ = _seg(lines[i])
+            ends[(round(x1, 1), round(y1, 1))].append(i)
+            ends[(round(x2, 1), round(y2, 1))].append(i)
+        seen = set()
+        for pair in ends.values():
+            if len(pair) < 2:
+                continue
+            for a_idx in range(len(pair)):
+                for b_idx in range(a_idx + 1, len(pair)):
+                    i, j = sorted((pair[a_idx], pair[b_idx]))
+                    if (i, j) in seen:
+                        continue
+                    seen.add((i, j))
+                    w1, w2 = _num(lines[i].get("w")), _num(lines[j].get("w"))
+                    lo, hi = min(w1, w2), max(w1, w2)
+                    if lo <= 0 or hi / lo < ratio:
+                        continue
+                    x1, y1, x2, y2, _ = _seg(lines[i])
+                    narrow_len = _seg_len(x1, y1, x2, y2) if w1 == lo else _seg_len(
+                        *(_seg(lines[j])[:4]))
+                    if narrow_len <= 3.0 * lo:  # 短出线颈缩不算长距离阻抗突变
+                        continue
+                    hits.append({"net": net, "layer": layer, "w_narrow": round(lo, 1),
+                                 "w_wide": round(hi, 1), "ratio": round(hi / lo, 2),
+                                 "narrow_len_mm": round(narrow_len * MM2MIL ** -1, 2),
+                                 "x": round(x1, 1), "y": round(y1, 1)})
+    hits.sort(key=lambda d: -d["ratio"])
+    return len(hits), hits[:15]
+
+
+def _diff_pairs(lines, skew_mil):
+    """按常见命名规则识别差分对并核对宽度/长度一致性。"""
+    groups = defaultdict(lambda: {"P": [], "N": []})
+    for l in lines:
+        net = str(l.get("net") or "")
+        if not net:
+            continue
+        up = net.upper()
+        side = None
+        base = up
+        for pos, neg in (("_P", "_N"), ("_DP", "_DN"), ("+", "-"), ("_POS", "_NEG"), ("_P", "_M")):
+            if up.endswith(pos):
+                side, base = "P", up[:-len(pos)]
+                break
+            if up.endswith(neg):
+                side, base = "N", up[:-len(neg)]
+                break
+        if side:
+            groups[base][side].append(l)
+    out = []
+    for base, pair in sorted(groups.items()):
+        p, n = pair["P"], pair["N"]
+        if not p or not n:
+            continue
+        lp = sum(_seg_len(*_seg(l)[:4]) for l in p)
+        ln = sum(_seg_len(*_seg(l)[:4]) for l in n)
+        wp = Counter(round(_num(l.get("w")), 1) for l in p)
+        wn = Counter(round(_num(l.get("w")), 1) for l in n)
+        skew = abs(lp - ln)
+        out.append({
+            "pair": base, "len_p_mm": round(lp * MM2MIL ** -1, 2), "len_n_mm": round(ln * MM2MIL ** -1, 2),
+            "skew_mil": round(skew, 1), "skew_mm": round(skew * MM2MIL ** -1, 3),
+            "skew_over": skew > skew_mil,
+            "width_p_mil": wp.most_common(1)[0][0] if wp else None,
+            "width_n_mil": wn.most_common(1)[0][0] if wn else None,
+            "width_mismatch": bool(wp and wn and wp.most_common(1)[0][0] != wn.most_common(1)[0][0]),
+        })
+    return out
+
+
+def analyze(snap, factor=3.0, min_parallel_mm=5.0, skew_mil=6.0, high_speed=None):
+    lines = snap.get("lines") or []
+    vias = snap.get("vias") or []
+    out = {
+        "input_counts": {"lines": len(lines), "vias": len(vias),
+                         "pads": len(snap.get("pads") or []), "comps": len(snap.get("comps") or [])},
+        "basis": "几何启发式预筛；依据等级 A 标准 / C 应用笔记 / D 经验值，详见 references/12-si-detection.md",
+        "not_applicable": [],
+    }
+    hs = [s.upper() for s in (high_speed or list(HS_HINTS))]
+    is_hs = lambda net: any(h in str(net or "").upper() for h in hs)
+
+    # 1. 串扰
+    c_n, c_worst = _crosstalk(lines, factor, min_parallel_mm * MM2MIL)
+    out["crosstalk_3w"] = {
+        "basis": "D 级 3W 经验规则（中心距≥3W）；物理依据 NISTIR 5015 / Hall 耦合线理论",
+        "rule": "同层异网近平行、边到边间距 < %.1f×max(w1,w2) 且重叠长度 ≥ %g mm" % (factor, min_parallel_mm),
+        "count": c_n, "worst": c_worst,
+    }
+
+    # 2. 线宽突变 / 阻抗不连续
+    s_n, s_worst = _width_steps(lines)
+    out["width_discontinuity"] = {
+        "basis": "A/C 级原则：Bogatin 2011 均匀传输线与“不连续尽可能短”",
+        "rule": "同网同层端点相接、宽度比 ≥1.5 且窄段长 >3×窄宽",
+        "count": s_n, "worst": s_worst,
+    }
+
+    # 3. 差分对
+    pairs = _diff_pairs(lines, skew_mil)
+    out["diff_pair"] = {
+        "basis": "接口规范（如 MIPI 对内 skew <0.152 mm）；skew 阈值由 --skew-mil 指定，默认 6 mil 仅为示例",
+        "skew_limit_mil": skew_mil, "pairs_found": len(pairs),
+        "skew_over_count": sum(1 for p in pairs if p["skew_over"]),
+        "width_mismatch_count": sum(1 for p in pairs if p["width_mismatch"]),
+        "detail": pairs[:20],
+    }
+
+    # 4. 高速网换层过孔附近 GND 回流孔
+    gnd_vias = [(float(_num(v.get("x"))), float(_num(v.get("y"))))
+                for v in vias if str(v.get("net") or "").upper().startswith("GND")]
+    hs_vias = [v for v in vias if is_hs(v.get("net"))]
+    ref_miss = []
+    if hs_vias:
+        if not gnd_vias:
+            out["not_applicable"].append("return_via: 快照中没有 GND 网络过孔，无法判定换层回流孔（不臆造为通过）")
+        else:
+            for v in hs_vias:
+                vx, vy = _num(v.get("x")), _num(v.get("y"))
+                dmin = min(math.hypot(vx - gx, vy - gy) for gx, gy in gnd_vias)
+                if dmin > 39.37:  # 1 mm
+                    ref_miss.append({"net": v.get("net"), "x": round(vx, 1), "y": round(vy, 1),
+                                     "nearest_gnd_mm": round(dmin * MM2MIL ** -1, 2)})
+            ref_miss.sort(key=lambda d: -d["nearest_gnd_mm"])
+    out["return_via"] = {
+        "basis": "D 级经验（换层孔 1 mm 内配 GND 回流孔）；Ciccomancini Scogna & Bogatin 2010 证明回流不连续影响显著",
+        "high_speed_vias": len(hs_vias), "gnd_vias": len(gnd_vias),
+        "missing_1mm_count": len(ref_miss), "worst": ref_miss[:15],
+        "note": "有 GND 过孔记录时才判定；跨分割仍需参考平面多边形，见 not_applicable",
+    }
+
+    # 5. 数据不足的项：诚实标注，绝不假装通过
+    if not snap.get("planes") and not snap.get("zones"):
+        out["not_applicable"].append("plane_split: 快照无参考平面/铜皮多边形，无法判定信号跨分割")
+    if not snap.get("stackup") and not snap.get("outline"):
+        out["not_applicable"].append("via_stub / edge_clearance: 快照无叠层、背钻与板框数据，无法判定残桩与板边间距")
+    return out
+
+
+def _summary(m):
+    L = []
+    L.append('输入: 线段 %d | 过孔 %d | 焊盘 %d | 器件 %d（单位 mil）' % (
+        m["input_counts"]["lines"], m["input_counts"]["vias"],
+        m["input_counts"]["pads"], m["input_counts"]["comps"]))
+    c = m["crosstalk_3w"]
+    L.append('[D级] 3W 长距离并行串扰候选: %d 处（%s）' % (c["count"], c["rule"]))
+    for h in c["worst"][:6]:
+        L.append('   %s ↔ %s L%s gap=%.2fmm(<%.2f) 并行 %.2fmm @(%.0f,%.0f)' % (
+            h["net_a"], h["net_b"], h["layer"], h["gap_mm"], h["limit_mil"] * MM2MIL ** -1,
+            h["parallel_mm"], h["x"], h["y"]))
+    w = m["width_discontinuity"]
+    L.append('[A/C级] 线宽突变/阻抗不连续候选: %d 处（%s）' % (w["count"], w["rule"]))
+    for h in w["worst"][:5]:
+        L.append('   %s L%s %.1f→%.1f mil (%.2f×) 窄段 %.2fmm @(%.0f,%.0f)' % (
+            h["net"], h["layer"], h["w_wide"], h["w_narrow"], h["ratio"],
+            h["narrow_len_mm"], h["x"], h["y"]))
+    d = m["diff_pair"]
+    L.append('[接口] 差分对: 识别 %d 对，skew 超 %g mil 有 %d 对，宽度不等 %d 对' % (
+        d["pairs_found"], d["skew_limit_mil"], d["skew_over_count"], d["width_mismatch_count"]))
+    for p in d["detail"][:8]:
+        if p["skew_over"] or p["width_mismatch"]:
+            L.append('   %s skew=%.3fmm w=%s/%s mil' % (
+                p["pair"], p["skew_mm"], p["width_p_mil"], p["width_n_mil"]))
+    r = m["return_via"]
+    L.append('[D级] 高速网过孔 %d 个 / GND 过孔 %d 个；1mm 内无 GND 回流孔: %d 个' % (
+        r["high_speed_vias"], r["gnd_vias"], r["missing_1mm_count"]))
+    for h in r["worst"][:5]:
+        L.append('   %s @(%.0f,%.0f) 最近 GND %.2fmm' % (h["net"], h["x"], h["y"], h["nearest_gnd_mm"]))
+    for n in m["not_applicable"]:
+        L.append('[not_applicable] ' + n)
+    L.append('提示：以上为几何预筛，不是场求解或 TDR 结论；依据等级与公式见 references/12-si-detection.md')
+    return '\n'.join(L)
+
+
+def main():
+    _utf8()
+    ap = argparse.ArgumentParser(description="PCB 信号线稳定性几何预筛")
+    ap.add_argument("snapshot", nargs="?", help="统一快照 JSON；省略则现场读嘉立创网关")
+    ap.add_argument("--json", dest="out", help="指标写入 json")
+    ap.add_argument("--gap-factor", type=float, default=3.0, help="3W 串扰系数，默认 3.0")
+    ap.add_argument("--min-parallel-mm", type=float, default=5.0, help="并行长度下限 mm，默认 5")
+    ap.add_argument("--skew-mil", type=float, default=6.0, help="差分对内 skew 上限 mil，默认 6（MIPI 示例）")
+    ap.add_argument("--high-speed", default=None, help="高速网络名关键字（逗号分隔），覆盖默认列表")
+    a = ap.parse_args()
+    if a.gap_factor <= 0 or a.min_parallel_mm < 0 or a.skew_mil <= 0:
+        print('参数错误：--gap-factor/--skew-mil 必须 >0，--min-parallel-mm >=0', file=sys.stderr)
+        return 2
+    if a.snapshot:
+        try:
+            snap = json.load(open(a.snapshot, encoding="utf-8"))
+        except Exception as e:
+            print('读取快照失败:', a.snapshot, '->', e, file=sys.stderr)
+            return 1
+    else:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import lc_gateway
+        ok, info = lc_gateway.online()
+        if not ok:
+            print('gateway OFFLINE:', info, file=sys.stderr)
+            return 1
+        try:
+            snap = lc_gateway.snapshot()
+        except Exception as e:
+            print('读取 PCB 快照失败:', e, file=sys.stderr)
+            return 1
+    if not isinstance(snap, dict) or not any(k in snap for k in ("lines", "vias", "pads", "comps")):
+        print('快照格式不符：缺 lines/vias/pads/comps —— 先用 pcb_import.py 或 lc_gateway.py snapshot 生成',
+              file=sys.stderr)
+        return 1
+    if not any(snap.get(k) for k in ("lines", "vias", "pads", "comps")):
+        print('快照为空：不要把空快照当成“板子没问题”', file=sys.stderr)
+        return 1
+    hs = [s.strip() for s in a.high_speed.split(",") if s.strip()] if a.high_speed else None
+    m = analyze(snap, a.gap_factor, a.min_parallel_mm, a.skew_mil, hs)
+    print(_summary(m))
+    if a.out:
+        with open(a.out, "w", encoding="utf-8") as f:
+            json.dump(m, f, ensure_ascii=False, indent=1)
+        print('metrics ->', a.out)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
