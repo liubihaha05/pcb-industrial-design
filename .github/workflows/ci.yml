@@ -42,5 +42,8 @@ jobs:
       - name: Memory selftest (temp dirs, 37 checks)
         run: python scripts/selftest_memory.py
 
+      - name: Import / signal / impedance selftest (temp dirs, 30 checks)
+        run: python scripts/selftest_signal.py
+
       - name: Smoke packaging (no upload)
         run: python scripts/package.py --out-dir dist
