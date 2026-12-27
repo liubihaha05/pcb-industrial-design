@@ -1,0 +1,70 @@
+name: Bug report
+description: 报告脚本崩溃、错误输出、文档错误或阈值争议
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认：
+        - 不要粘贴真实工程、Gerber、客户信息、token、`tokens.json`、`endpoint.json` 或个人信息；
+        - 已运行 `python scripts/repo_check.py` 与 `python scripts/selftest_gateway.py` / `selftest_memory.py`；
+        - 安全漏洞请按 `SECURITY.md` 私下报告，不要在这里公开。
+  - type: input
+    id: version
+    attributes:
+      label: 技能包版本
+      placeholder: "例如 1.3.2（见 SKILL.md metadata.version 或 CHANGELOG.md）"
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: 涉及部分
+      options:
+        - scripts/pcb_calc.py
+        - scripts/gerber_check.py
+        - scripts/lc_gateway.py
+        - scripts/pcb_audit.py
+        - scripts/pcb_memory.py
+        - scripts/selftest_*.py / repo_check.py / package.py
+        - references/（手册、阈值、依据）
+        - SKILL.md / README
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题描述
+      description: 发生了什么？预期是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤或命令
+      description: 请使用脱敏样例或合成数据。
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境
+      placeholder: "OS / Python 版本 / Pillow 版本 / 若涉及网关请写 EasyEDA Pro 版本（不要贴 token）"
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关输出
+      description: 已去除路径、token 与个人信息。
+      render: text
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已确认内容不含真实工程、凭据、个人路径或客户信息
+          required: true
+        - label: 我未在本 Issue 中披露未修复的安全漏洞细节
+          required: true

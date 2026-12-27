@@ -1,0 +1,175 @@
+{
+ "dir": "examples/555-breath-led/gerber_before_fix",
+ "missing_layers": [],
+ "scale_px_per_mm": 50,
+ "board": {
+  "w_mm": 55.88,
+  "h_mm": 21.844,
+  "raw_bbox": [
+   -1.016,
+   -6.096,
+   54.864,
+   15.748
+  ]
+ },
+ "overlaps": {
+  "丝印∩阻焊开窗(顶层)": {
+   "clusters": 2,
+   "total_px": 42,
+   "total_mm2": 0.0168,
+   "detail": [
+    {
+     "px": 35,
+     "area_mm2": 0.014,
+     "x1": 18.32,
+     "x2": 18.68,
+     "y1": 9.37,
+     "y2": 9.43
+    },
+    {
+     "px": 7,
+     "area_mm2": 0.0028,
+     "x1": 18.94,
+     "x2": 19.02,
+     "y1": 9.37,
+     "y2": 9.43
+    }
+   ]
+  },
+  "丝印∩钢网(顶层)": {
+   "clusters": 0,
+   "total_px": 0,
+   "total_mm2": 0,
+   "detail": []
+  },
+  "丝印∩阻焊开窗(底层)": {
+   "clusters": 0,
+   "total_px": 0,
+   "total_mm2": 0,
+   "detail": []
+  }
+ },
+ "mask_paste": {
+  "顶层铜 vs 阻焊": {
+   "kind": "mask",
+   "copper_flashes": 55,
+   "other_flashes": 54,
+   "matched": 54,
+   "segmented_in_pad": 0,
+   "matched_or_in_pad": 54,
+   "other_without_copper": 0,
+   "other_smaller_than_copper": 0,
+   "other_oversize": 0,
+   "copper_only_flashes": 1,
+   "smaller_info": 0,
+   "samples_no_cu": [],
+   "samples_small": [],
+   "samples_big": [],
+   "samples_cu_only": [
+    [
+     17.251,
+     8.75
+    ]
+   ],
+   "samples_segmented": []
+  },
+  "底层铜 vs 阻焊": {
+   "kind": "mask",
+   "copper_flashes": 12,
+   "other_flashes": 11,
+   "matched": 11,
+   "segmented_in_pad": 0,
+   "matched_or_in_pad": 11,
+   "other_without_copper": 0,
+   "other_smaller_than_copper": 0,
+   "other_oversize": 0,
+   "copper_only_flashes": 1,
+   "smaller_info": 0,
+   "samples_no_cu": [],
+   "samples_small": [],
+   "samples_big": [],
+   "samples_cu_only": [
+    [
+     17.251,
+     8.75
+    ]
+   ],
+   "samples_segmented": []
+  },
+  "顶层铜 vs 钢网": {
+   "kind": "paste",
+   "copper_flashes": 55,
+   "other_flashes": 25,
+   "matched": 25,
+   "segmented_in_pad": 0,
+   "matched_or_in_pad": 25,
+   "other_without_copper": 0,
+   "other_smaller_than_copper": 0,
+   "other_oversize": 0,
+   "copper_only_flashes": 30,
+   "smaller_info": 0,
+   "samples_no_cu": [],
+   "samples_small": [],
+   "samples_big": [],
+   "samples_cu_only": [
+    [
+     18.304,
+     -0.762
+    ],
+    [
+     20.304,
+     -0.762
+    ],
+    [
+     8.026,
+     8.317
+    ],
+    [
+     7.226,
+     8.317
+    ],
+    [
+     2.426,
+     8.313
+    ],
+    [
+     1.626,
+     8.313
+    ],
+    [
+     6.576,
+     8.317
+    ],
+    [
+     6.076,
+     8.317
+    ]
+   ],
+   "samples_segmented": []
+  }
+ },
+ "drills": {
+  "Drill_NPTH_Through.DRL": {
+   "tools_mm": {
+    "0.650": 2
+   },
+   "total": 2
+  },
+  "Drill_PTH_Through.DRL": {
+   "tools_mm": {
+    "0.305": 1,
+    "0.700": 4,
+    "0.900": 2,
+    "1.200": 3,
+    "1.600": 2
+   },
+   "total": 12
+  },
+  "Drill_PTH_Through_Via.DRL": {
+   "tools_mm": {
+    "0.305": 1
+   },
+   "total": 1
+  }
+ }
+}

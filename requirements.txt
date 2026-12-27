@@ -1,0 +1,2 @@
+# 仅 scripts/gerber_check.py 需要 Pillow；其余脚本全部使用 Python 3.8+ 标准库。
+Pillow>=9.0

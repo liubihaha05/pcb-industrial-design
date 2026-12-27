@@ -1,0 +1,40 @@
+# 模型验证记录（VALIDATION）
+
+> 参赛话题：#嘉立创EDA AI生态热身赛
+> 口径：同一作品版本 + 同一组测试样例；同一厂商只计一次；**只记录实际跑过的结果**，未跑的写「未验证」。
+
+## 1. 已验证厂商
+
+| 厂商 | 模型名称及版本 | 宿主 / 环境 | 作品版本 | 测试样例 | 运行命令 | 预期结果 | 实际结果 | 日期 / 证据 |
+|---|---|---|---|---|---|---|---|---|
+| DeepSeek | **DeepSeek-V4.1-Flash** | WorkBuddy（Windows，Run API Gateway + lceda-pro CLI；Python 3.11，Pillow 12.2） | skill `v1.3.2` + 555 板 v9（2026-12-25） | 案例 1–4（见 `ACCEPTANCE.md` B 节） | `python scripts/repo_check.py` | `REPO CHECK OK` | `REPO CHECK OK: 26 项检查通过 \| SKILL.md 234 行 \| references 10 篇 \| scripts 9 个 \| 扫描文本 26 个` | 2026-12-25 |
+| DeepSeek | DeepSeek-V4.1-Flash | 同上 | 同上 | 自测 2 项 | `python scripts/selftest_gateway.py`、`python scripts/selftest_memory.py` | 全部 passed | `RESULT: 40 passed, 0 failed`；`RESULT: 37 passed, 0 failed` | 2026-12-25 |
+| DeepSeek | DeepSeek-V4.1-Flash | 同上 | 同上 | 计算 3 例 | `python scripts/pcb_calc.py current 20 --oz 1 --dT 10`；`... area 0.30 0.30 --t 0.12`；`... zdiff 10 9.7 8.283 4.4` | 数值实算 | `20 mil 线宽 ≈ 1.46 A（outer 1.0 oz，ΔT=10℃）`；`面积比 0.62（不足≥0.66），宽厚比 2.50（合格≥1.5）`；`Zdiff ≈ 127.9 Ω（Z0=64.7）` | 2026-12-25 |
+| DeepSeek | DeepSeek-V4.1-Flash | 同上 | 555 板 v9（含整改） | 案例 3：Gerber 独立核验（整改后） | `python scripts/gerber_check.py examples/555-breath-led/gerber --scale 50 --json check.json` | 丝印重叠 0 簇 | `板框包围盒: 55.880 × 21.844 mm`；三处 `overlaps` 均 `0 簇 / 0 px`；顶层铜/阻焊匹配 62、底层 11、钢网 27；钻孔 PTH 17 + Via 6 + NPTH 2 | 2026-12-25，`examples/555-breath-led/gerber_check_after.json` |
+| DeepSeek | DeepSeek-V4.1-Flash | 同上 | 555 板（整改前旧版） | 案例 3 负样本：检出 DRC 盲区 | 同上（对旧 Gerber） | 能检出真实重叠 | `丝印∩阻焊开窗(顶层): 2 簇 / 42 px / 0.0168 mm²`（同时 EDA DRC 报 0） | 2026-12-25，`examples/555-breath-led/gerber_check_before.json` |
+| DeepSeek | DeepSeek-V4.1-Flash | 同上（嘉立创 EDA Pro 4.1.140 + Run API Gateway） | 555 板 v9 | 案例 4：真机改板闭环 | `lc_gateway.py status / drc / cycle` + 自动布线/铺铜 + 重新导出 Gerber | 网表等价且 DRC、Gerber 复验归零 | `gateway ONLINE, tools: 13`；保存→关闭→重开后 PCB `DRC 0 违规 / UNROUTED 0`；走线 133 段、过孔 6 个、底层 GND 铺铜；Gerber 复验 0 簇 | 2026-12-25 |
+
+> 说明：同一厂商（DeepSeek）按规则只计一次；上表多行展示的是同一厂商在不同宿主/样例上的完整证据链，不重复计分。
+
+## 2. 待验证厂商（未实测，不计分）
+
+以下为计划适配的厂商，尚未在本作品上实际运行，**不写入得分记录**：
+
+| 厂商 | 状态 |
+|---|---|
+| 阿里巴巴通义千问（Qwen 系列） | 未验证 |
+| 月之暗面 Kimi | 未验证 |
+| 智谱 GLM | 未验证 |
+| 字节跳动豆包（Doubao） | 未验证 |
+| 腾讯混元（Hunyuan） | 未验证 |
+| OpenAI（GPT 系列） | 未验证 |
+| Anthropic Claude | 未验证 |
+| Google Gemini | 未验证 |
+| Meta Llama | 未验证 |
+
+后续验证方法：在目标宿主中载入本技能包根目录（`SKILL.md` + `references/` + `scripts/`），使用同一组样例（`ACCEPTANCE.md` B 节案例 1–4），把模型名称+版本、命令、实际输出、日期追加到上表第 1 节并提交 commit。
+
+## 3. 尚未由自动化完成的事项
+
+- **演示视频**：需作者本人用真实操作录屏（建议脚本见工作区 `submission/01_作品提交与555板指南.md` 第二节），发布时标题/简介保留 `#嘉立创EDA AI生态热身赛`。本仓库不伪造视频或验证记录。
+- **赛事页提交**：在 https://oshwhub.com/activities/ai-hardware-tool-ecosystem 的「提交作品」入口填写本仓库链接 + 视频链接（每人一次报名、一个项目，赛道：AI Agent 赛道）。

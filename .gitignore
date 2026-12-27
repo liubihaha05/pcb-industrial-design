@@ -1,0 +1,25 @@
+# 本地记忆（个人画像与项目事实，绝不入库）
+.pcb-memory/
+habits.json
+PROFILE.md
+review-log.md
+*_habits*.json
+*_snapshot.json
+
+# Python 缓存 / 虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# 说明：examples/ 下的 Gerber、钻孔、工程包与核验 JSON 是参赛案例证据，必须入库，不做忽略

@@ -1,0 +1,11 @@
+1. 场景与痛点：
+面向硬件初学者、电子专业学生和创业小团队用 AI 辅助画 PCB 时“能点亮、不敢投板”的断层：线宽凭感觉、电源不按载流分级、去耦/晶振/ESD 不按规则摆放、差分与回流路径靠猜，还把 EDA 的 DRC=0 当作“可投板”。实际 DRC 查不出丝印压开窗、钢网面积比、阻焊坝、盘中孔、跨分割、差分失配、回流孔缺失等 15 类可制造性/可靠性缺陷；通用大模型则每次口径不一、不查标准、改完不复验，也不沉淀个人习惯。
+
+2. 核心功能：
+把“布局→布线→DFM→评审→改板”做成固定顺序、硬阈值、证据复验的 Agent 技能包：①布局：9 类分区、锚点法 8 步、20+ 硬判据、HPWL 打分、丝印红线；②布线：叠层三定、线宽分级、10 步布线序、差分/阻抗实算；③评审：12 项投板门禁、25 条判据、DRC 查不出的 15 类缺陷、P0/P1/P2 分级与 100 分评分卡；④改板：备份→干跑→应用→读回→重开→DRC→Gerber 复验 8 步闭环；⑤9 个可执行脚本：pcb_calc.py（载流/微带与差分阻抗/钢网面积比）、gerber_check.py（Gerber 独立几何核验）、lc_gateway.py + pcb_audit.py（实时读板审计线宽/瓶颈/过孔统一率/盘中孔）、pcb_memory.py（按人隔离的习惯记忆）等；⑥差异化：每条阈值标注 A 标准/B 板厂/C 应用笔记/D 经验值，经验值不得写成“不符合标准”，不实算不下结论；SKILL.md 跨 Agent 通用，可移植到 WorkBuddy、TRAE、DeepSeek Harness。
+
+3. EDA 接入方案：
+基于嘉立创 EDA 专业版 4.1.x 的 Run API Gateway，lc_gateway.py / pcb_audit.py 通过 pcb_PrimitiveLine/Via/Pad/Component 读取当前 .eprj3 工程的走线、过孔、焊盘、器件与板框，调用 run_drc/get_unrouted 复核连通，rebuildAllCopperRegions 重灌铺铜，modify 改线宽/移器件，export_gerber 后交给 gerber_check.py 逐像素核验；改动严格走“备份→dry-run→apply→保存关重开→DRC→Gerber”闭环，不擅自改原理图。无网关时可离线完成计算、Gerber 核验与记忆。
+
+4. 预期交付与验证：
+交付 GitHub 公开仓库（SKILL.md + 10 篇 references + 9 个脚本 + 测试 + 示例，Apache-2.0），≥3 个可运行案例：①4 层 RV1126BJ 核心板底板；②555 呼吸灯板；③离线载流/阻抗/钢网计算与 Gerber 核验。已实测：RV1126BJ 底板 v20→v40 丝印∩开窗 25 簇 0.733mm²→0 簇、DRC 0、UNROUTED 0、阻焊/钢网 579/579 与 447/447；555 板经 lceda-pro CLI 搭建并 DRC 0，但 gerber_check 独立检出 2 簇丝印压开窗（0.0168mm²），证明 DRC=0≠可制造；网关与记忆自测 40+37 项通过。计划在同一组样例上实测多家厂商模型并记录模型/版本、命令与预期结果。
