@@ -35,7 +35,7 @@
 
 后续验证方法：在目标宿主中载入本技能包根目录（`SKILL.md` + `references/` + `scripts/`），使用同一组样例（`ACCEPTANCE.md` B 节案例 1–5），把模型名称+版本、命令、实际输出、日期追加到上表第 1 节并提交 commit。
 
-## 3. 尚未由自动化完成的事项
+## 3. 演示视频与赛事提交
 
-- **演示视频**：需作者本人用真实操作录屏（建议脚本见工作区 `submission/01_作品提交与555板指南.md` 第二节），发布时标题/简介保留 `#嘉立创EDA AI生态热身赛`。本仓库不伪造视频或验证记录。
-- **赛事页提交**：在 https://oshwhub.com/activities/ai-hardware-tool-ecosystem 的「提交作品」入口填写本仓库链接 + 视频链接（每人一次报名、一个项目，赛道：AI Agent 赛道）。
+- **演示视频**：已发布到 B 站（2026-12-29）https://www.bilibili.com/video/BV1Gh2KzuEGv/ 。94 秒 1080p，基于真实录屏，含中文字幕、转场与 BGM；展示仓库结构、原理图/PCB 布局、全屏终端连续演示（repo/selftest 自测、pcb_calc 载流/钢网/阻抗计算、gerber_check 检出丝印∩阻焊开窗 2 簇/42 px/0.0168 mm² → 整改后 0 簇/0 px 的对比）与仓库验收文档。
+- **赛事页提交**：已在 https://oshwhub.com/activities/ai-hardware-tool-ecosystem 的「提交作品」入口提交（2026-12-29），填写本仓库链接与该视频链接（赛道：AI Agent 赛道）。
