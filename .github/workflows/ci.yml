@@ -13,11 +13,14 @@ jobs:
   test:
     name: ${{ matrix.os }} / Python ${{ matrix.python }}
     runs-on: ${{ matrix.os }}
+    env:
+      PYTHONIOENCODING: utf-8
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
-        python: ["3.8", "3.12"]
+        # 脚本兼容 Python 3.8+；ubuntu-latest(26.04) 已不再提供 3.8 预装版本，故 CI 矩阵用 3.10/3.12
+        python: ["3.10", "3.12"]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -50,7 +53,7 @@ jobs:
       - name: Board timing / channel sim selftest (temp dirs, 66 checks)
         run: python scripts/selftest_timing.py
 
-      - name: v1.8 multi-conductor / IBIS / TDR / baseline selftest (48 checks; ngspice optional)
+      - name: v1.8+ multi-conductor / IBIS / TDR / baseline selftest (54 checks; ngspice/LTspice optional)
         run: python scripts/selftest_v18.py
 
       - name: Smoke packaging (no upload)
