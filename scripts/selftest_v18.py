@@ -493,12 +493,14 @@ def test_integration(work_dir):
     with open(snapf, "w", encoding="utf-8") as f:
         json.dump(snap, f)
     r = subprocess.run([sys.executable, SI, snapf, "--stackup", stkf, "--simulate", "--mtl"],
-                       capture_output=True, text=True, timeout=120)
-    check(r.returncode == 0 and "串扰·场解" in r.stdout and "XTALK_MTL" in r.stdout,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+    out = r.stdout or ""
+    check(r.returncode == 0 and "串扰·场解" in out and "XTALK_MTL" in out,
           "CLI --mtl 端到端：退出码 %d，输出含场解串扰段与 XTALK_MTL finding" % r.returncode)
     r2 = subprocess.run([sys.executable, SI, snapf, "--stackup", stkf, "--simulate"],
-                        capture_output=True, text=True, timeout=120)
-    check(r2.returncode == 0 and "串扰·场解" not in r2.stdout and "XTALK_MTL" not in r2.stdout,
+                        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+    out2 = r2.stdout or ""
+    check(r2.returncode == 0 and "串扰·场解" not in out2 and "XTALK_MTL" not in out2,
           "CLI 默认（无 --mtl）输出不含场解串扰段（向后兼容）")
     # 档案 _meta 与新限值覆盖键
     raw = json.load(open(os.path.join(HERE, "si_profiles.json"), encoding="utf-8"))
