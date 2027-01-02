@@ -17,8 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
-        # 脚本兼容 Python 3.8+；ubuntu-latest(26.04) 已不再提供 3.8 预装版本，故 CI 矩阵用 3.10/3.12
-        python: ["3.10", "3.12"]
+        python: ["3.8", "3.12"]
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -42,8 +41,17 @@ jobs:
       - name: Memory selftest (temp dirs, 37 checks)
         run: python scripts/selftest_memory.py
 
-      - name: Import / signal / impedance selftest (temp dirs, 30 checks)
+      - name: Import / enterprise SI / impedance selftest (temp dirs, 69 checks)
         run: python scripts/selftest_signal.py
+
+      - name: G3-lite engines / bridge selftest (temp dirs, 35 checks)
+        run: python scripts/selftest_engines.py
+
+      - name: Board timing / channel sim selftest (temp dirs, 66 checks)
+        run: python scripts/selftest_timing.py
+
+      - name: v1.8 multi-conductor / IBIS / TDR / baseline selftest (48 checks; ngspice optional)
+        run: python scripts/selftest_v18.py
 
       - name: Smoke packaging (no upload)
         run: python scripts/package.py --out-dir dist

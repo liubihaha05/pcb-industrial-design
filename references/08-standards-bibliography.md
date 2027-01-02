@@ -86,7 +86,7 @@
 | 拼版 | 工艺边 ≥5 mm、3 Mark、2 定位孔 | SMT 行业惯例 / JLCPCB 拼版要求 | B/C | 按贴片厂要求 |
 | 盘中孔 | 同网 → VIPPO；异网禁止 | **IPC-4761 VII 型**（填孔+平坦+铜帽） | A | 下单图纸要写明 Type VII |
 | 载流 | IPC-2221 公式 `I=k·ΔT^0.44·A^0.725` | 源自 1956 NBS / MIL-STD-275；**已被 IPC-2152（2009）取代/细化** | A（旧） | 见 §6；只能当保守初值 |
-| 差分阻抗公式 | `Zdiff=2Z0(1−0.347e^(−2.9s/h))` | 经验近似（耦合微带） | D | 只做趋势核算；投板以板厂阻抗计算/测试条为准 |
+| 差分阻抗公式 | `Zdiff=2Z0(1−0.48e^(−0.96s/h))`（微带）/ `2Z0(1−0.347e^(−2.9s/b))`（带状线） | IPC-2141A 耦合近似；经验式 | C/D | 只做趋势核算；投板以板厂阻抗计算/测试条为准（v1.7.0 修正：原表只列了带状线指数式并误标为微带） |
 
 ---
 
@@ -138,3 +138,50 @@
 | 互连均匀性 | E. Bogatin, "Essential Principles of Signal Integrity", IEEE Microwave Magazine 2011, DOI 10.1109/MMM.2011.941411 | A/C | 均匀传输线 + 短不连续；过孔呈容性，stub 时延 ≤20% 上升时间 |
 | 阻抗测试 | IPC-TM-650 2.5.5.7（TDR 法）；IPC-6012（Class 1/2/3 验收） | A | 最终阻抗以板厂叠层与测试条实测为准 |
 | 载流现行标准 | IPC-2152（2009）；IPC-2221C（2023-12） | A | 2152 取代 2221 用于载流-温升评价 |
+
+---
+
+## 10. 企业级信号线审查依据（v1.5.0 增补，详见 `13-enterprise-si-review.md`）
+
+| 主题 | 文献 / 标准 / 原厂文档 | 依据等级 | 关键结论 |
+|---|---|---|---|
+| SI/PI 总纲与 102 条设计规则 | Eric Bogatin《信号完整性与电源完整性分析》第三版（电子工业出版社，原书 521 页），§7.13/7.14、§8.9/8.16、§10.8/10.19、§11.18/11.19、§13.3/13.4，附录 A（102 条）与附录 B（100 条经验法则） | A/C | RT 定高速；TD>20%·RT 要端接；返回路径 ≥3W；NEXT<5% 需 s>2W；拐角电容 `2w fF`；Ztarget=ΔV/ΔI |
+| 高速串行与叠层 | Intel UG-20298《Agilex 7 High-Speed Serial Interface SI Design Guidelines》(2023.06)；AN 528 玻纤效应 | C | 先定协议 IL 预算再选板材叠层；预留制造/PVT 余量；stub <30 mil；10°–35° 斜走或紧编织布 |
+| MIPI D-PHY 与差分 | AMD UG583《UltraScale PCB Design》Table 1 & Trace Characteristic Impedance | C | 95±10 Ω、≤10 inch、P/N ±2 ps、对间 5W/6W、>4 inch 需 CTLE；W/S 0.4–0.8、Zdiff=2·Z0O |
+| 高速接口通用布局 | TI SPRAAR7《High-Speed Interface Layout Guidelines》、SPRACP4A、SPRAD66A、SLAAE45 | C | 5W 对间、时钟隔离 50 mil、换层回流孔 200 mil 内、stub <15 mil；LPDDR4 禁止跨分割、必须仿真才支持 |
+| 协议规范 | PCI-SIG CEM 3.0/4.0/5.0、Base 6.0；JEDEC JESD79-4/5、JESD209-5、JESD305-R8-RCA；USB-IF；IEEE 802.3 | A | PCIe 16/32 GT/s 72.5–97.5 Ω、对内 ≤2.5/5 mil、AC 176–265 nF；DDR5 tDS/tDH ±12 ps；112G/224G 用 COM |
+| 国产 SoC 原厂 Checklist | 华为 Atlas 200I A2 硬件指南（USB2/MIPI/HDMI）、全志 A733/F102 PCB CheckLists、瑞萨 RZ/G2L PCB Guidelines、立创泰山派 RK3566 手册 | C | USB2 90±10% ≤7 inch；MIPI 100±10%、对内 2 mil、伴随地孔 ≤30 mil；HDMI <2.5 inch、ESD ≤500 mil；45° 拐角 |
+| DRC 与 SI 的边界 | Cadence 官方博客《为什么基于规则的 SI 检查会漏掉 EMC 问题》与 PCB Design Review Checklist | C | DRC 只验几何；规则 + 频域 + 时域 + PI 四类并用；至少一层完整地平面、阻抗网络叠层规则 |
+| 论坛与公开课程 | pcbbar、EEVblog、Electronics Stack Exchange、凡亿/猎板/PCBHunt；网易公开课《SI 进阶：高速 PCB 设计》、凡亿与 Altium 直播回放 | D | 回流断点证据链、过孔回流本质、AC 耦合靠近 TX；视频仅作学习路径，量化值回归原厂 |
+
+> **来源治理**：D 级论坛/经验值只作预筛起点，不得升格为“不符合标准”；数值冲突（如 MIPI 95 Ω vs 100 Ω、
+> DDR5 68 Ω vs 85 Ω）以控制器原厂 Design Guide + 具体叠层为准。
+
+---
+
+## 11. ps 级电气时延与通道预仿真依据（v1.7.0 增补，详见 `15-board-timing-sim.md`）
+
+| 主题 | 文献 / 标准 / 原厂文档 | 依据等级 | 关键结论 |
+|---|---|---|---|
+| MIPI lane-to-clock / data-data | **AMD UG863**《Zynq UltraScale+ MPSoC PCB Design Guidelines》Table 1/2；AMD UG583《UltraScale PCB Design》 | A/C | D-PHY lane 相对时钟 **≤0.075 UI**（1.0 Gbps=75 ps、1.5 Gbps=50 ps、2.5 Gbps=30 ps）；UG583 的 ±8 ps 是 FPGA 内部 IP 起始口径，不是 PCB 判据 |
+| 过孔焊盘电容 | H. Johnson, M. Graham《High-Speed Digital Design: A Handbook of Black Magic》(1993) §过孔模型 | C | `C_via(pF) ≈ 1.41·εr·D1·T/(D2−D1)`（D1 焊盘、D2 反焊盘、T 板厚，单位 inch）；过孔呈容性，加载时延 `Z0·C/2` |
+| 传输时延 | 传输线理论 `td = √εeff/c`；Bogatin 第三版附录 B.31 | A | `td(ps/mm)=3.3356·√εeff`；FR4 微带 ≈6.0–6.7 ps/mm、带状线 ≈6.9–7.1 ps/mm，取决于 εr 与 εeff |
+| 微带 εeff / Z0 | Hammerstad & Jensen (1980)，见 §9 | A | 含 Wheeler 铜厚修正；`pcb_calc.z0_hj` 同源，`si_timing.layer_transmission` 复合并用 2D FD 交叉核对 |
+| 带状线 εeff | Cohn (1954) / IPC-2141A，见 §9 | A | 非对称叠层按上下介质厚度加权 εr；场解等效半间距 `(h_up+h_down)/2` |
+| 耦合差分阻抗 | IPC-2141A 耦合微带/带状线闭式：微带 `Zdiff=2Z0[1−0.48e^(−0.96s/h)]`；带状线 `Zdiff=2Z0[1−0.347e^(−2.9s/b)]` | C/D | **仅预筛**；不带宽/厚/阻焊修正，偏差落 ±10% 不确定带记 P2，超带记 P1，投板以板厂 2D 场求解 + 阻抗测试条为准 |
+| 通道插损/回损/眼高 | 频变 RLGC → S21/S11 的 Hermitian 延拓 + IFFT 阶跃响应（`si_engines.rlgc_channel`） | C | 50 Ω 参考、线性无源；不含 IBIS/AMI 与均衡；仅作 G3-lite 预筛，见 14 §4 |
+| 实测对账 | RV1126BJ 核心板底板（2026-12-30，实时 `getStackup` + HyperLynx 对照） | D | MIPI D0 +56.3 ps / D2 +70.2 ps vs HyperLynx 56 / 70 ps（差 <1 ps）；层时延 6.03 / 7.02 ps/mm；过孔 25.66 ps/孔（孔桶 11.11 + 0.58 pF 加载 14.55） |
+
+---
+
+## 12. 多导体场解 / IBIS / TDR 依据（v1.8.0 增补，详见 `16`、`17`）
+
+| 主题 | 文献 / 标准 / 工具 | 依据等级 | 关键结论与边界 |
+|---|---|---|---|
+| 微带/带状线闭式 | Hammerstad & Jensen (1980)；Cohn (1954) / IPC-2141A；本包 `pcb_calc.z0_hj` / `z0_stripline` | C | 误差带基准参照；v1.8 场解相对闭式最大偏差 3.86%（零厚 −3.66%、35µm +3.86%、带状线 +1.49%/+2.40%） |
+| 多导体 2D 场解 | 准静态有限体积/有限差分、能量法求 C 矩阵、L=μ0ε0·C0⁻¹ | C（数值模型） | 不含 3D/过孔/色散/玻纤/侧蚀；有限铜厚、阻焊（微带）、均匀介质带状线可建模 |
+| 耦合与串扰 | Bogatin 第三版 §11、附录 B.74–84；Samtec / NovaSolver / COMSOL 公开技术文（Kb=¼(Cm/C+Lm/L)、Kf=½(Cm/C−Lm/L)） | A/C（恒等式）、D（5% 参考阈值） | 带状线均匀介质 kC=kL ⇒ FEXT=0；多攻击线线性叠加为上界而非功率和；5% 不是标准强制值 |
+| IBIS 等效 | IBIS 规范（Syntax/Units）；Ron 由 I-V 表 Vcc/2 估算；RT 由 [Ramp] | A（语法）/ C（等效） | 线性戴维南等效 + 无损线；未用 V-T 表/C_comp 电压依赖/AMI；过冲 20%、振铃 3 次、Vih 判据为工程预判 |
+| SPICE 瞬态 | ngspice 47（SourceForge 发布包，GPL 类许可，不打包） | C（工具） | 批处理 `ngspice_con -b`；受限环境需 `SI_IBIS_WORKDIR` 可写目录 |
+| Touchstone / TDR | Touchstone v1 规范；scikit-rf（BSD-3，可选）；加窗 IFFT 阶跃响应 | A（格式）/ C（TDR 数值） | TDR 由 S11 半汉宁窗 + 补零 IFFT；受带宽与窗宽影响，非实测 TDR |
+| HyperLynx DRC Free Edition | Siemens 官网免费版（需账号）；试用经代理商 | C | 仅做同规则人工互校；本包不内置其输出，互校步骤见 17 §5 |

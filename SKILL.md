@@ -1,10 +1,10 @@
 ---
 name: pcb-industrial-design
-description: PCB 工业级设计与评审：元器件布局、电源/差分/回流布线、线宽分级、DFM 核验与 12 项投板门禁，含按人隔离的个人习惯记忆（pcb_memory）与 pcb_calc / gerber_check / lc_gateway / pcb_audit / pcb_import / pcb_signal_check 脚本。当用户要画板子、布局布线、问线宽/阻抗/铺铜/过孔/丝印/钢网/DFM、信号线稳定性/串扰/回流、检查或评审板子缺陷、投板量产、改板，或提到 PCB、Gerber、DRC、嘉立创EDA/EasyEDA/KiCad/Altium/Cadence/Allegro/IPC-2581 时使用。
-compatibility: Python 3.8+；gerber_check.py 需 Pillow（pip install pillow）。实时读写改板需本机 EasyEDA Pro 4.1.x 并开启 Run API Gateway 桥接（lc_gateway.py）；Altium Designer / Cadence Allegro / KiCad 通过 IPC-2581 或 CSV 经 pcb_import.py 转统一快照做审计与信号线稳定性预筛，不能直接改其工程。离线模式可做计算、记忆、导入审计与 Gerber 核验。
+description: PCB 工业级设计与评审：元器件布局、电源/差分/回流布线、线宽分级、企业级高速/普通信号线 14 类审查、真实叠层 ps 级电气时延与 lane-to-clock 到达时间（MIPI D0/D2 比 CLK 晚多少 ps）、多导体 2D 场解（有限铜厚/阻焊，差分 Zdiff/Zcommon 与多攻击线 NEXT/FEXT 叠加）、IBIS 解析+ngspice/LTspice 通道瞬态、Touchstone TDR/群时延、G3-lite 通道预仿真与误差带基准、HyperLynx/开源 SI 引擎桥接、DFM 核验与 12 项投板门禁，含按人隔离的个人习惯记忆（pcb_memory）与 pcb_calc / gerber_check / lc_gateway / pcb_audit / pcb_import / pcb_signal_check / si_timing / si_mtl / si_ibis / si_rf / si_baseline / si_engines 脚本。当用户要画板子、布局布线、问线宽/阻抗/铺铜/过孔/丝印/钢网/DFM、高速信号线/串扰/回流/端接/过孔残桩/等长/信号完整性/时序偏斜 ps/HyperLynx/SI-PI 仿真/IBIS/眼图/TDR、检查或评审板子缺陷、投板量产、改板，或提到 PCB、Gerber、DRC、嘉立创EDA/EasyEDA/KiCad/Altium/Cadence/Allegro/IPC-2581 时使用。
+compatibility: Python 3.8+；gerber_check.py 需 Pillow（pip install pillow）。v1.8 可选增强（不打包、缺失自动回退）：numpy（多导体场解/S11-IFFT 加速；缺则纯 Python，场解网格≤5）、scikit-rf（Touchstone 读入互校）、ngspice 47（IBIS 桥接批处理，用 ngspice_con -b，可设 NGSPICE_BIN/SI_IBIS_WORKDIR）、LTspice 26+（免费闭源、需自行安装；本包只调用，不捆绑；可设 LTSPICE_BIN）。实时读写改板需本机 EasyEDA Pro 4.1.x 并开启 Run API Gateway 桥接（lc_gateway.py）；Altium Designer / Cadence Allegro / KiCad 通过 IPC-2581 或 CSV 经 pcb_import.py 转统一快照做审计与信号线预筛，不能直接改其工程。离线模式可做计算、记忆、导入审计、场解/IBIS/射频分析与 Gerber 核验。
 license: Apache-2.0
 metadata:
-  version: "1.4.0"
+  version: "1.9.0"
 ---
 
 # PCB 工业级设计：布局 · 布线 · DFM · 评审
@@ -40,7 +40,12 @@ python scripts/pcb_memory.py show      # ≤60 条个人习惯（never/must/shou
 | **独立做整块 4–6 层板**（自己定叠层/电源树/铺铜/丝印取舍/授权分级） | `references/09-mid-level-autonomy.md` | 叠层表 + 电源树 + 交板前 12 项预检 |
 | 记偏好 / 换人用 / 导入导出习惯 / 为什么记这条 | `references/10-memory-protocol.md`（+ `scripts/pcb_memory.py`） | 个人画像 + 项目事实 + 评审日志 |
 | 检查板子有没有缺陷 / 能不能投产 / 评审 | `references/03-review-checklist.md`（+ `scripts/gerber_check.py`） | 结论表 + 12 门禁 + 缺陷分级 |
-| 信号线稳定性 / 串扰 / 回流 / 阻抗模型核对 | `references/12-si-detection.md`（+ `scripts/pcb_signal_check.py`、`scripts/pcb_calc.py compare`） | 几何预筛 + 多模型交叉核对 + `not_applicable` 清单 |
+| **企业级高速/普通信号线审查**（不止长度：RT 分级、回流、串扰定量、端接、stub、蛇形、板边、PI、四道签核闸） | `references/13-enterprise-si-review.md`（+ `scripts/pcb_signal_check.py`、`scripts/si_profiles.json`） | 14 类量化判据 + P0/P1/P2 + 依据出处 + 门禁结论 + `not_applicable` 清单 |
+| **G3-lite 数值预仿真 / HyperLynx 与开源 SI 引擎桥接**（Z0 场解、插损/眼高、PDN 反谐振、残桩谐振、Touchstone） | `references/14-si-engines.md`（+ `scripts/si_engines.py`、`scripts/selftest_engines.py`） | 具体数字反馈 + 外部引擎探测 + 统一门禁合并；不伪造闭源 API、不替代 G4 实测 |
+| **ps 级电气时延 / lane-to-clock 到达时间 / 真实叠层通道仿真**（MIPI D0/D2 比 CLK 晚多少 ps、对内外孔/层别差、Zdiff/插损/眼高；抓嘉立创真实叠层） | `references/15-board-timing-sim.md`（+ `scripts/si_timing.py`、`lc_gateway.py stackup`、`pcb_signal_check.py --stackup --simulate`） | 层 ps/mm + 过孔 ps + lane 到达时间表 + 通道仿真表；超限给 P0（LANE_CLK_SKEW / DIFF_SKEW 电气 ps） |
+| 阻抗模型核对 / 开源工具对照 | `references/12-si-detection.md`（+ `scripts/pcb_calc.py compare`） | 多模型交叉核对 + 依据边界 |
+| **多导体 2D 场解 / 有限铜厚与阻焊 / 差分对 Zdiff / 多攻击线串扰叠加 / `--mtl`** | `references/16-multiconductor-2d.md`（+ `scripts/si_mtl.py`、`pcb_signal_check.py --simulate --mtl`） | Z0/εeff/Zdiff/Zcommon + NEXT/FEXT 总表 + 误差带；不报“签核通过” |
+| **IBIS 驱动 → 通道瞬态 / ngspice 桥接 / Touchstone TDR 与群时延 / 误差带基准 / DRC Free 互校** | `references/17-ibis-ngspice-skrf.md`（+ `scripts/si_ibis.py`、`si_rf.py`、`si_baseline.py`、`si_golden.json`） | 过冲/下冲/振铃/t50/Vih 判据 + TDR 峰/回损/群时延 + 锚点偏差表 + 人工互校步骤 |
 | 用 Altium Designer / Cadence Allegro / KiCad 做审计 | `references/11-ad-cadence-adaptation.md`（+ `scripts/pcb_import.py`） | IPC-2581/CSV → 统一快照 → 审计 + Gerber 核验 |
 | 丝印压焊盘 / 阻焊 / 钢网 / Gerber / DFM | `references/04-dfm-gerber.md` | Gerber 核验数字 + 工艺确认清单 |
 | 要真的动手改（有 EDA / MCP / 脚本 / CLI） | `references/05-eda-automation.md` | 备份→干跑→应用→读回→重开→DRC→Gerber |
@@ -61,7 +66,10 @@ python scripts/pcb_memory.py show      # ≤60 条个人习惯（never/must/shou
 1. **不改原理图**，除非用户明确要求；连接器/座子的封装与引脚定义不动。只改布局、布线、封装库丝印、铺铜。
 2. **动手前先备份**（`backup_before_vNN.eprj2`，记录字节数）；回滚只从备份恢复。
 3. **无证据不下结论**：每个数字来自当场脚本/实测；未验证、需板厂确认的如实写，禁止“应该没问题”。
-4. **DRC=0、UNROUTED=0 只是入场券**：EDA 的 DRC 不检查丝印∩开窗、钢网面积比、去耦距离、热回路、差分等长——这些必须另查（04 / gerber_check）。
+4. **DRC=0、UNROUTED=0 只是入场券**：EDA 的 DRC 不检查丝印∩开窗、钢网面积比、去耦距离、热回路、回流路径、串扰定量、
+   过孔 stub 与差分对称——这些必须另查（04 / 13 / 14 / 15 / 16 / 17 / gerber_check / pcb_signal_check / si_timing / si_mtl / si_ibis / si_rf / si_baseline / si_engines）。
+   **等长全绿 ≠ 信号完整性通过**；**线长差 mm ≠ 到达时间差 ps**（分层 εeff 与过孔每孔约 25 ps 都要算）。
+   **场解/IBIS/TDR 都是模型结论**：要写清模型假设与误差带（如 si_mtl 相对闭式解最大偏差 3.86%），不得写成“实测/签核通过”。
 5. **只信“重开 + 重灌 + 重新导出 Gerber”**：不信 EDA 缓存、3D 渲染、上一次的报告。
 
 ---
@@ -148,14 +156,43 @@ python scripts/gerber_check.py <gerber目录> --scale 50 --json check.json
 # 嘉立创 EDA 网关（需 EasyEDA Pro 在线 + 已开启桥接）
 python scripts/lc_gateway.py status | probe | snapshot | drc
 python scripts/pcb_audit.py [snap.json] --json audit.json   # 线宽/瓶颈/过孔统一率/盘中孔/GND 占比
-python scripts/pcb_signal_check.py [snap.json] --json si.json # 3W 串扰/线宽突变/差分 skew/回流孔预筛
+# 企业级信号线审查（14 类、按上升时间分级、接口档案、P0/P1/P2 门禁）
+python scripts/pcb_signal_check.py [snap.json] --json si.json
+python scripts/pcb_signal_check.py snap.json --profile mipi_csi --rise-time-ns 0.5 \
+  --stackup stackup.json --outline outline.json --splits splits.json --json si.json
+python scripts/pcb_signal_check.py snap.json --clock-mhz 100   # 无 RT 时按 RT≈0.1/fclock 推导
+python scripts/pcb_signal_check.py snap.json --profile mipi_csi --s2p channel.s2p \
+  --engine-report hl_report.html --json si.json               # G3-lite / 外部引擎桥接合并
+# G3-lite 内置数值预仿真（纯标准库；无外部软件也能给具体数字）
+python scripts/si_engines.py detect                           # 只读探测 HyperLynx / 开源引擎
+python scripts/si_engines.py channel --w-mm 0.254 --h-mm 0.2103 --er 4.4 --length-mm 100 \
+  --rt-ns 0.1 --bit-rate-gbps 10 --target-z0 50               # 2D 场解 Z0 + 插损/回损/眼高
+python scripts/si_engines.py pdn --caps caps.json --delta-v 0.05 --delta-i 2.0
+python scripts/si_engines.py via --stub-mm 1.2 --rt-ns 0.1 --bit-rate-gbps 10
+python scripts/si_engines.py touchstone channel.s2p --bit-rate-gbps 10 --max-loss-db 2.2
+python scripts/si_engines.py bridge hl_report.html --engine hyperlynx
+python scripts/selftest_engines.py                            # 数值引擎与桥接自测 35 项（临时目录）
+# 真实叠层 ps 级时延 + 通道仿真（先抓叠层；再 --stackup --simulate）
+python scripts/lc_gateway.py stackup stackup.json            # EDA getStackup → 层厚/εr/铜厚/参考层（mil）
+python scripts/pcb_signal_check.py snap.json --stackup stackup.json --simulate --json si.json
+python scripts/pcb_signal_check.py snap.json --stackup stackup.json --simulate --mtl --json si.json  # v1.8 场解 Zdiff+多攻击线串扰
+python scripts/selftest_timing.py                             # 叠层归一化/过孔/lane 到达时间/通道自测 66 项（临时目录）
+# v1.8 多导体 2D 场解 / IBIS+ngspice / Touchstone TDR / 误差带基准
+python scripts/si_mtl.py single --w-mm 0.254 --h-mm 0.2103 --er 4.4 --t-mm 0.035 --mask-mm 0.02
+python scripts/si_mtl.py pair --w-mm 0.254 --gap-mm 0.254 --h-mm 0.2103 --er 4.4 --length-mm 50 --rt-ps 100
+python scripts/si_mtl.py xtalk --widths 0.254,0.254,0.254 --gaps 0.254,0.254 --victim 1 --h-mm 0.2103 --er 4.4 --length-mm 50 --rt-ps 100
+python scripts/si_ibis.py detect | parse drv.ibs | sim drv.ibs --z0 50 --td-ps 500 --c-load-pf 2 --engine auto
+python scripts/si_ibis.py sim drv.ibs --z0 50 --td-ps 500 --c-load-pf 2 --engine ltspice   # v1.9 第三引擎（-b 批处理 + raw 解析）
+python scripts/si_rf.py detect | s2p channel.s2p --bit-rate-gbps 5 --json rf.json
+python scripts/si_baseline.py check                          # 误差带基准：闭式解/恒等式锚点 6 个
+python scripts/selftest_v18.py                               # v1.8+ 新增模块自测 54 项（ngspice/LTspice 缺失时对应项 SKIP）
 python scripts/lc_gateway.py cycle <pcb_uuid>               # 保存→关闭→重开（之后 DRC 才可信）
 python scripts/lc_gateway.py gerber <zip> <解压目录>
 python scripts/selftest_gateway.py                          # 假网关 40 项自测（不需 EDA；含失败返回、离线 CLI 与输入校验）
 # AD / Cadence / KiCad：IPC-2581（AD 常见 .cvg）或 CSV → 统一快照
 python scripts/pcb_import.py --from ipc2581 <board.cvg> -o snap.json --unit mm
 python scripts/pcb_import.py --from csv ./csv_dir -o snap.json --unit mm
-python scripts/selftest_signal.py                           # 导入+信号预筛+阻抗公式自测（临时目录）
+python scripts/selftest_signal.py                           # 导入+企业级信号审查+阻抗公式自测 69 项（临时目录）
 # 个人习惯记忆（纯标准库，按人隔离）：开工读 show；结束 remember / log
 python scripts/pcb_memory.py show | remember --category routing --level never --rule "…" --evidence "…"
 python scripts/pcb_memory.py project set board=… layers=4 | log --entry "…" | doctor | export/import
@@ -181,18 +218,24 @@ python scripts/selftest_memory.py                           # 记忆系统 37 �
 | ESD | 焊盘 ≤2 mm；主线之前；无 stub；地孔 ≤1 mm | 应用笔记精神（C）；2 mm 为经验（D） |
 | Buck | 输入电容 ≤2 mm；热回路 ≤20–30 mm²；FB 远离 SW ≥3 mm；电感离晶振 ≥3–5 mm | TI AN-1149“最小化热回路”（C）；面积数值为经验（D） |
 | 地 | GND 孔占比 50–75%；换层孔 1 mm 内 GND 孔；地焊盘 1.5 mm 内孔；板边缝合 ≤5 mm | **本项目实测指标（D），非行业标准**；其他为 Ott/工程实践（D） |
-| 差分 | 对内 skew ≤0.25 mm（**应按接口收紧：MIPI <6 mil=0.15 mm**）；换层 ≤2 且成对；不跨分割；对间 ≥3W 或地线 | MIPI 100 Ω±10% 与 RV1126B 指南（A/C）；0.25 mm 为底线（D） |
+| 差分 | 对内 skew 按接口档案（MIPI/USB2/HDMI **2 mil**、PCIe 2.5–5 mil、USB3 ≤5 mil）；0.25 mm 只是底线；换层 ≤2–4 且成对；不跨分割；对间 ≥3W–5W | 接口档案 `scripts/si_profiles.json`（A/C）；详见 13 §6 |
 | 丝印 | 距开窗 ≥0.15 mm（推荐 0.25）；字高 0.6–1.0 mm；线宽 ≥0.10 mm；∩开窗 = 0 | 板厂工艺规范（B），非 IPC 强制 |
 | 阻焊 | 开窗 = 焊盘 + 2×0.025–0.05 mm；坝 ≥0.10 mm（黑/白 ≥0.13）；过孔全盖油 | IPC-7351（A，推荐 0.05–0.075）+ LDI 板厂（B）；坝为板厂（B） |
 | 钢网 | 面积比 ≥0.66、宽厚比 ≥1.5（电铸镍可 ~0.57）；不足只减薄/电铸/改 1:1，内缩更差；TP 不开钢网 | **IPC-7525C（A）** |
 | 拼版 | 工艺边 ≥5 mm；Mark 3 个（Φ1.0 铜 + 1.5 开窗）；定位孔 2 个 | 贴片厂惯例（B/C） |
-| 信号预筛 | 3W 并行间距（边到边 ≥3×max(w)）、换层孔 1 mm 内 GND 回流孔、线宽突变 <1.5× | 3W/1 mm 为 D 级经验；均匀传输线/回流不连续为 A/C（Bogatin 2011 / ISEMC 2010），见 12 | 
-| 阻抗模型 | 微带以 HJ 1980 为基准，IPC-2141 仅 0.1<w/h<2.0；差分两种耦合式须写明选择 | Hammerstad–Jensen 1980 / Ahn 2012 / IPC-2141A（A），见 12 | 
-| 判定 | DRC=0、UNROUTED=0、∩开窗=0、开窗/钢网全匹配、无 P0 | 流程（本技能） |
+| 企业级信号审查 | **按 RT 而非时钟判高速**：TD<20%·RT 免端接；无端接上限≈25.4×RT(ns) mm；NEXT<5% 需 s>2W（微带 3W≈1%）；回流孔按档案 ≤0.5–1 mm（MIPI ≤30 mil）；stub ≤15/10/8 mil；走线距板边 ≥5W；拐角 C≈2w fF 与 RT 比较；锐角禁止 | Bogatin 第三版 §8.9/8.16/7.14、附录 A 102 条 / B 100 条；AMD UG583、TI SPRAAR7/SLAAE45、PCI-SIG CEM、华为/全志/瑞萨指南（A/C/D），详见 13 |
+| 电气时延与 lane skew | 层时延 = √εeff/c（微带/带状线按叠层实算，本板 6.03/7.02 ps/mm）；过孔 = 孔桶 + 焊盘电容加载（1.59 mm 板约 25.7 ps/孔）；MIPI lane-to-clock / data-data ≤0.075 UI（1.5 Gbps=50 ps、1.0=75、2.5=30 ps）；对内 P/N ±2 ps | AMD UG863 Table 1/2（A/C）；Johnson & Graham 过孔电容（C）；Hammerstad-Jensen / Cohn（A）；见 15 |
+| 阻抗模型 | 微带以 HJ 1980 为基准，IPC-2141 仅 0.1<w/h<2.0；差分两种耦合式须写明选择；2D 场解零厚度偏差约 3% | Hammerstad–Jensen 1980 / Ahn 2012 / IPC-2141A（A），见 12、14 §4、15 §3 |
+| G3-lite 与外部引擎 | Z0 2D 场解、频变插损/回损/眼高估算、PDN 目标阻抗 `Ztarget=ΔV/ΔI` 与反谐振、残桩 `f_res=c/(4L√εr)`；HyperLynx / 开源引擎只做 Touchstone/报告桥接，不声称内置 | Bogatin §8/§10/§11；Siemens 官方自动化文档；SI/PI 开源项目 README（A/C），见 14 |
+| 多导体 2D 场解（v1.8） | 有限铜厚/阻焊/多层介质的 2D 准静态场解：微带 Zdiff≈100Ω 示例 101.6Ω（bare, auto）、加 20µm 阻焊 94.9Ω；带状线 εeff=εr 且 FEXT_sat=0（恒等式）；相对 HJ/Cohn 闭式最大偏差 3.86%；场解为 C 级参照模型，不是签核 | Hammerstad-Jensen 1980 / Cohn 1956（C）；Bogatin 第三版 §11、附录 B.74-84；恒等式 A/C；见 16 |
+| 多攻击线串扰（v1.8，`--mtl`） | NEXT_sat=¼(kC+kL)、FEXT_sat=¼\|kL−kC\|，短线上乘 fac=min(1, 2TD/tr)；多攻击线为弱耦合线性最坏叠加（非功率和）；5% 为 D 级参考阈值，无 RT 时只取饱和上限且只 P2 | Bogatin §11/附录 B.84（D 参考）；接口档案 `xtalk_next_max_pct` 可覆盖；见 16 |
+| IBIS 等效 + ngspice/LTspice（v1.8/v1.9） | Ron 由 [Pulldown]/[Pullup] 在 Vcc/2 取 \|V/I\|；RT 由 [Ramp] dV/dt；C_comp/C_pkg/Pin C 无后缀默认 pF；过冲>20% P2、振铃≥3 次 P2、直流高电平<Vih P1；三引擎同网表对照：Vmax 3.44/3.47/3.46 V、t50 689.1/709.1/709.2 ps（内置/ngspice/LTspice）；线性化等效非逐点非线性，未跑 IBIS-AMI；LTspice 免费但闭源（不是开源），只调用本机安装 | IBIS 规范（A）；Bogatin §10–11；见 17 |
+| Touchstone/TDR（v1.8） | 群时延 = −dφ21/dω；TDR 由 S11 半汉宁窗 + 补零 IFFT → 阶跃 ρ → Z(t)=Z0(1+ρ)/(1−ρ)；仅 S11 单端口径，界面定位需实测 TDR | Bogatin §8/§11；scikit-rf 文档（C）；见 17 |
+| 判定 | DRC=0、UNROUTED=0、∩开窗=0、开窗/钢网全匹配、信号审查 P0=0 且 P1 有处置；仿真/实测四道闸闭环 | 流程（本技能）；`not_applicable` 未闭环不得宣称企业级签核通过，见 13 §8 |
 
 ---
 
-## 7. AI 最容易犯的 12 个错
+## 7. AI 最容易犯的 19 个错
 
 1. 电源线和信号线同宽（或全板一个宽度）→ 必须分级。
 2. 报告写“满足 100 Ω”但没算/实算 127.9 Ω → 只写脚本输出，偏差说明约束。
@@ -206,6 +249,13 @@ python scripts/selftest_memory.py                           # 记忆系统 37 �
 10. 擅自改原理图/座子定义 → 红线；只能改布局/布线/封装库丝印/铺铜。
 11. 把经验值（D 级）写成“不符合标准” → 报告要带依据等级（08）；把 IPC-2221 载流公式当现行标准 → 现行是 IPC-2152，2221 只作保守初值。
 12. 不读、不写个人记忆 → 每次会话重复问用户同一条偏好；或反过来让个人习惯压过安全底线（`pcb_memory.py show` 第 0 步必做，优先级 A 级 > never > must > should > D 级）。
+13. **只用“差分等长”代替高速审查** → 漏掉回流断裂、跨分割、串扰定量、端接拓扑、过孔 stub、蛇形自耦合、板边与 PDN；必须用 13 的 14 类判据与四道签核闸。
+14. **声称“内嵌了 HyperLynx”或按网上伪 API 写调用，或把未识别的外部报告当成 PASS** → HyperLynx 闭源需许可且无公开 headless 全板 CLI；开源工具亦不可整包塞入（依赖/许可/成熟度）。正确做法是按 14 用 `si_engines.py` 做内置 G3-lite 数值预仿真，并通过 Touchstone / 报告桥接合并外部引擎结果，未识别输出 `not_applicable`。
+15. **只用线长 mm 判等长/偏斜，不看电气时延 ps** → 同长度不同层、多 1 个过孔就晚约 25 ps；必须 `lc_gateway.py stackup` 抓真实叠层后 `pcb_signal_check.py --stackup --simulate`，输出 lane-to-clock 到达时间表（如 MIPI D0/D2 相对 CLK）与对内电气 skew；无叠层不得写“时序通过”。
+16. **拿零厚度单线模型算差分阻抗/串扰**，或把弱耦合场解的串扰线性叠加说成“功率和/PASS” → 差分对必须成对求解（Zdiff=2·Zodd）；串扰必须按受害线汇总攻击线并写明弱耦合、饱和因子、5% 是 D 级参考；无上升时间只报饱和上限且只 P2；对内互补线不计对外串扰（`--mtl` 已处理）。见 16。
+17. **把 IBIS 线性化等效或 TDR 曲线当成签核/实测**，或声称“已内嵌 HyperLynx/Sigrity 全部功能” → si_ibis 只做 Thevenin 等效 + 无损线（ngspice 版含封装 L），不过冲/振铃/VIH 只是 G3-lite 预判；si_rf 的 TDR 来自 S11 加窗 IFFT，受带宽/窗口影响；误差带只校准模型偏差（si_baseline 6 锚点最大 3.86%）。见 17。
+18. **把可选依赖当作必装、或把未装工具的结果编出来** → numpy/scikit-rf/ngspice/LTspice 都是可选：缺 numpy 走纯 Python（场解网格≤5），缺 skrf 走内置 Touchstone 解析与纯 Python FFT，缺 ngspice/LTspice 用内置行波法并如实标 engine；HyperLynx DRC Free Edition 需用户自行安装后按 17 步骤互校，脚本只列步骤不伪造输出。
+19. **把 LTspice 当开源软件去打包/反编译，或把三引擎一致说成签核通过** → LTspice 是 ADI 的免费闭源软件（许可证禁止再分发），只能调用用户本机已安装的副本（`LTspice.exe -b`），不得塞进 zip；三个引擎算的是同一份线性化等效网表，结果一致只证明“等效电路在三个求解器里一致”，不证明 IBIS 行为级正确，更不能替代 HyperLynx/Sigrity 签核。
 
 ---
 
@@ -227,6 +277,8 @@ python scripts/selftest_memory.py                           # 记忆系统 37 �
 **离线自证**：`python scripts/selftest_gateway.py`（本地假网关 40 项），确认“脚本本身没坏”；它**不能**代替真 EDA 验证——
 真机首次连上先跑 `probe` 核对字段名。
 **自动识别 DRC**：`python scripts/lc_gateway.py drc`（`eda_check run_drc` + `get_unrouted`），只在 `cycle`（保存→关→重开）之后采信。
+**板级 SI（ps 级）**：`lc_gateway.py snapshot snap.json` + `lc_gateway.py stackup stackup.json` → `pcb_signal_check.py snap.json --stackup stackup.json --simulate --json si.json`（lane 到达时间/对内电气偏斜/通道预仿真）；加 `--mtl` 改用多导体 2D 场解 Zdiff 并对近平行候选线做多攻击线 NEXT/FEXT 定量（约 1–2 s/板）。
+若面板显示“未连接”但桥接程序没在跑：重启本机桥接服务（如 `node ~/.workbuddy/easyeda-gateway/bridge.mjs` 或同目录 `start-gateway.bat`），再在 EDA 面板点一次“开启桥接”；`status` 显示 `gateway ONLINE` 才继续。
 
 ```
 ① python scripts/lc_gateway.py probe                # 版本字段核对（换过 EDA 版本必做）

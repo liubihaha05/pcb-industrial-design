@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "version": "1.8.0",
+    "purpose": "误差带基准（golden set）：用独立闭式解/恒等式校准多导体 2D 场解（si_mtl.py）的系统偏差；不是签核值",
+    "units": "z0/zdiff/zcommon: Ω；eeff: 无量纲；next/fext: %",
+    "band_rule": "每个锚点给出 reference（独立来源）与允许带 band_pct（相对 reference 的 [下限, 上限] %）。实测落在带内=PASS，带外=OUT_OF_BAND（说明模型在该几何/网格下偏离基准，不得静默当作通过）",
+    "grade_rule": "reference 的来源分级与全包一致：A=标准/协议，B=板厂能力，C=EDA/原厂应用笔记或经典闭式解，D=经验值；闭式解只能作为 C 级参照，不能反过来宣称场解是 A 级",
+    "current_error_summary": "v1.8.0 实测（auto 网格）：微带 t=0 相对 Hammerstad-Jensen −3.7%；微带 t=35µm +3.9%；带状线相对 Cohn −1.5%（auto）/ −2.4%（fine）；带状线耦合对 FEXT 恒等式 0.000%。有限铜厚+阻焊使 Z0 比零厚度模型低约 4.8%（掩膜 20µm, εr=3.3）"
+  },
+  "anchors": [
+    {
+      "id": "ms_zero_t_hj",
+      "kind": "single",
+      "inputs": {"w_mm": 0.254, "h_mm": 0.2103, "er": 4.4, "t_mm": 0.0, "quality": "auto"},
+      "metric": "z0_ohm",
+      "reference": 64.69,
+      "band_pct": [-8.0, 4.0],
+      "ref_source": "Hammerstad-Jensen 1980 零厚度微带闭式（本包 pcb_calc.z0_hj）",
+      "ref_grade": "C",
+      "note": "校准零厚度极限；v1.8.0 实测 62.32 Ω（−3.7%）"
+    },
+    {
+      "id": "ms_cu35_hj",
+      "kind": "single",
+      "inputs": {"w_mm": 0.254, "h_mm": 0.2103, "er": 4.4, "t_mm": 0.035, "quality": "auto"},
+      "metric": "z0_ohm",
+      "reference": 57.98,
+      "band_pct": [-4.0, 10.0],
+      "ref_source": "Hammerstad-Jensen 1980（Wheeler 铜厚修正，本包 pcb_calc.z0_hj）",
+      "ref_grade": "C",
+      "note": "v1.8.0 实测 60.22 Ω（+3.9%）；场解含有限铜厚与边缘场，闭式含经验修正，+方向偏差为已知系统带"
+    },
+    {
+      "id": "sl_cu35_cohn",
+      "kind": "single",
+      "inputs": {"w_mm": 0.2, "h_mm": 0.4, "er": 4.4, "t_mm": 0.035, "quality": "auto", "mode": "stripline"},
+      "metric": "z0_ohm",
+      "reference": 38.92,
+      "band_pct": [-6.0, 8.0],
+      "ref_source": "Cohn 1956 / IPC-2141A 带状线闭式（本包 pcb_calc.z0_stripline）；h_mm 为上下参考面总间距 b",
+      "ref_grade": "C",
+      "note": "v1.8.0 实测 39.50 Ω（+1.5%）"
+    },
+    {
+      "id": "sl_zero_t_cohn",
+      "kind": "single",
+      "inputs": {"w_mm": 0.2, "h_mm": 0.4, "er": 4.4, "t_mm": 0.0, "quality": "auto", "mode": "stripline"},
+      "metric": "z0_ohm",
+      "reference": 44.57,
+      "band_pct": [-8.0, 6.0],
+      "ref_source": "Cohn 1956 / IPC-2141A 带状线闭式零厚度（pcb_calc.z0_stripline）",
+      "ref_grade": "C",
+      "note": "校准带状线零厚度极限"
+    },
+    {
+      "id": "sl_pair_fext_zero",
+      "kind": "pair",
+      "inputs": {"w_mm": 0.2, "gap_mm": 0.2, "h_mm": 0.4, "er": 4.4, "t_mm": 0.035, "quality": "auto", "mode": "stripline"},
+      "metric": "fext_sat_pct",
+      "reference": 0.0,
+      "abs_tol": 0.05,
+      "ref_source": "均匀介质带状线恒等式：kC = kL ⇒ FEXT_sat = ¼|kL−kC| = 0（Bogatin 第三版 §11 / 附录 B.78-84）",
+      "ref_grade": "A/C",
+      "note": "自检点：若场解/特征分解块有 bug，此值会显著非零（v1.8.0 实测 0.000%）"
+    },
+    {
+      "id": "ms_pair_eeff_odd_le_even",
+      "kind": "pair_identity",
+      "inputs": {"w_mm": 0.254, "gap_mm": 0.254, "h_mm": 0.2103, "er": 4.4, "t_mm": 0.035, "quality": "auto"},
+      "metric": "eeff_even-eeff_odd",
+      "reference_gt": 0.0,
+      "ref_source": "微带奇模场更多进入空气 ⇒ εeff,odd < εeff,even（物理约束）",
+      "ref_grade": "A/C",
+      "note": "v1.8.0 实测 3.421 vs 2.733（差 +0.688）"
+    }
+  ],
+  "external_evidence": [
+    {
+      "id": "rv1126bj_mipi_csi_lane_clk",
+      "what": "用户板 RV1126BJ MIPI_CSI_RX0（1.5 Gbps，限 0.075 UI=50 ps）lane-to-clock 相对到达时间",
+      "hyperlynx": "D0 晚约 56 ps、D2 晚约 70 ps（用户 2026-12 HyperLynx 检查反馈）",
+      "our_value": "si_timing v1.7.0 实测 D0 +56.28 ps、D2 +70.20 ps（live_si_v170.json timing_sim.lane_groups）",
+      "status": "历史实测对齐（对用户特定快照，包内不含该快照，不可复现；仅作方法可信度佐证，不作自动化锚点）"
+    },
+    {
+      "id": "hyperlynx_drc_free_edition",
+      "what": "HyperLynx DRC Free Edition 同规则互校",
+      "status": "v1.8.0 文档给出安装/导出/人工比对步骤（references/17）；本机未安装，包内不伪造其输出"
+    }
+  ]
+}

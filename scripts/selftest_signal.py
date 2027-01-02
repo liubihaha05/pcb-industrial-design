@@ -165,6 +165,108 @@ def main():
         check("适用范围" in out, "zdiff 输出带适用范围提醒")
         rc, _, _ = run(CALC, "z0", "0", "8.283", "4.4")
         check(rc != 0, "非法几何返回非 0")
+
+        print("[6] 企业级审查：时序判据与 Bogatin 串扰定量表")
+        sys.path.insert(0, HERE)
+        import pcb_signal_check as ent
+        tb = ent.timing_budget(clock_mhz=100, length_mm=50)
+        check(abs(tb["rise_time_ns"] - 1.0) < 1e-9, "100MHz → RT≈1ns（Bogatin 附录 B.1）")
+        check(abs(tb["bandwidth_mhz"] - 350.0) < 1e-6, "BW=0.35/RT=350MHz（B.3）")
+        check(abs(tb["front_space_mm"] - 152.4) < 0.01, "前沿空间延伸=6 in/ns×RT=152.4mm（B.32）")
+        check(abs(tb["max_unterminated_mm"] - 25.4) < 0.01, "无端接最大长度=RT(in)=25.4mm（式 8.13）")
+        check(abs(tb["next_saturation_mm"] - 76.2) < 0.01, "NEXT 饱和长度=前沿一半=76.2mm（§10.20）")
+        check(tb["need_termination"] and abs(tb["td_over_rt"] - 0.335) < 0.01, "TD/RT>20% 判需端接（§8.9）")
+        check(ent.timing_budget()["status"] == "not_applicable", "无 RT/时钟时诚实 not_applicable")
+        check([ent.estimate_crosstalk(x, "microstrip", 100, 1000)[0] for x in (1, 2, 3)] == [5.0, 2.0, 1.0],
+              "50Ω 微带 NEXT 表 5%/2%/1%（B.74-76）")
+        check([ent.estimate_crosstalk(x, "stripline", 100, 1000)[0] for x in (1, 2, 3)] == [6.0, 2.0, 0.5],
+              "50Ω 带状线 NEXT 表 6%/2%/0.5%（B.77-79）")
+        check(abs(ent.estimate_crosstalk(1, "microstrip", 1000, 1000)[1] - 4.0) < 1e-6,
+              "微带 FEXT=4%×TD/RT（B.80）")
+        check(ent.estimate_crosstalk(1, "stripline", 1000, 1000)[1] == 0.0, "带状线 FEXT≈0（B.83）")
+
+        print("[7] 企业级审查：接口档案与 CLI 新参数")
+        profs, rules = ent.load_profiles()
+        check(len(profs) >= 10, "接口档案库 >=10 个（实得 %d）" % len(profs))
+        check(ent.infer_profile("MIPI_CSI_D0_P", rules) == "mipi_csi", "MIPI CSI 自动匹配档案")
+        check(ent.infer_profile("HDMI_TX2_P", rules) == "hdmi", "HDMI 自动匹配档案")
+        check(ent.infer_profile("GPIO_LED", rules) == "generic_hs", "未知接口落入 generic_hs（不得当通过）")
+
+        ent_snap = {
+            "lines": [
+                {"x1": 0, "y1": 0, "x2": 1000, "y2": 0, "w": 10, "net": "MIPI_CSI_D0_P", "layer": "TOP"},
+                {"x1": 0, "y1": 20, "x2": 1000, "y2": 20, "w": 10, "net": "MIPI_CSI_D0_N", "layer": "TOP"},
+                {"x1": 1000, "y1": 0, "x2": 1000, "y2": 2000, "w": 10, "net": "MIPI_CSI_D0_P", "layer": "TOP"},
+                {"x1": 1000, "y1": 20, "x2": 1200, "y2": 20, "w": 5, "net": "MIPI_CSI_D0_N", "layer": "TOP"},
+            ],
+            "vias": [{"x": 500, "y": 0, "d": 24, "h": 12, "net": "MIPI_CSI_D0_P"},
+                     {"x": 500, "y": 20, "d": 24, "h": 12, "net": "MIPI_CSI_D0_N"}],
+            "pads": [], "comps": [],
+        }
+        ep = os.path.join(tmp, "ent.json")
+        open(ep, "w", encoding="utf-8").write(json.dumps(ent_snap))
+        sp = os.path.join(tmp, "splits.json")
+        open(sp, "w", encoding="utf-8").write(json.dumps([{"x1": 300, "y1": -100, "x2": 300, "y2": 100, "layer": "L2"}]))
+        ol = os.path.join(tmp, "outline.json")
+        open(ol, "w", encoding="utf-8").write(json.dumps([{"x": -10, "y": -10}, {"x": 2000, "y": -10},
+                                                         {"x": 2000, "y": 3000}, {"x": -10, "y": 3000}]))
+        st = os.path.join(tmp, "stackup.json")
+        open(st, "w", encoding="utf-8").write(json.dumps(
+            {"board_thickness_mm": 1.6, "signal_layers": {"MIPI_CSI_D0_P": 0.2, "MIPI_CSI_D0_N": 0.2}}))
+        ejson = os.path.join(tmp, "ent_si.json")
+        rc, out, err = run(SI, ep, "--profile", "mipi_csi", "--rise-time-ns", "0.5",
+                           "--splits", sp, "--outline", ol, "--stackup", st, "--json", ejson)
+        check(rc == 0 and os.path.isfile(ejson), "企业级 CLI 全参数跑通")
+        em = json.load(open(ejson, encoding="utf-8"))
+        codes = [f["code"] for f in em["findings"]]
+        for c in ("PLANE_SPLIT", "RETURN_VIA", "VIA_STUB", "DIFF_SKEW", "IMPEDANCE_STEP", "EDGE_CLEARANCE"):
+            check(c in codes, "检出 %s" % c)
+        check(em["gate_decision"]["status"] == "BLOCK" and em["gate_decision"]["p0"] >= 4,
+              "P0 缺陷触发 BLOCK 门禁")
+        check(len(em["signoff_gates"]) == 4, "四道签核闸完整列出")
+        check(any("termination_topology" in n for n in em["not_applicable"]),
+              "缺端接/BOM 时不臆造端接合规")
+        check(any("pdn_target_impedance" in n for n in em["not_applicable"]),
+              "缺电流/纹波时不臆造 PDN 目标阻抗")
+        check(em["diff_pair"]["detail"][0]["profile"] == "mipi_csi", "差分对关联接口档案")
+        check(em["diff_pair"]["detail"][0]["limit_mil"] == 2.0, "MIPI profile 收紧对内 skew 至 2 mil")
+        check(em["via_enterprise"]["return_via_max_mm"] < 0.8, "MIPI 回流孔距离按 profile 收紧至 30 mil")
+        rc, out, _ = run(SI, ep, "--profile", "no_such_profile")
+        check(rc == 2, "非法 --profile 返回 2")
+        rc, out, _ = run(SI, ep, "--rise-time-ns", "-1")
+        check(rc == 2, "非法 --rise-time-ns 返回 2")
+        rc, out, _ = run(SI, ep, "--clock-mhz", "100", "--json", os.path.join(tmp, "clk.json"))
+        check(rc == 0 and "100MHz" not in out and "RT=1.000 ns" in out, "仅给时钟频率时按 RT≈0.1/f 推导")
+
+        print("[8] 企业级审查：蛇形/锐角/支线/过孔对称/长度上限")
+        ed = {
+            "lines": [
+                {"x1": 0, "y1": 0, "x2": 2000, "y2": 0, "w": 10, "net": "HDMI_TX0_P", "layer": "TOP"},
+                {"x1": 2000, "y1": 0, "x2": 2000, "y2": 20, "w": 10, "net": "HDMI_TX0_P", "layer": "TOP"},
+                {"x1": 2000, "y1": 20, "x2": 0, "y2": 20, "w": 10, "net": "HDMI_TX0_P", "layer": "TOP"},
+                {"x1": 0, "y1": 20, "x2": 0, "y2": 0, "w": 10, "net": "HDMI_TX0_P", "layer": "TOP"},
+                {"x1": 0, "y1": 300, "x2": 500, "y2": 300, "w": 10, "net": "HDMI_TX0_N", "layer": "TOP"},
+                {"x1": 500, "y1": 300, "x2": 100, "y2": 290, "w": 10, "net": "HDMI_TX0_N", "layer": "TOP"},
+                {"x1": 400, "y1": 0, "x2": 400, "y2": 1000, "w": 10, "net": "HDMI_TX1_P", "layer": "TOP"},
+                {"x1": 400, "y1": 1000, "x2": 900, "y2": 1000, "w": 10, "net": "HDMI_TX1_P", "layer": "TOP"},
+                {"x1": 0, "y1": 500, "x2": 1000, "y2": 500, "w": 10, "net": "HDMI_TX1_P", "layer": "TOP"},
+                {"x1": 1000, "y1": 500, "x2": 2000, "y2": 500, "w": 10, "net": "HDMI_TX1_P", "layer": "TOP"},
+                {"x1": 1000, "y1": 500, "x2": 1000, "y2": 1100, "w": 10, "net": "HDMI_TX1_P", "layer": "TOP"},
+            ],
+            "vias": [{"x": 100, "y": 0, "d": 24, "h": 12, "net": "HDMI_TX0_P"},
+                     {"x": 100, "y": 300, "d": 24, "h": 12, "net": "HDMI_TX0_N"},
+                     {"x": 200, "y": 300, "d": 24, "h": 12, "net": "HDMI_TX0_N"}],
+            "pads": [], "comps": [],
+        }
+        em2 = ent.analyze(ed, profile="hdmi", rt_ns=0.2)
+        c2 = [f["code"] for f in em2["findings"]]
+        check(em2["serpentine"]["count"] >= 1, "检出蛇形折返自耦合")
+        check(em2["corners"]["right_angle_count"] >= 1, "检出 90° 拐角")
+        check(em2["branch_stub"]["count"] >= 1, "检出长支线/T 分支")
+        check("DIFF_VIA_ASYM" in c2, "检出差分对过孔数不对称")
+        check("DIFF_MAX_LEN" in c2, "HDMI 超 63.5mm 长度上限触发 P0")
+        check("ACUTE_CORNER" in c2, "检出锐角走线")
+        check(em2["gate_decision"]["status"] == "BLOCK", "多项 P0 维持 BLOCK")
     finally:
         import shutil
         shutil.rmtree(tmp, ignore_errors=True)

@@ -1,0 +1,373 @@
+{
+  "_meta": {
+    "version": "1.9.0",
+    "purpose": "企业级高速/普通信号线审查档案；数值均注明来源与适用范围，控制器原厂 Design Guide 优先覆盖本表",
+    "source_governance": "A=国际标准/协议；B=板厂能力；C=芯片/EDA 原厂应用笔记；D=经验法则。禁止把 D 级经验升格为强制门禁",
+    "units": "mil（距离/线宽）、mm（长度上限）、ps（偏斜）、Ω（阻抗）、dB（损耗）、%（串扰相对受害线摆幅）",
+    "xtalk_defaults": {
+      "next_max_pct": 5.0,
+      "fext_max_pct": 5.0,
+      "override_keys": ["xtalk_next_max_pct", "xtalk_fext_max_pct"],
+      "basis": "D 级参考阈值：Bogatin 第三版附录 B.84 给出的 50Ω 总线 NEXT<5% 需 s>2W 的常用预算；弱耦合场解线性叠加，只作提示不作强制门禁；接口原厂另有规定时以原厂为准"
+    }
+  },
+  "profiles": {
+    "mipi_csi": {
+      "name": "MIPI CSI-2 / D-PHY",
+      "basis": "A/C",
+      "sources": [
+        "AMD UG583 Table 1 (MIPI D-PHY)",
+        "华为 Atlas 200I A2 MIPI-CSI 硬件指南",
+        "瑞萨 RZ/G2L PCB Design Guidelines",
+        "立创泰山派 RK3566 硬件手册",
+        "AMD UG863 Table 1/2：clock-data / data-data skew ≤ 0.075 UI（1.5 Gbps ±50 ps）"
+      ],
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 2,
+      "skew_intra_ps": 2,
+      "skew_inter_mil": 30,
+      "max_len_mm": 152.4,
+      "via_max": 4,
+      "return_via_max_mil": 30,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 4.0,
+      "other_gap_mil": 20,
+      "pair_to_pair_mil": 60,
+      "stub_max_mil": 15,
+      "esd_max_mil": 500,
+      "loss_max_db": 2.2,
+      "loss_freq_ghz": 1.25,
+      "notes": "UG583 给 95±10%、≤10 inch、P/N ±2 ps、对间 5W/6W、>4 inch 需 CTLE；华为/立创给 100±10%、≤6 inch、对内 2 mil、对间 skew ≤30/36 mil、伴随地孔 ≤30 mil。冲突时以控制器原厂为准。 lane-to-clock / data-to-data ≤ 0.075 UI（UG863；1.5 Gbps=50 ps、1.0 Gbps=75 ps、2.5 Gbps=30 ps），按 --stackup 电气时延判定。",
+      "bit_rate_gbps": 1.5,
+      "lane_skew_ui": 0.075
+    },
+    "mipi_dsi": {
+      "name": "MIPI DSI / D-PHY",
+      "basis": "A/C",
+      "sources": [
+        "华为 Atlas 200I A2 MIPI-DSI 硬件指南",
+        "全志 A733 PCB CheckLists #5",
+        "立创泰山派 RK3566 硬件手册",
+        "AMD UG863 Table 1/2：clock-data / data-data skew ≤ 0.075 UI（1.5 Gbps ±50 ps）"
+      ],
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 2,
+      "skew_intra_ps": 2,
+      "skew_inter_mil": 30,
+      "max_len_mm": 152.4,
+      "via_max": 4,
+      "return_via_max_mil": 30,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 4.0,
+      "other_gap_mil": 20,
+      "pair_to_pair_mil": 60,
+      "stub_max_mil": 15,
+      "esd_max_mil": 500,
+      "loss_max_db": 1.2,
+      "loss_freq_ghz": 1.25,
+      "notes": "全志 A733 给对内 <10 mil、对间 <160 mil(1080P)、过孔 ≤2、伴随地孔；华为/立创更严（对内 2 mil、对间 30/36 mil）。审查默认取严值。 lane-to-clock / data-to-data ≤ 0.075 UI（UG863；1.5 Gbps=50 ps），按 --stackup 电气时延判定。",
+      "bit_rate_gbps": 1.5,
+      "lane_skew_ui": 0.075
+    },
+    "usb2": {
+      "name": "USB 2.0 HS (480 Mbps)",
+      "basis": "A/C",
+      "sources": [
+        "瑞萨 RZ/G2L PCB Guidelines §2",
+        "华为 Atlas 200I A2 USB2.0 指南",
+        "全志 F102 PCB CheckLists #1"
+      ],
+      "diff_z": 90,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 2,
+      "skew_intra_ps": 10,
+      "max_len_mm": 177.8,
+      "via_max": 2,
+      "return_via_max_mil": 39.37,
+      "return_via_min_count": 1,
+      "pair_gap_factor": 3.0,
+      "other_gap_mil": 10,
+      "pair_to_pair_mil": 30,
+      "stub_max_mil": 50,
+      "notes": "瑞萨/华为 90±10%，对内对称、45° 拐角、连续地参考、换层加回流地孔；全志总长 <6000 mil、DP/DM 误差 <50 mil、过孔 ≤2。默认取严值 2 mil。",
+      "bit_rate_gbps": 0.48
+    },
+    "usb3": {
+      "name": "USB 3.x SuperSpeed (5/10/20 Gbps)",
+      "basis": "A/C",
+      "sources": [
+        "USB-IF 规范",
+        "TI SPRAAR7",
+        "Altium 差分对文档 (Lee Ritchey)"
+      ],
+      "diff_z": 90,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 5,
+      "skew_intra_ps": 5,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 20,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 5.0,
+      "other_gap_mil": 30,
+      "pair_to_pair_mil": 50,
+      "stub_max_mil": 15,
+      "ac_coupling": true,
+      "notes": "TX/RX 分离、对间 5W、靠近时钟/周期信号隔离 ≥50 mil (TI SPRAAR7)、AC 耦合靠 TX 端；对内等长常取 ≤5–10 mil。",
+      "bit_rate_gbps": 5.0
+    },
+    "pcie_g4": {
+      "name": "PCIe Gen4 (16 GT/s)",
+      "basis": "A/C",
+      "sources": [
+        "PCI-SIG CEM 4.0/5.0",
+        "TI SLAAE45",
+        "Intel UG-20298"
+      ],
+      "diff_z": 85,
+      "diff_z_range": [
+        72.5,
+        97.5
+      ],
+      "diff_z_tol_pct": 7,
+      "skew_intra_mil": 2.5,
+      "skew_intra_ps": 4,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 20,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 5.0,
+      "other_gap_mil": 30,
+      "pair_to_pair_mil": 50,
+      "stub_max_mil": 15,
+      "ac_coupling": true,
+      "channel_loss_db": 28,
+      "channel_loss_freq_ghz": 8,
+      "board_loss_db": 13.5,
+      "notes": "CEM 绝对范围 72.5–97.5 Ω（含制造公差）；对内 skew 扩卡 ≤2.5 mil/主板 ≤5 mil；AC 176–265 nF 放 TX 端；28 dB 是整通道预算，主板仅约 13.5 dB。",
+      "bit_rate_gbps": 16.0
+    },
+    "pcie_g5": {
+      "name": "PCIe Gen5 (32 GT/s)",
+      "basis": "A/C",
+      "sources": [
+        "PCI-SIG CEM 5.0",
+        "Intel UG-20298",
+        "TI SLAAE45"
+      ],
+      "diff_z": 85,
+      "diff_z_range": [
+        72.5,
+        97.5
+      ],
+      "diff_z_tol_pct": 5,
+      "skew_intra_mil": 2.5,
+      "skew_intra_ps": 3,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 20,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 5.0,
+      "other_gap_mil": 30,
+      "pair_to_pair_mil": 50,
+      "stub_max_mil": 10,
+      "ac_coupling": true,
+      "channel_loss_db": 36,
+      "channel_loss_freq_ghz": 16,
+      "board_loss_db": 16,
+      "notes": "过孔残桩 >10 mil 须背钻；阻抗公差建议 ±5%；36 dB 整通道预算中主板仅约 16 dB，需扣封装/连接器/扩展卡。",
+      "bit_rate_gbps": 32.0
+    },
+    "hdmi": {
+      "name": "HDMI TMDS (6 Gbps/ch)",
+      "basis": "A/C",
+      "sources": [
+        "华为 Atlas 200I A2 HDMI 指南",
+        "TI SPRAAR7"
+      ],
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 2,
+      "skew_intra_ps": 3,
+      "skew_inter_mil": 25,
+      "max_len_mm": 63.5,
+      "via_max": 2,
+      "return_via_max_mil": 20,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 4.0,
+      "other_gap_mil": 20,
+      "pair_to_pair_mil": 60,
+      "stub_max_mil": 15,
+      "esd_max_mil": 500,
+      "notes": "FR4 约 0.76 dB/inch@3GHz，故长度 <2.5 inch；换层加回流地孔，ESD 靠近接口，连接器焊盘做反焊盘优化。",
+      "bit_rate_gbps": 3.4
+    },
+    "ddr4": {
+      "name": "DDR4 并行总线",
+      "basis": "A/C",
+      "sources": [
+        "JEDEC JESD79-4",
+        "TI SPRAD66A (LPDDR4)",
+        "控制器原厂 Design Guide"
+      ],
+      "single_z": 50,
+      "single_z_tol_pct": 10,
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 4,
+      "skew_inter_mil": 118,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 20,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 3.0,
+      "other_gap_mil": 15,
+      "stub_max_mil": 20,
+      "notes": "DQ 字节内等长常取 ±3 mm（~118 mil），DQS 对内 ≤4 mil；所有 DDR 信号紧邻完整 VSS 参考面，禁止跨分割，去耦与地址/命令按 Fly-by 拓扑。",
+      "bit_rate_gbps": 3.2
+    },
+    "ddr5": {
+      "name": "DDR5 / LPDDR5 并行总线",
+      "basis": "A/C",
+      "sources": [
+        "JEDEC JESD79-5 / JESD209-5",
+        "JESD305-R8-RCA",
+        "TI SPRAD66A",
+        "Intel/AMD 控制器指南"
+      ],
+      "single_z": 40,
+      "single_z_tol_pct": 7,
+      "diff_z": 85,
+      "diff_z_tol_pct": 5,
+      "skew_intra_mil": 2,
+      "skew_inter_mil": 5,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 20,
+      "return_via_min_count": 2,
+      "pair_gap_factor": 3.0,
+      "other_gap_mil": 15,
+      "stub_max_mil": 8,
+      "notes": "DQ/CA 40–45 Ω、DQS/CLK 75–85 Ω（DIMM 样板亦有 68±5%）；字节内 DQ-DQS 常 ≤5 mil、CA ±15 ps；tDS/tDH 极紧，必须按控制器指南与仿真签核。",
+      "bit_rate_gbps": 6.4
+    },
+    "lvds": {
+      "name": "LVDS",
+      "basis": "A/C",
+      "sources": [
+        "全志 F102/A733 PCB CheckLists",
+        "TI SPRAAR7"
+      ],
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 2,
+      "skew_inter_mil": 20,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 39.37,
+      "return_via_min_count": 1,
+      "pair_gap_factor": 3.0,
+      "other_gap_mil": 10,
+      "pair_to_pair_mil": 30,
+      "stub_max_mil": 15,
+      "notes": "全志 1080P：对内 <10 mil、对间 <180 mil；720P：对内 <20 mil、对间 <450 mil；低摆幅建议从严取 2 mil。",
+      "bit_rate_gbps": 1.0
+    },
+    "generic_hs": {
+      "name": "通用高速信号（未知协议）",
+      "basis": "D",
+      "sources": [
+        "Eric Bogatin《信号完整性与电源完整性分析》第三版 附录 A/B",
+        "IPC-2221 / IPC-2141A"
+      ],
+      "single_z": 50,
+      "single_z_tol_pct": 10,
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 5,
+      "skew_intra_ps": 10,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 39.37,
+      "return_via_min_count": 1,
+      "pair_gap_factor": 3.0,
+      "other_gap_mil": 15,
+      "stub_max_mil": 15,
+      "notes": "未知接口不得当作“通过”：必须补全协议、上升时间、叠层与目标阻抗后复核。"
+    },
+    "eth_mdi": {
+      "name": "百兆/千兆以太网 MDI 差分对（FEPHY_RX/TX 等）",
+      "basis": "C/D",
+      "sources": [
+        "IEEE 802.3 100BASE-TX/1000BASE-T（不规定 PCB skew 数值）",
+        "PHY 厂商 layout guideline 常用“对内等长/对称”要求",
+        "HyperLynx 时序对照：163 ps 被判需整改"
+      ],
+      "diff_z": 100,
+      "diff_z_tol_pct": 10,
+      "skew_intra_mil": 20,
+      "skew_intra_ps": 50,
+      "max_len_mm": null,
+      "via_max": 2,
+      "return_via_max_mil": 39.37,
+      "return_via_min_count": 1,
+      "pair_gap_factor": 3.0,
+      "other_gap_mil": 15,
+      "stub_max_mil": 15,
+      "bit_rate_gbps": 0.125,
+      "notes": "D 级工程预筛值（非 IEEE 强制）：对内电气时延差 ≤50 ps，P/N 过孔数应相同；最终以 PHY 厂商 Design Guide 与 TDR 实测为准。"
+    }
+  },
+  "net_rules": [
+    {
+      "match": "^FEPHY_(RX|TX)_|^ETH.*_(RX|TX)_[PN]$|^MDI",
+      "profile": "eth_mdi"
+    },
+    {
+      "match": "^MIPI.*(CSI|CAM)",
+      "profile": "mipi_csi"
+    },
+    {
+      "match": "^MIPI.*(DSI|LCD|DISP)",
+      "profile": "mipi_dsi"
+    },
+    {
+      "match": "^USB2|USB_D[PM]|USB_.*(D\\+|D-|DP|DM)",
+      "profile": "usb2"
+    },
+    {
+      "match": "^USB3|USB_.*(TX|RX)[+-]|USB_SS",
+      "profile": "usb3"
+    },
+    {
+      "match": "^PCIE.*(G4|GEN4)",
+      "profile": "pcie_g4"
+    },
+    {
+      "match": "^PCIE.*(G5|GEN5)",
+      "profile": "pcie_g5"
+    },
+    {
+      "match": "^PCIE",
+      "profile": "pcie_g4"
+    },
+    {
+      "match": "^HDMI",
+      "profile": "hdmi"
+    },
+    {
+      "match": "^(DDR5|LPDDR5)",
+      "profile": "ddr5"
+    },
+    {
+      "match": "^(DDR4|LPDDR4|DDR3)",
+      "profile": "ddr4"
+    },
+    {
+      "match": "^LVDS",
+      "profile": "lvds"
+    }
+  ]
+}

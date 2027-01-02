@@ -5,6 +5,7 @@ PROFILE.md
 review-log.md
 *_habits*.json
 *_snapshot.json
+*_check*.json
 
 # Python 缓存 / 虚拟环境
 __pycache__/
@@ -22,4 +23,26 @@ Thumbs.db
 *.swp
 *~
 
-# 说明：examples/ 下的 Gerber、钻孔、工程包与核验 JSON 是参赛案例证据，必须入库，不做忽略
+# EDA 工程、Gerber、钻孔与生产文件（属于具体项目，不属于本技能包）
+*.eprj
+*.eprj2
+*.epro
+*.miora
+*.GTL
+*.GBL
+*.G1
+*.G2
+*.GTS
+*.GBS
+*.GTP
+*.GTO
+*.GBO
+*.GKO
+*.DRL
+*.drl
+*.zip
+*.skill
+
+# 打包产物
+dist/
+SHA256SUMS.txt

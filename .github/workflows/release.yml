@@ -31,24 +31,21 @@ jobs:
           python scripts/selftest_gateway.py
           python scripts/selftest_memory.py
           python scripts/selftest_signal.py
+          python scripts/selftest_engines.py
+          python scripts/selftest_timing.py
+          python scripts/selftest_v18.py
 
       - name: Build release assets
         run: python scripts/package.py --out-dir dist
 
-      - name: Create or update GitHub Release
+      - name: Create GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           TAG="${GITHUB_REF_NAME}"
-          ASSETS=(
-            "dist/pcb-industrial-design-${TAG#v}.zip"
-            "dist/pcb-industrial-design-${TAG#v}.skill"
-            "dist/SHA256SUMS.txt"
-          )
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "${ASSETS[@]}" --clobber
-          else
-            gh release create "$TAG" "${ASSETS[@]}" \
-              --title "pcb-industrial-design ${TAG}" \
-              --generate-notes
-          fi
+          gh release create "$TAG" \
+            "dist/pcb-industrial-design-${TAG#v}.zip" \
+            "dist/pcb-industrial-design-${TAG#v}.skill" \
+            "dist/SHA256SUMS.txt" \
+            --title "pcb-industrial-design ${TAG}" \
+            --generate-notes

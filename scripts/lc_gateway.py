@@ -18,6 +18,8 @@
   python lc_gateway.py rebuild                    # rebuildAllCopperRegions
   python lc_gateway.py gerber <zip路径> [解压目录]  # 导出 Gerber 并可选解压
   python lc_gateway.py snapshot out.json          # 导出 lines/vias/pads/comps 快照（供 pcb_audit.py）
+  python lc_gateway.py stackup stackup.json       # 导出真实叠层（getStackup，供 pcb_signal_check.py --stackup 做 ps 级时延/通道仿真）
+  # 完整板级 SI：python pcb_signal_check.py snap.json --stackup stackup.json --simulate --json si.json
 
 作为模块：
   import lc_gateway as gw
@@ -287,7 +289,7 @@ return JSON.stringify(out);
 
 
 # ---------------------------------------------------------------- CLI
-GATEWAY_CMDS = ('tools', 'probe', 'js', 'call', 'drc', 'cycle', 'rebuild', 'gerber', 'snapshot')
+GATEWAY_CMDS = ('tools', 'probe', 'js', 'call', 'drc', 'cycle', 'rebuild', 'gerber', 'snapshot', 'stackup')
 OFFLINE_HINT = ('请先打开嘉立创 EDA 专业版并停在 PCB 页面，点顶部菜单 '
                 'Run API Gateway → 开启桥接...（"设置..." 可看端口/令牌）后重试。')
 
@@ -355,6 +357,24 @@ def _dispatch(cmd, argv):
         with open(argv[2], 'w', encoding='utf-8') as f:
             json.dump(snap, f, ensure_ascii=False)
         print('snapshot ->', argv[2], {k: len(v) for k, v in snap.items()})
+    elif cmd == 'stackup':
+        raw = stackup()
+        if isinstance(raw, str) and raw.startswith('ERR:'):
+            print('stackup 读取失败:', raw, file=sys.stderr)
+            return 1
+        try:
+            data = json.loads(raw) if isinstance(raw, str) else raw
+        except Exception as e:
+            print('stackup 返回不是 JSON:', str(raw)[:300], e, file=sys.stderr)
+            return 1
+        out = argv[2] if len(argv) > 2 else None
+        if out:
+            with open(out, 'w', encoding='utf-8') as f:
+                json.dump(data, f, ensure_ascii=False, indent=1)
+            print('stackup ->', out, {'layers': len(data.get('layers') or []),
+                                      'total': data.get('totalThickness'), 'unit': data.get('unit')})
+        else:
+            print(json.dumps(data, ensure_ascii=False)[:2000])
     return 0
 
 

@@ -1,7 +1,8 @@
-# 12 · 阻抗公式与信号线稳定性检测机制（v1.4.0 升级）
+# 12 · 阻抗公式与信号线检测机制（v1.5.0 升级）
 
-> 本手册给出新增 `pcb_calc.py compare/stripline` 与 `pcb_signal_check.py` 的理论依据、适用边界、
-> 与开源工具/论文的对照。核心纪律不变：**没有当场命令输出就不下结论；没有数据就写 `not_applicable`**。
+> 本手册给出 `pcb_calc.py compare/stripline` 与 `pcb_signal_check.py` 的公式依据、适用边界、
+> 与开源工具/论文的对照。**完整 14 类企业级信号线审查判据、Bogatin 附录 A/B 落地映射、接口规范表与四道签核闸见 `13-enterprise-si-review.md`**。
+> 核心纪律不变：**没有当场命令输出就不下结论；没有数据就写 `not_applicable`**。
 
 ---
 
@@ -39,22 +40,29 @@ python scripts/pcb_calc.py stripline 6 16 3.66 --t 1.378 --target 50
 
 ---
 
-## 3. `pcb_signal_check.py` 几何预筛五项
+## 3. `pcb_signal_check.py` 企业级审查（14 类，v1.5.0 重构）
 
-| 检测项 | 判据（默认） | 依据等级与出处 | 边界 |
-|---|---|---|---|
-| 长距离并行串扰 | 同层异网近平行（夹角 ≤5°）、边到边间距 < 3×max(w1,w2)、重叠 ≥5 mm | **D 级** 3W 经验规则；理论 NISTIR 5015（Hill/Cavcey/Johnk，50 MHz–5 GHz 实测验证）、Hall–Heck 耦合线理论 | 微带 FEXT 显著，带状线 FEXT 趋零；3W 只筛风险，不作“合格/不合格” |
-| 线宽突变 / 阻抗不连续 | 同网同层端点相接、宽度比 ≥1.5 且窄段长 >3×窄宽 | **A/C 级** 原则：Bogatin 2011《Essential Principles of Signal Integrity》“所有互连尽量均匀、不连续尽可能短” | 不计算反射系数或 TDR，需场求解/仿真 |
-| 差分对宽度/长度一致性 | 命名 `_P/_N`、`_DP/_DN`、`+/-`、`_POS/_NEG` 自动配对；skew 默认 6 mil（0.152 mm） | **接口规范** 示例：MIPI 对内 skew <0.152 mm（RV1126B 指南）；其他接口按协议改 `--skew-mil` | 仅按线段总长估算，不含蛇形绕线实际延迟、过孔与介质差异 |
-| 高速网换层回流孔 | 高速网过孔 1 mm 内是否有 GND 过孔 | **D 级** 经验；Ciccomancini Scogna & Bogatin, IEEE ISEMC 2010（DOI 10.1109/ISEMC.2010.5711237）实测+3D 全波：回流不连续显著影响单端地弹，差分可大幅降低，接地过孔主要降共模噪声 | 只查“有没有 GND 孔”，不重建参考平面电流；无 GND 孔记录时输出 `not_applicable` |
-| 跨分割 / 过孔 stub / 板边间距 | 需要平面多边形、叠层/背钻、板框 | 缺数据直接 `not_applicable` | 借鉴 `mfgs-us/pcb-dfm`：缺叠层/阻抗/背钻时诚实标注，不臆造 |
+v1.4.0 的 5 项几何预筛已升级为 **14 类企业级审查**，完整判据表、公式与出处见 `13-enterprise-si-review.md` §3–§5。
+旧 JSON 键（`crosstalk_3w` / `width_discontinuity` / `diff_pair` / `return_via` / `not_applicable`）全部保留兼容。
 
-**关于 stub 与过孔**：Bogatin 指出过孔呈容性，减小捕获焊盘、增大反焊盘可降低不连续；stub 时延宜控制在上升时间 20% 以内，
-背钻残桩常见经验底线 ≤0.25 mm（12 mil，属板厂/行业经验，非唯一标准条文）。本脚本不臆断残桩长度。
+| 类别 | 关键升级 | 依据等级与出处 |
+|---|---|---|
+| 时序分级 | 按 RT（或 `--clock-mhz` 推导 RT≈0.1/f）计算 BW、前沿空间延伸、无端接上限、NEXT 饱和长度、TD/RT 与损耗退化 | **A/C**：Bogatin 第三版 §8.9、附录 B.1/3/32/67–69 |
+| 串扰定量 | 从单一 3W 布尔升级为按 s/W 与微带/带状线插值估算 NEXT/FEXT%（50 Ω 表 5/2/1% 与 6/2/0.5%） | **A/C**：Bogatin 附录 B.74–84、NISTIR 5015 |
+| 接口档案 | `scripts/si_profiles.json` 11 个档案按网络名匹配，自动收紧 skew、回流孔距离、过孔数与残桩限值 | **A/C**：AMD UG583、TI、PCI-SIG CEM、华为、全志、瑞萨、立创 |
+| 回流与跨分割 | 分割线相交判定 + 同电位缝合过孔/异电位低 ESL 电容整改建议 | **A/C**：Bogatin §7.14、附录 A.11/A.36/57、TI SPRAAR7 |
+| 过孔与 stub | 回流孔距/数量、差分过孔对称性、换层超限、残桩（需叠层） | **A/C**：TI SLAAE45、Intel UG-20298、Ciccomancini Scogna & Bogatin 2010 |
+| 拐角/蛇形/支线 | 90° 拐角电容 `2w fF` 与 RT 比较、锐角禁止、蛇形自耦合、T 分支桩线 <20%·RT | **A/C/D**：Bogatin §8.16、附录 A.7/21、B.51/52 |
+| 板边与 EMC | 高速线距板边 ≥5W（需板框） | **A/C**：Bogatin 附录 A.81 |
+| 门禁结论 | 统一 `findings`（P0/P1/P2 + 依据 + 出处 + 整改）与 `gate_decision` / `signoff_gates`；缺数据列 `not_applicable`，绝不宣称签核通过 | 借鉴 `mfgs-us/pcb-dfm`、Cadence 四道闸 |
+
+**关于拐角**：Bogatin §8.16 指出 90° 拐角本质是额外线宽带来的容性突变（50 Ω 时 `Ccorner≈2w fF`），
+仅在 `C>0.004×RT(ns) nF` 时才可能引起反射；锐角因蚀刻酸角风险在量产中绝对避免。
 
 ```bash
 python scripts/pcb_signal_check.py snap.json --json si.json
-python scripts/pcb_signal_check.py snap.json --gap-factor 3 --min-parallel-mm 5 --skew-mil 6 --high-speed "MIPI,USB"
+python scripts/pcb_signal_check.py snap.json --profile mipi_csi --rise-time-ns 0.5 --splits splits.json
+python scripts/pcb_signal_check.py snap.json --clock-mhz 100 --stackup stackup.json --outline outline.json
 ```
 
 ---
