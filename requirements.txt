@@ -1,2 +1,5 @@
 # 仅 scripts/gerber_check.py 需要 Pillow；其余脚本全部使用 Python 3.8+ 标准库。
+# numpy 为 v1.8+ 多导体 2D 场解可选加速依赖：缺省自动回退纯 Python（网格较粗、精度略降），
+# 为保证 selftest_v18.py 误差带基准满精度通过，CI/Release 会安装 numpy。
 Pillow>=9.0
+numpy>=1.20
